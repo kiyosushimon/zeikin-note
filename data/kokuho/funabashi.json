@@ -1,0 +1,168 @@
+{
+ "common_rules_applied": {
+  "child_component_under18_exemption": {
+   "note": "子ども分の均等割は18歳到達以後の最初の3月31日までの被保険者について全額軽減（広報ふなばし令和8年6月1日号に明記）"
+  },
+  "preschool_child_reduction": {
+   "applies_to": [
+    "medical",
+    "support",
+    "child"
+   ],
+   "note": "未就学児の均等割5割減額（広報ふなばし令和8年6月1日号に明記）"
+  },
+  "statutory_reduction": {
+   "applies_to": "均等割額",
+   "note": "所得基準による減額（法定軽減）。広報ふなばし令和8年6月1日号の表2に判定基準を明記（全国標準と一致）",
+   "salary_earner_adjustment": "(給与所得者等の数-1)×100,000円（0未満は0）",
+   "tiers": [
+    {
+     "reduction_rate": 0.7,
+     "threshold_formula": "430,000 + 調整額"
+    },
+    {
+     "reduction_rate": 0.5,
+     "threshold_formula": "430,000 + 調整額 + 310,000×被保険者数"
+    },
+    {
+     "reduction_rate": 0.2,
+     "threshold_formula": "430,000 + 調整額 + 570,000×被保険者数"
+    }
+   ]
+  }
+ },
+ "exceptions": [],
+ "municipality_code": "12204",
+ "name": "船橋市",
+ "official_pages": {
+  "notice_source": "広報ふなばし令和8年6月1日号（4面『8年度 国民健康保険料のお知らせ』）",
+  "rate_page": "https://www.city.funabashi.lg.jp/shisei/kouhou/001/p147278.html",
+  "trial_page": null
+ },
+ "prefecture": "千葉県",
+ "provenance": {
+  "retrieval_method": "manual",
+  "retrieved_at": "2026-11-25",
+  "source_published": "2026-06-01（広報ふなばし令和8年6月1日号）",
+  "source_type": "広報ふなばし（市公式テキスト版）＋ kokuho.info による市公式計算例の再掲",
+  "source_url": "https://www.city.funabashi.lg.jp/shisei/kouhou/001/p147278.html",
+  "verification": {
+   "method": "市公式ページ「国民健康保険料を確認する」の計算例2ケースとの照合（Gemini Deep Researchで資料を特定し、クマエモンがエンジンで検算）。ケース1: 45歳・給与所得340万円＋38歳・65万円＋子13歳・10歳＝医療382,090円／支援138,200円／介護69,730円／子ども12,210円／計602,230円。ケース2（限度額到達）: 60歳・給与所得955万円＋65歳・年金所得0円＝医療670,000円／支援260,000円／介護170,000円／子ども28,220円／計1,128,220円。いずれも全区分・合計が完全一致",
+   "reference_url": "https://www.city.funabashi.lg.jp/kenkou/kokuho/002/p001880.html",
+   "status": "照合済み",
+   "verified_at": "2026-11-28",
+   "verified_cases": 2,
+   "verified_detail": "照合スクリプトは tools/verify_funabashi.js（計算例2件の区分別照合＋7割軽減の構造チェック計15チェック）"
+  }
+ },
+ "publication_profile": {
+  "official_decision": "2026-06-01（広報ふなばし令和8年6月1日号）",
+  "page_update_month": 6
+ },
+ "rate_pattern_id": "funabashi",
+ "rate_record": {
+  "base_deduction": {
+   "amount": 430000,
+   "note": "基準総所得金額＝前年の総所得金額等－基礎控除43万円（加入者ごとに引く。広報ふなばしに明記）。合計所得金額2,400万円超で段階的に減少",
+   "tiers": [
+    {
+     "deduction": 430000,
+     "max_total_income": 24000000
+    },
+    {
+     "deduction": 290000,
+     "max_total_income": 24500000
+    },
+    {
+     "deduction": 150000,
+     "max_total_income": 25000000
+    },
+    {
+     "deduction": 0,
+     "max_total_income": null
+    }
+   ]
+  },
+  "components": {
+   "care": {
+    "age_band": [
+     40,
+     64
+    ],
+    "asset_rate": null,
+    "cap": 170000,
+    "income_rate": 0.0188,
+    "per_capita": 13900,
+    "per_capita_adult_addon": null,
+    "per_household": null
+   },
+   "child": {
+    "asset_rate": null,
+    "cap": 30000,
+    "income_rate": 0.0027,
+    "note": "均等割1,800円は18歳以上の被保険者のみ（18歳未満は全額軽減）。18歳以上均等割の内訳の split は未公表のため per_capita に1,800円を置く",
+    "per_capita": 1800,
+    "per_capita_adult_addon": null,
+    "per_household": null
+   },
+   "medical": {
+    "asset_rate": null,
+    "cap": 670000,
+    "income_rate": 0.0705,
+    "per_capita": 39300,
+    "per_capita_adult_addon": null,
+    "per_household": null
+   },
+   "support": {
+    "asset_rate": null,
+    "cap": 260000,
+    "income_rate": 0.0274,
+    "per_capita": 12700,
+    "per_capita_adult_addon": null,
+    "per_household": null
+   }
+  },
+  "fiscal_year": 2026,
+  "levy_type": "料",
+  "method": "2方式",
+  "rate_pattern_id": "funabashi",
+  "rounding": {
+   "per_component": "floor_10yen",
+   "confirmed_at": "2026-11-28",
+   "note": "区分ごとに（所得割＋均等割）の小計で10円未満切り捨て。船橋市公式ページ「国民健康保険料を確認する」の計算例で明記",
+   "source_url": "https://www.city.funabashi.lg.jp/kenkou/kokuho/002/p001880.html"
+  }
+ },
+ "scope_group": "chukakushi",
+ "unconfirmed": [],
+ "verification": {
+  "funabashi_official_cases_2026-11-28": {
+   "source": "https://www.city.funabashi.lg.jp/kenkou/kokuho/002/p001880.html",
+   "method": "公式計算例（モデルケース1・2）とエンジン照合（Gemini Deep Researchで資料を特定し、クマエモンがエンジンで検算）",
+   "cases": [
+    {
+     "desc": "45歳 給与所得340万円・38歳 65万円・13歳・10歳",
+     "expected": {
+      "medical": 382090,
+      "support": 138200,
+      "care": 69730,
+      "child": 12210,
+      "total": 602230
+     },
+     "result": "全区分・合計とも完全一致"
+    },
+    {
+     "desc": "60歳 給与所得955万円・65歳 年金所得0円（限度額到達ケース）",
+     "expected": {
+      "medical": 670000,
+      "support": 260000,
+      "care": 170000,
+      "child": 28220,
+      "total": 1128220
+     },
+     "result": "全区分・合計とも完全一致（賦課限度額の適用含む）"
+    }
+   ]
+  }
+ }
+}

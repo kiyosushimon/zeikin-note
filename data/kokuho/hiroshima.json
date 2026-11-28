@@ -1,0 +1,185 @@
+{
+ "common_rules_applied": {
+  "child_component_under18_exemption": {
+   "note": "子ども分の被保険者均等割は18歳未満（18歳に達する日以後の最初の3月31日以前）の被保険者について全額軽減（市公式ページに明記。医療分・支援分・介護分には適用されない）"
+  },
+  "preschool_child_reduction": {
+   "applies_to": [
+    "medical",
+    "support",
+    "child"
+   ],
+   "note": "未就学児の被保険者均等割の半額軽減（法定軽減の適用後はその軽減後の額から半額。市公式ページに明記）"
+  },
+  "statutory_reduction": {
+   "applies_to": "均等割額・18歳以上均等割額・平等割額",
+   "note": "低所得世帯の保険料軽減（法定軽減）。市公式ページに適用範囲を明記",
+   "salary_earner_adjustment": "(給与所得者等の数-1)×100,000円（0未満は0）",
+   "tiers": [
+    {
+     "reduction_rate": 0.7,
+     "threshold_formula": "430,000 + 調整額"
+    },
+    {
+     "reduction_rate": 0.5,
+     "threshold_formula": "430,000 + 調整額 + 310,000×被保険者数"
+    },
+    {
+     "reduction_rate": 0.2,
+     "threshold_formula": "430,000 + 調整額 + 570,000×被保険者数"
+    }
+   ]
+  }
+ },
+ "exceptions": [
+  {
+   "conditions": {
+    "note": "後期高齢者医療制度への移行で国保加入者が1人になった世帯。移行月から5年間は平等割2分の1、その後3年間は4分の3。医療分・支援分・子ども分が対象で介護分は対象外（市公式ページに明記）",
+    "reduced_per_household": {
+     "child": {
+      "specific_continuing_household": 783,
+      "specific_household": 522,
+      "standard": 1044
+     },
+     "medical": {
+      "specific_continuing_household": 22803,
+      "specific_household": 15202,
+      "standard": 30403
+     },
+     "support": {
+      "specific_continuing_household": 7552,
+      "specific_household": 5035,
+      "standard": 10069
+     }
+    }
+   },
+   "source_note": "広島市公式『国民健康保険料の計算方法』の令和8年度保険料率表（注1・注2）に減額後の額を明記",
+   "type": "single_member_household"
+  }
+ ],
+ "municipality_code": "34100",
+ "name": "広島市",
+ "official_pages": {
+  "notice_source": "広島市告示第278〜293号（令和8年5月20日、保険料率・減額すべき額の決定）",
+  "rate_page": "https://www.city.hiroshima.lg.jp/living/hoken-nenkin/1021143/1025566/1003464.html",
+  "trial_page": "https://www.city.hiroshima.lg.jp/living/hoken-nenkin/1021143/1025566/1003464.html（同ページから試算Excel・目安表）"
+ },
+ "prefecture": "広島県",
+ "provenance": {
+  "retrieval_method": "manual",
+  "retrieved_at": "2026-11-25",
+  "source_published": "2026年度（令和8年度）",
+  "source_type": "HTML表（広島市公式『国民健康保険料の計算方法』。料率表は画像のため画像altテキストで読み取り）",
+  "source_url": "https://www.city.hiroshima.lg.jp/living/hoken-nenkin/1021143/1025566/1003464.html",
+  "verification": {
+   "method": "市公式『令和8年度保険料目安表』（meyasu_r8.pdf、計算方法ページ掲載）の1円単位掲載額との照合。給与所得1,493,600円単身（3区分202,166円／4区分247,271円）、給与所得2,558,400円単身4区分392,190円、年金所得2,537,500円単身317,935円、年金所得2,725,000円単身338,729円の5ケースで全件一致",
+   "reference_url": "https://www.city.hiroshima.lg.jp/living/hoken-nenkin/1021143/1025566/1003464.html",
+   "status": "照合済み",
+   "verified_at": "2026-11-28",
+   "verified_cases": 5,
+   "verified_detail": "照合スクリプトは tools/verify_hiroshima.js。施行規則（広島市国民健康保険規則、昭和34年3月31日規則第22号）の全文に賦課額の端数規定がないことも2026-11-28に確認済み（条例・規則の両方に規定なしが確定）。熊本市と同型の『公式目安表による照合』で検証成立"
+  }
+ },
+ "publication_profile": {
+  "official_decision": "2026-05-20（告示）",
+  "page_update_month": 6
+ },
+ "rate_pattern_id": "hiroshima",
+ "rate_record": {
+  "base_deduction": {
+   "amount": 430000,
+   "note": "基礎控除額の段階表を市公式ページで直接確認（2,400万円以下43万円／2,450万円以下29万円／2,500万円以下15万円／超0円）",
+   "tiers": [
+    {
+     "deduction": 430000,
+     "max_total_income": 24000000
+    },
+    {
+     "deduction": 290000,
+     "max_total_income": 24500000
+    },
+    {
+     "deduction": 150000,
+     "max_total_income": 25000000
+    },
+    {
+     "deduction": 0,
+     "max_total_income": null
+    }
+   ]
+  },
+  "components": {
+   "care": {
+    "age_band": [
+     40,
+     64
+    ],
+    "asset_rate": null,
+    "cap": 170000,
+    "income_rate": 0.0252,
+    "per_capita": 10443,
+    "per_capita_adult_addon": null,
+    "per_household": 7860,
+    "per_household_fixed": {
+     "keizoku": 7860,
+     "tokutei": 7860
+    }
+   },
+   "child": {
+    "asset_rate": null,
+    "cap": 30000,
+    "income_rate": 0.0027,
+    "note": "均等割1,072円＋18歳以上均等割56円＋平等割1,044円。18歳未満は被保険者均等割が全額軽減され、その費用は18歳以上均等割で負担",
+    "per_capita": 1072,
+    "per_capita_adult_addon": 56,
+    "per_household": 1044,
+    "per_household_fixed": {
+     "keizoku": 783,
+     "tokutei": 522
+    }
+   },
+   "medical": {
+    "asset_rate": null,
+    "cap": 670000,
+    "income_rate": 0.0818,
+    "per_capita": 31228,
+    "per_capita_adult_addon": null,
+    "per_household": 30403,
+    "per_household_fixed": {
+     "keizoku": 22803,
+     "tokutei": 15202
+    }
+   },
+   "support": {
+    "asset_rate": null,
+    "cap": 260000,
+    "income_rate": 0.0264,
+    "per_capita": 10342,
+    "per_capita_adult_addon": null,
+    "per_household": 10069,
+    "per_household_fixed": {
+     "keizoku": 7552,
+     "tokutei": 5035
+    }
+   }
+  },
+  "fiscal_year": 2026,
+  "levy_type": "料",
+  "method": "3方式",
+  "rate_pattern_id": "hiroshima",
+  "rounding": {
+   "confirmed_at": "2026-11-28",
+   "note": "賦課額の端数処理を定めた条文は条例本則・施行規則（広島市国民健康保険規則、昭和34年3月31日規則第22号）のいずれにも存在しない（2026-11-28に例規集を通読確認。規則全文で「端数」「切り捨て」「賦課額」の語句は0件）。ただし市の公式『令和8年度保険料目安表』の1円単位掲載額と照合した結果、端数処理なしの1円単位計算で5ケース全て完全一致したため、1円単位を採用する（詳細は provenance.verification）。法定軽減・未就学児の減額額は1円未満切上げ（条例第14条・第14条の3、エンジン既定どおり）",
+   "per_component": "floor_1yen",
+   "source_url": "https://www.city.hiroshima.lg.jp/living/hoken-nenkin/1021143/1025566/1003464.html",
+   "status": "confirmed_by_official_table"
+  }
+ },
+ "scope_group": "seireishi",
+ "unconfirmed": [
+  "公式試算（Excel）での照合は未実施（公式目安表5ケースとの照合で検証は成立済みのため、公開可否には影響しない）",
+  "端数処理の実務上の定め（施行規則・事務取扱のどこで定まるか）。条例・規則に賦課額の端数規定がないことは2026-11-28に確定済みで、目安表照合により1円単位を採用している",
+  "特定世帯と法定軽減が重なる場合の平等割の計算順序（公式例なし）",
+  "子ども分所得割の18歳未満への課否（公式例では未成年の基礎額が0のため判別不能）"
+ ]
+}
