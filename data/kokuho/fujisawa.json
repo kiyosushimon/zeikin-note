@@ -1,0 +1,217 @@
+{
+ "common_rules_applied": {
+  "child_component_under18_exemption": {
+   "note": "子ども・子育て支援金分の均等割は18歳に達する日以後の最初の3月31日以前である被保険者について全額軽減（市公式『令和8年度国民健康保険料』ページに明記）。均等割1,320円・18歳以上均等割72円のどちらも18歳以上にのみ賦課される。所得割（0.3%）と平等割（720円）は全年齢の加入者・世帯に賦課される"
+  },
+  "preschool_child_reduction": {
+   "applies_to": [
+    "medical",
+    "support"
+   ],
+   "note": "未就学児の均等割5割軽減（市公式『国民健康保険料の軽減制度・減免制度』ページに明記。令和8年度は令和2年4月2日生まれ以降の方が対象。低所得軽減との併用あり）。市公式ページは「均等割額が2分の1減額」とのみ記載し対象区分の限定を明記していないため、医療分・支援金分に適用としている（子ども分は18歳未満全額軽減のため実質影響なし、介護分は対象年齢外）。条例の該当条項での確認は未実施"
+  },
+  "statutory_reduction": {
+   "applies_to": "均等割額・平等割額",
+   "note": "所得基準による減額（法定軽減）。市公式『国民健康保険料の軽減制度・減免制度』ページの令和8年度軽減対象表で確認。65歳以上の公的年金受給者は年金所得から15万円を控除して判定。判定対象は国保加入者＋擬制世帯主＋旧国保被保険者（特定同一世帯所属者）の所得合計だが、エンジンは世帯員の判定所得のみで判定するため、旧国保被保険者がいる世帯では入力側でその所得を加味する必要がある",
+   "salary_earner_adjustment": "(給与所得者等の数-1)×100,000円（0未満は0）",
+   "tiers": [
+    {
+     "reduction_rate": 0.7,
+     "threshold_formula": "430,000 + 調整額"
+    },
+    {
+     "reduction_rate": 0.5,
+     "threshold_formula": "430,000 + 調整額 + 310,000×被保険者数"
+    },
+    {
+     "reduction_rate": 0.2,
+     "threshold_formula": "430,000 + 調整額 + 570,000×被保険者数"
+    }
+   ]
+  }
+ },
+ "exceptions": [
+  {
+   "conditions": {
+    "note": "国保加入者が後期高齢者医療制度に移行し、国保加入者が1人になる世帯（特定世帯）は医療分・支援金分・子ども・子育て支援金分の平等割を5年間2分の1、その後3年間4分の1軽減（市公式『国民健康保険料の軽減制度・減免制度』ページに明記。介護分は対象外）。固定額は藤沢市告示第150号で確認（医療分：特定世帯7,980円・特定継続世帯11,970円、支援分：3,360円・5,040円、子ども分：360円・540円）"
+   },
+   "engine_status": "per_household_fixed として実装済み（医療分・支援分・子ども分。介護分は通常額と同額を固定し倍率を適用しない）",
+   "source_note": "藤沢市公式『国民健康保険料の軽減制度・減免制度』ページ＋藤沢市告示第150号（令和8年5月14日）",
+   "type": "single_member_household"
+  }
+ ],
+ "municipality_code": "14205",
+ "name": "藤沢市",
+ "official_pages": {
+  "notice_source": "藤沢市告示第150号『令和8年度国民健康保険料の料率の告示について』（2026年5月14日）＋令和8年6月藤沢市議会定例会厚生環境常任委員会資料『令和8年度国民健康保険料の料率について』",
+  "rate_page": "https://www.city.fujisawa.kanagawa.jp/honen/kurashi/hoken/kokuho/hokenryo/kesan/r8hokenryo.html",
+  "reduction_page": "https://www.city.fujisawa.kanagawa.jp/honen/kurashi/hoken/kokuho/hokenryo/kesan/kegen.html",
+  "trial_page": "https://www.city.fujisawa.kanagawa.jp/honen/kurashi/hoken/kokuho/hokenryo/kesan/r6shisan.html（市公式『国民健康保険料の試算』。令和8年度の試算システムは外部サイト hscloud.sunnet.co.jp へのリンクで、ブラウザ操作が必要なため未照合）"
+ },
+ "prefecture": "神奈川県",
+ "provenance": {
+  "retrieval_method": "manual",
+  "retrieved_at": "2026-11-28",
+  "source_published": "2026年度（令和8年度）",
+  "source_type": "藤沢市公式『令和8年度国民健康保険料』ページ（料率表）＋藤沢市告示第150号PDF（料率・特定世帯の固定額）＋市公式『国民健康保険料の軽減制度・減免制度』ページ（軽減基準・未就学児軽減・特定世帯）＋市公式『国民健康保険料の決定方法』ページ（算定方法・所得割算定基礎額）＋市公式FAQページ（基礎控除上限43万円）",
+  "source_url": "https://www.city.fujisawa.kanagawa.jp/honen/kurashi/hoken/kokuho/hokenryo/kesan/r8hokenryo.html",
+  "verification": {
+   "method": "市公式『令和8年度国民健康保険料の計算例』3ケースとエンジン照合（Gemini Deep Researchで資料を特定し、クマエモンが計算例PNG画像を直接読んで転記しエンジンで検算）。ケース1: 35歳単身・給与収入300万円（所得202万円）＝医療157,340円／支援66,980円／介護0円／子ども6,880円／計231,200円。ケース2: 夫43歳・妻39歳・夫給与収入300万円＝医療187,580円／支援79,700円／介護57,900円／子ども8,270円／計333,450円。ケース3: 夫43歳・妻39歳・子10歳・父68歳＝医療259,940円／支援110,220円／介護57,900円／子ども10,170円／計438,230円。いずれも全区分・合計が完全一致",
+   "reference_url": "https://www.city.fujisawa.kanagawa.jp/honen/kurashi/hoken/kokuho/hokenryo/kesan/r8keisanrei.html",
+   "status": "照合済み",
+   "verified_at": "2026-11-29",
+   "verified_cases": 3,
+   "verified_detail": "照合スクリプトは tools/verify_fujisawa_official.js（公式例3件の区分別照合15チェック）。二次情報のみの旧照合（tools/verify_fujisawa.js）は参考として残す"
+  }
+ },
+ "publication_profile": {
+  "official_decision": "2026-05-14（藤沢市告示第150号）"
+ },
+ "rate_pattern_id": "fujisawa",
+ "rate_record": {
+  "base_deduction": {
+   "amount": 430000,
+   "note": "課税標準額＝総所得金額等－基礎控除43万円。市公式FAQで「住民税基礎控除額（上限43万円）」を確認。逓減（合計所得2,400万円以下43万円／2,400万円超〜2,450万円以下29万円／2,450万円超〜2,500万円以下15万円／2,500万円超0円）は地方税法の法定表を適用（市公式ページでの逓減表の直接確認は未実施）。基礎額は千円未満切捨て（条例の一般則として適用。条文番号の確認は未実施）",
+   "tiers": [
+    {
+     "deduction": 430000,
+     "max_total_income": 24000000
+    },
+    {
+     "deduction": 290000,
+     "max_total_income": 24500000
+    },
+    {
+     "deduction": 150000,
+     "max_total_income": 25000000
+    },
+    {
+     "deduction": 0,
+     "max_total_income": null
+    }
+   ]
+  },
+  "base_floor_unit": 1000,
+  "components": {
+   "care": {
+    "age_band": [
+     40,
+     64
+    ],
+    "asset_rate": null,
+    "cap": 170000,
+    "income_rate": 0.0257,
+    "note": "特定世帯の軽減なし（市公式軽減ページに介護分の平等割は対象外と明記。告示にも特定世帯・特定継続世帯の額の記載なし）。per_household_fixed には通常額と同額を入れ、倍率が適用されないようにしている",
+    "per_capita": 12120,
+    "per_capita_adult_addon": null,
+    "per_household": 4920,
+    "per_household_fixed": {
+     "keizoku": 4920,
+     "tokutei": 4920
+    }
+   },
+   "child": {
+    "asset_rate": null,
+    "cap": 30000,
+    "income_rate": 0.003,
+    "note": "均等割1,320円＋18歳以上均等割72円。18歳未満（18歳に達する日以後最初の3月31日以前）の均等割は全額軽減され、その軽減分は18歳以上の被保険者で負担する（市公式料率ページ・議会資料に明記）。per_capita=1,320円＋per_capita_adult_addon=72円として、エンジンの子ども分18歳未満全額軽減で再現する。特定世帯・特定継続世帯の平等割額は告示第150号の固定額（360円・540円）",
+    "per_capita": 1320,
+    "per_capita_adult_addon": 72,
+    "per_household": 720,
+    "per_household_fixed": {
+     "keizoku": 540,
+     "tokutei": 360
+    }
+   },
+   "medical": {
+    "asset_rate": null,
+    "cap": 670000,
+    "income_rate": 0.0699,
+    "note": "特定世帯・特定継続世帯の平等割額は告示第150号の固定額（7,980円・11,970円）。令和7年度比：所得割＋0.05ポイント、均等割＋1,680円、平等割－2,520円、賦課限度額＋10,000円",
+    "per_capita": 30240,
+    "per_capita_adult_addon": null,
+    "per_household": 15960,
+    "per_household_fixed": {
+     "keizoku": 11970,
+     "tokutei": 7980
+    }
+   },
+   "support": {
+    "asset_rate": null,
+    "cap": 260000,
+    "income_rate": 0.0299,
+    "note": "特定世帯・特定継続世帯の平等割額は告示第150号の固定額（3,360円・5,040円）。令和7年度比：所得割＋0.02ポイント、均等割＋840円、平等割－960円、賦課限度額±0円",
+    "per_capita": 12720,
+    "per_capita_adult_addon": null,
+    "per_household": 6720,
+    "per_household_fixed": {
+     "keizoku": 5040,
+     "tokutei": 3360
+    }
+   }
+  },
+  "fiscal_year": 2026,
+  "levy_type": "料",
+  "method": "3方式",
+  "rate_pattern_id": "fujisawa",
+  "rounding": {
+   "confirmed_at": "2026-11-29",
+   "note": "区分ごと10円未満切捨て。市公式『令和8年度国民健康保険料の計算例』（2026年5月25日更新）で4区分すべて「10円未満切り捨て」と明記。公式計算例3件でエンジン（roundingUnit=10）と全区分・合計が完全一致。子ども分は条例第14条の6の6第2項でも10円未満切捨てが明文（議案第94号で原文確認）。医療・支援・介護分の賦課額端数規定の条文明文は未確認",
+   "per_component": "floor_10yen",
+   "source_url": "https://www.city.fujisawa.kanagawa.jp/honen/kurashi/hoken/kokuho/hokenryo/kesan/r8keisanrei.html"
+  }
+ },
+ "scope_group": "tokureishi",
+ "unconfirmed": [
+  "医療・支援・介護分の賦課額端数処理の条文明文は未確認（子ども分のみ条例第14条の6の6第2項で10円未満切捨てを確認。藤沢市例規集データベースから現行条文全文を取得できず）。公式計算例では4区分とも10円未満切捨てと明記されエンジン照合で再現",
+  "所得割額の端数処理（円未満の切捨て／四捨五入）: 二次情報の計算例3（非自発的失業軽減あり）では介護分・子ども分が各1円差となり、二次情報側が四捨五入で計算している可能性を示唆。エンジンは円未満切捨てのため、公式の計算例での確認が必要",
+  "基礎控除の逓減表・基礎額の千円未満切捨て: 市公式FAQは「住民税基礎控除額（上限43万円）」のみ。逓減（29万円・15万円・0円）および基礎額の千円未満切捨ては地方税法・条例の一般則として適用したが、市公式ページ・条例条文での直接確認は未実施",
+  "未就学児軽減の対象区分: 市公式ページは「均等割額が2分の1減額」とのみ記載し、区分の限定を明記していない。医療分・支援金分に適用としている（子ども分は18歳未満全額軽減のため実質影響なし、介護分は対象年齢外）。条例の該当条項での確認が必要",
+  "月割りの端数処理の詳細: 月割り計算すること自体は公式ページ（決定方法）で確認したが、月割り時の端数処理の単位は公式資料で未確認",
+  "告示第153号『令和8年度国民健康保険料を減額する額の告示』の内容（減額する額の一覧）は未確認。軽減の減額額の端数処理（10円単位切上げか否か）の公式確認に使える可能性がある",
+  "scope_group: 藤沢市は施行時特例市であり中核市ではない（2030年の中核市移行を目指す段階）。2026-11-28の巡回で scope_group を \"chukakushi\" から \"tokureishi\" に修正済み。",
+  "軽減判定における旧国保被保険者（特定同一世帯所属者）の所得合算: 市公式ページで判定対象に含むと明記されているが、エンジンは世帯員の判定所得のみで判定するため、該当世帯では入力側での加味が必要",
+  "非自発的失業者の軽減（給与所得を30/100に減額）・産前産後軽減・旧被扶養者減免は市公式ページで確認したがエンジン未対応"
+ ],
+ "verification": {
+  "fujisawa_official_cases_2026-11-29": {
+   "cases": [
+    {
+     "desc": "35歳単身・給与収入300万円（所得202万円）",
+     "expected": {
+      "care": 0,
+      "child": 6880,
+      "medical": 157340,
+      "support": 66980,
+      "total": 231200
+     },
+     "result": "全区分・合計とも完全一致"
+    },
+    {
+     "desc": "夫43歳・妻39歳・夫給与収入300万円（所得202万円）、妻給与収入0円",
+     "expected": {
+      "care": 57900,
+      "child": 8270,
+      "medical": 187580,
+      "support": 79700,
+      "total": 333450
+     },
+     "result": "全区分・合計とも完全一致"
+    },
+    {
+     "desc": "夫43歳・妻39歳・子10歳・父68歳。夫給与収入300万円（所得202万円）、妻給与収入108万円（所得43万円）、子収入なし、父年金収入170万円（所得60万円）",
+     "expected": {
+      "care": 57900,
+      "child": 10170,
+      "medical": 259940,
+      "support": 110220,
+      "total": 438230
+     },
+     "result": "全区分・合計とも完全一致"
+    }
+   ],
+   "method": "公式計算例（例1〜例3）とエンジン照合（Gemini Deep Researchで資料を特定し、クマエモンが計算例PNG画像を直接読んで転記しエンジンで検算）",
+   "source": "https://www.city.fujisawa.kanagawa.jp/honen/kurashi/hoken/kokuho/hokenryo/kesan/r8keisanrei.html"
+  }
+ }
+}

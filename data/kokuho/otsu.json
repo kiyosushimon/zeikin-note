@@ -1,0 +1,199 @@
+{
+ "common_rules_applied": {
+  "child_component_under18_exemption": {
+   "note": "子ども分の均等割は18歳未満（18歳に達する日以後最初の3月31日以前）の被保険者について全額免除（市公式『国民健康保険料の軽減について』ページに明記）。均等割1,105円が0円。所得割・平等割は別に計算される"
+  },
+  "preschool_child_reduction": {
+   "applies_to": [
+    "medical",
+    "support",
+    "child"
+   ],
+   "note": "未就学児の均等割5割軽減（市公式『国民健康保険料の軽減について』ページで確認。基礎分・後期高齢者支援金分・子ども・子育て支援金分の均等割額が5割軽減。所得軽減適用後の額をさらに5割軽減）"
+  },
+  "statutory_reduction": {
+   "applies_to": "均等割額・18歳以上均等割額・平等割額",
+   "note": "所得基準による減額（法定軽減）。市公式『国民健康保険料の軽減について』ページで判定基準を確認。65歳以上の公的年金受給者は年金所得から15万円を控除して判定",
+   "salary_earner_adjustment": "(給与所得者等の数-1)×100,000円（0未満は0）",
+   "tiers": [
+    {
+     "reduction_rate": 0.7,
+     "threshold_formula": "430,000 + 調整額"
+    },
+    {
+     "reduction_rate": 0.5,
+     "threshold_formula": "430,000 + 調整額 + 310,000×被保険者数"
+    },
+    {
+     "reduction_rate": 0.2,
+     "threshold_formula": "430,000 + 調整額 + 570,000×被保険者数"
+    }
+   ]
+  }
+ },
+ "exceptions": [
+  {
+   "conditions": {
+    "note": "後期高齢者医療制度への移行により国保の被保険者が1人となる世帯：基礎分・後期支援金分・子ども分の平等割額について、資格取得日の属する月以後5年間は1/2軽減、その後3年間は1/4軽減（市公式『国民健康保険料の軽減について』ページに明記。介護分の平等割は対象外）"
+   },
+   "engine_status": "per_household_fixed には入れていない（子ども分691円の1/2は345.5円となり端数処理が不明のため、金額つきでは未確認。エンジンの一般則（2分の1・4分の3倍）で計算）",
+   "source_note": "大津市公式『国民健康保険料の軽減について』ページ",
+   "type": "single_member_household"
+  }
+ ],
+ "municipality_code": "25201",
+ "name": "大津市",
+ "official_pages": {
+  "notice_source": "滋賀県『令和8年度 市町保険料率』PDF（大津市行で4区分すべて相互確認。県の『市町村標準保険料率』大津市7.55%は実際の料率ではないため不使用）",
+  "rate_page": "https://www.city.otsu.lg.jp/soshiki/020/1403/g/kokuho/hokenryo/1388984617635.html",
+  "trial_page": null
+ },
+ "prefecture": "滋賀県",
+ "provenance": {
+  "retrieval_method": "manual",
+  "retrieved_at": "2026-11-27",
+  "source_published": "2026年度（令和8年度）",
+  "source_type": "大津市公式『国民健康保険料の算定について』ページ（料率表・所得割の定義文）＋市公式『国民健康保険料の軽減について』ページ（軽減基準・未就学児・特定世帯）＋滋賀県『令和8年度 市町保険料率』PDF（料率の相互確認）",
+  "source_url": "https://www.city.otsu.lg.jp/soshiki/020/1403/g/kokuho/hokenryo/1388984617635.html",
+  "verification": {
+   "method": "令和8年5月20日 大津市国民健康保険事業の運営に関する協議会 資料1『想定世帯における保険料の推移』3ケースとエンジン照合（Gemini Deep Researchで資料を特定し、クマエモンがPDF実物を直接確認のうえエンジンで検算）。ケース①は完全一致。ケース②③は医療・支援分が一致し、子ども分のみ既知の差異（大阪市の(A)と同一パターン）で1円×人数の差",
+   "reference_url": "https://www.city.otsu.lg.jp/material/files/group/35/shiryou1_0520.pdf",
+   "status": "照合済み",
+   "verified_at": "2026-11-29",
+   "verified_cases": 3,
+   "verified_detail": "ケース①: 所得250万円・40歳夫婦＋子ども1人（軽減対象外）＝437,160円で完全一致。ケース②: 所得0円・65歳夫婦・7割軽減＝34,105円（医療24,300円・支援8,910円は一致、子ども分はエンジン893円／公式895円で2円差・KNOWN）。ケース③: 所得0円・65歳単身・7割軽減＝21,071円（医療15,030円・支援5,490円は一致、子ども分はエンジン550円／公式551円で1円差・KNOWN）。照合スクリプトは tools/verify_otsu.js（7チェック＋KNOWN 4件）"
+  }
+ },
+ "publication_profile": {
+  "official_decision": "2026年度（令和8年度）",
+  "page_update_month": 4
+ },
+ "rate_pattern_id": "otsu",
+ "rate_record": {
+  "base_deduction": {
+   "amount": 430000,
+   "note": "課税標準額＝総所得金額等－基礎控除43万円。市公式ページは『基礎控除（43万円（注）合計所得2,400万円以下の場合）』とだけ記載し、合計所得2,400万円超の場合の逓減額・有無の記載なし（未確認）",
+   "tiers": [
+    {
+     "deduction": 430000,
+     "max_total_income": 24000000
+    },
+    {
+     "deduction": 290000,
+     "max_total_income": 24500000
+    },
+    {
+     "deduction": 150000,
+     "max_total_income": 25000000
+    },
+    {
+     "deduction": 0,
+     "max_total_income": null
+    }
+   ]
+  },
+  "components": {
+   "care": {
+    "age_band": [
+     40,
+     64
+    ],
+    "asset_rate": null,
+    "cap": 170000,
+    "income_rate": 0.024,
+    "per_capita": 11100,
+    "per_capita_adult_addon": null,
+    "per_household": 5400
+   },
+   "child": {
+    "asset_rate": null,
+    "cap": 30000,
+    "income_rate": 0.0025,
+    "note": "均等割1,105円＋18歳以上均等割42円（合計1,147円。滋賀県『令和8年度 市町保険料率』PDFの表記どおり）。18歳未満は均等割全額免除",
+    "per_capita": 1105,
+    "per_capita_adult_addon": 42,
+    "per_household": 691
+   },
+   "medical": {
+    "asset_rate": null,
+    "cap": 670000,
+    "income_rate": 0.071,
+    "per_capita": 30900,
+    "per_capita_adult_addon": null,
+    "per_household": 19200
+   },
+   "support": {
+    "asset_rate": null,
+    "cap": 260000,
+    "income_rate": 0.025,
+    "per_capita": 11400,
+    "per_capita_adult_addon": null,
+    "per_household": 6900
+   }
+  },
+  "fiscal_year": 2026,
+  "levy_aggregation": "household",
+  "levy_type": "料",
+  "method": "3方式",
+  "rate_pattern_id": "otsu",
+  "rounding": {
+   "confirmed_at": "2026-11-29",
+   "note": "端数処理なし（1円単位）。令和8年5月20日 大津市国民健康保険事業の運営に関する協議会 資料1『想定世帯における保険料の推移』3ケースとの照合で確定。ケース①はエンジン（roundingUnit=1）と完全一致。ケース②③の合計額21,071円・34,105円の1円端数が10円・100円切捨てを否定する。条例・施行規則に賦課額の端数切捨て条文はなし（料率決定時の切上げ規定のみ。第13条の9第2項・第14条の5第2項等）",
+   "per_component": "floor_1yen",
+   "source_url": "https://www.city.otsu.lg.jp/material/files/group/35/shiryou1_0520.pdf"
+  }
+ },
+ "scope_group": "chukakushi",
+ "unconfirmed": [
+  "公式の計算例は運営協議会資料1の合計額のみ（区分別内訳なし）。ケース②③の区分別額は合計額からの逆算。1円単位の区分別内訳つき計算例は未確認",
+  "子ども分均等割の法定軽減の計算方法: 公式は均等割合計1,147円（1,105円＋18歳以上均等割42円）に軽減率を掛ける方式、エンジンは1,105円・42円を個別に切上げる方式で、7割軽減時に大人1人あたり1円の差が出る（大阪市の(A)と同一。エンジン側の対応方針は未定）",
+  "基礎控除43万円の逓減の有無（合計所得2,400万円超の場合）",
+  "特定世帯・特定継続世帯の平等割の軽減後金額（円単位。特に子ども分691円の1/2＝345.5円の端数処理）",
+  "令和8年度告示（公報号外）の本文: R6告示のみ確認。R8版は検索で見つからず",
+  "子ども分均等割免除の年齢判定の厳密な定義: 算定ページ『高校生世代までは免除』と軽減ページ『18歳未満は免除』の表現の違い",
+  "大津市国民健康保険条例の本文（昭和34年条例第3号）: 端数・逓減の根拠条文の確認に必要。例規集のURLは検索で得られず",
+  "子ども分所得割の18歳未満への課否: 公式例がないため判別不能（エンジンは全年齢の賦課標準額に課す）",
+  "所得割の算定方式: 市公式ページの定義文は『加入者ごとに賦課基準額を算出し、世帯で合算して料率をかける』世帯合算方式と読める。熊本市・前橋市と同じく定義文を根拠に levy_aggregation: household を設定。公式計算例がないため世帯合算方式の数値照合は未実施"
+ ],
+ "verification": {
+  "otsu_official_cases_2026-11-29": {
+   "cases": [
+    {
+     "desc": "ケース① 所得250万円（給与所得者1人）、40歳夫婦＋子ども1人（軽減対象外）",
+     "expected": {
+      "care": 77280,
+      "child": 8160,
+      "medical": 258870,
+      "support": 92850,
+      "total": 437160
+     },
+     "result": "合計が完全一致（区分別内訳は資料にないためエンジン計算値を参考として記録）"
+    },
+    {
+     "desc": "ケース② 所得0円（年金収入220万円以下）、65歳夫婦、7割軽減",
+     "expected": {
+      "care": 0,
+      "child": 895,
+      "medical": 24300,
+      "support": 8910,
+      "total": 34105
+     },
+     "result": "医療・支援分は完全一致。子ども分のみ既知の差異(A)で2円差（エンジン893円）。合計も2円差で KNOWN とする"
+    },
+    {
+     "desc": "ケース③ 所得0円（年金収入110万円以下）、65歳単身、7割軽減",
+     "expected": {
+      "care": 0,
+      "child": 551,
+      "medical": 15030,
+      "support": 5490,
+      "total": 21071
+     },
+     "result": "医療・支援分は完全一致。子ども分のみ既知の差異(A)で1円差（エンジン550円）。合計も1円差で KNOWN とする"
+    }
+   ],
+   "method": "令和8年5月20日 大津市国民健康保険事業の運営に関する協議会 資料1『想定世帯における保険料の推移』3ケースとエンジン照合（Gemini Deep Researchで資料を特定し、クマエモンがPDF実物を直接確認のうえエンジンで検算）。掲載額は合計額のみのため、ケース②③の区分別額は合計額からの逆算",
+   "source": "https://www.city.otsu.lg.jp/material/files/group/35/shiryou1_0520.pdf"
+  }
+ }
+}

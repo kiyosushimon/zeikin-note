@@ -1,0 +1,282 @@
+{
+ "common_rules_applied": {
+  "child_component_under18_exemption": {
+   "note": "子ども分の均等割は18歳（高校生年代）までのこどもにはかからない（市公式『国民健康保険税の計算方法』ページに明記。均等割額1,320円には18歳以上均等割額60円を含む）。所得割（0.3%）と平等割（840円）は全年齢の加入者・世帯に賦課される"
+  },
+  "preschool_child_reduction": {
+   "applies_to": [
+    "medical",
+    "support"
+   ],
+   "note": "未就学児（0歳から6歳の小学校入学前の子ども）の医療分・支援金分の均等割を2分の1軽減（市公式ページに明記。介護分・子ども分への準用なし。低所得軽減との併用あり）"
+  },
+  "statutory_reduction": {
+   "applies_to": "均等割額・平等割額",
+   "note": "所得基準による減額（法定軽減）。市公式ページの軽減判定表（被保険者数×軽減割合：1人なら2割100万円・5割74万円・7割43万円）で確認。65歳以上の公的年金受給者は年金所得から15万円を控除して判定",
+   "salary_earner_adjustment": "(給与所得者等の数-1)×100,000円（0未満は0）",
+   "tiers": [
+    {
+     "reduction_rate": 0.7,
+     "threshold_formula": "430,000 + 調整額"
+    },
+    {
+     "reduction_rate": 0.5,
+     "threshold_formula": "430,000 + 調整額 + 310,000×被保険者数"
+    },
+    {
+     "reduction_rate": 0.2,
+     "threshold_formula": "430,000 + 調整額 + 570,000×被保険者数"
+    }
+   ]
+  }
+ },
+ "exceptions": [
+  {
+   "conditions": {
+    "note": "国保加入者が後期高齢者医療制度へ移行し、国保加入者が1人になる世帯（特定世帯）は医療分・後期高齢者支援金分・子ども・子育て支援金分の平等割を5年間2分の1、その後3年間4分の1軽減（市公式ページに明記。介護分は対象外）"
+   },
+   "engine_status": "per_household_fixed として実装済み（医療分・支援分・子ども分。介護分は通常額と同額を固定し倍率を適用しない）",
+   "source_note": "一宮市公式『国民健康保険税の計算方法』ページ",
+   "type": "single_member_household"
+  }
+ ],
+ "municipality_code": "23203",
+ "name": "一宮市",
+ "official_pages": {
+  "notice_source": "愛知県公式『市町村標準保険料率及び都道府県標準保険料率について』（県の標準保険料率は参考値で、市の実際の料率とは別。市の決定料率は市公式ページで確認）",
+  "rate_page": "https://www.city.ichinomiya.aichi.jp/shiminkenkou/hokennenkin/1043977/1000144/1000964.html",
+  "trial_page": null
+ },
+ "prefecture": "愛知県",
+ "provenance": {
+  "retrieval_method": "manual",
+  "retrieved_at": "2026-11-28",
+  "source_published": "2026年度（令和8年度。市公式ページ更新日2026-04-02）",
+  "source_type": "一宮市公式『国民健康保険税の計算方法』ページ（令和8年度税率表・計算方法・軽減判定表・未就学児軽減・特定世帯等軽減・月割り）",
+  "source_url": "https://www.city.ichinomiya.aichi.jp/shiminkenkou/hokennenkin/1043977/1000144/1000964.html",
+  "verification": {
+   "method": "2026年2月 一宮市国民健康保険運営協議会 配布資料『保険税率の前年度比較（世帯構成別）』9例とエンジン照合（Gemini Deep Researchで資料を特定し、クマエモンがPDF実物を直接確認のうえエンジンで検算）。7例が全区分・合計で完全一致。例7・例8は区分別は一致するが年間合計のみ200円差（市の表側の不整合と判定）",
+   "reference_url": "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/069/241/siryou20260212.pdf",
+   "status": "照合済み",
+   "verified_at": "2026-11-29",
+   "verified_cases": 9,
+   "verified_detail": "例1: 単身68歳・年金収入153万円・7割軽減＝24,200円。例2: 単身73歳・年金収入170万円・5割軽減＝60,500円。例3: 2人世帯・年金収入195万円・5割軽減＝114,200円。例4: 2人世帯・年金収入240万円・2割軽減＝206,000円。例5: 2人世帯・営業所得188万円＝370,500円。例6: 3人世帯・給与収入290万円・2割軽減＝375,400円。例7: 3人世帯・給与収入400万円＝545,400円（エンジン545,200円で200円差・KNOWN）。例8: 4人世帯・給与収入480万円＝659,600円（エンジン659,400円で200円差・KNOWN）。例9: 4人世帯・営業所得650万円＝1,125,200円（3区分が限度額到達）。照合スクリプトは tools/verify_ichinomiya_official.js（43チェック＋KNOWN 2件）。二次情報のみの旧照合（tools/verify_ichinomiya.js の10件）は参考として残す"
+  }
+ },
+ "publication_profile": {
+  "official_decision": null,
+  "page_update_month": 4
+ },
+ "rate_pattern_id": "ichinomiya",
+ "rate_record": {
+  "base_deduction": {
+   "amount": 430000,
+   "note": "課税標準額＝被保険者ごとに前年中の所得金額－基礎控除43万円（市公式ページに明記）。合計所得金額による逓減は全国共通の法定表（地方税法第314条の2第2項）",
+   "tiers": [
+    {
+     "deduction": 430000,
+     "max_total_income": 24000000
+    },
+    {
+     "deduction": 290000,
+     "max_total_income": 24500000
+    },
+    {
+     "deduction": 150000,
+     "max_total_income": 25000000
+    },
+    {
+     "deduction": 0,
+     "max_total_income": null
+    }
+   ]
+  },
+  "components": {
+   "care": {
+    "age_band": [
+     40,
+     64
+    ],
+    "asset_rate": null,
+    "cap": 170000,
+    "income_rate": 0.026,
+    "note": "40歳以上65歳未満の第2号被保険者のみ。平等割6,900円に特定世帯・特定継続世帯の区別なし（市公式ページに『介護保険分は軽減されません』と明記）。per_household_fixed は通常額と同額を入れ、エンジンの倍率フォールバックが効かないようにした",
+    "per_capita": 12900,
+    "per_capita_adult_addon": null,
+    "per_household": 6900,
+    "per_household_fixed": {
+     "keizoku": 6900,
+     "tokutei": 6900
+    }
+   },
+   "child": {
+    "asset_rate": null,
+    "cap": 30000,
+    "income_rate": 0.003,
+    "note": "均等割1,260円＋18歳以上均等割60円（合計1,320円。市公式ページに明記）。18歳（高校生年代）までのこどもは均等割がかからない。平等割840円（特定420円・特定継続630円）",
+    "per_capita": 1260,
+    "per_capita_adult_addon": 60,
+    "per_household": 840,
+    "per_household_fixed": {
+     "keizoku": 630,
+     "tokutei": 420
+    }
+   },
+   "medical": {
+    "asset_rate": null,
+    "cap": 670000,
+    "income_rate": 0.0851,
+    "note": "平等割24,600円（特定12,300円・特定継続18,450円）",
+    "per_capita": 36000,
+    "per_capita_adult_addon": null,
+    "per_household": 24600,
+    "per_household_fixed": {
+     "keizoku": 18450,
+     "tokutei": 12300
+    }
+   },
+   "support": {
+    "asset_rate": null,
+    "cap": 260000,
+    "income_rate": 0.0295,
+    "note": "平等割7,500円（特定3,750円・特定継続5,625円）",
+    "per_capita": 11100,
+    "per_capita_adult_addon": null,
+    "per_household": 7500,
+    "per_household_fixed": {
+     "keizoku": 5625,
+     "tokutei": 3750
+    }
+   }
+  },
+  "fiscal_year": 2026,
+  "levy_type": "税",
+  "method": "3方式",
+  "rate_pattern_id": "ichinomiya",
+  "rounding": {
+   "confirmed_at": "2026-11-29",
+   "note": "区分ごとに100円未満切捨て。2026年2月 一宮市国民健康保険運営協議会 配布資料『保険税率の前年度比較（世帯構成別）』9例のうち7例（例1・2・3・4・5・6・9）がエンジン（roundingUnit=100）で全区分・合計が完全一致。例7・例8は区分別は一致するが年間合計のみ200円差（市の表側の不整合と判定）。市公式ページ・条例本文での明記は未確認。条例にある端数規定は納期ごとの分割金額の合算（第27条）のみ",
+   "per_component": "floor_100yen",
+   "source_url": "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/069/241/siryou20260212.pdf"
+  }
+ },
+ "scope_group": "chukakushi",
+ "unconfirmed": [
+  "端数処理の条文明文は未確認（一宮市国民健康保険税条例・同施行規則に賦課額自体の端数規定なし。確認できた端数規定は納期ごとの分割金額の合算（第27条）のみ。Gemini Deep Research＋例規集の確認による）。区分ごと100円未満切捨ては運営協議会資料9例との照合で確定",
+  "市公式の1円単位の計算例・目安表は見つからず（運営協議会資料は100円単位）。所得割額・軽減額の中間ステップにおける1円未満端数の処理（切捨てか四捨五入か等）の公式確認は未実施",
+  "所得割の算定基礎（基礎控除後の総所得金額等）の端数処理（千円未満切捨て等）は市公式ページ・条例で未確認。エンジンは切捨てなしで計算している",
+  "法定軽減の子ども・子育て支援金分への適用は市公式ページに区分別の明記がなく、法令の一般則および他市の例から全区分に適用としてモデル化。公式計算例での確認が次の一手",
+  "子ども分所得割の18歳未満の加入者への課否。市公式ページの計算式に年齢の限定はなく全年齢に課す形でモデル化（エンジン既定どおり）。照合ケースは未成年に所得がない条件に限定",
+  "非自発的失業者の軽減（給与所得を30/100に減額）・産前産後軽減・旧被扶養者減免は市公式ページで確認したがエンジン未対応のため、該当世帯の計算は対象外",
+  "月割りの方法（年度途中の加入・脱退・40歳／65歳到達時は月割計算することは市公式ページで確認したが、月割り時の端数処理の単位は未確認）",
+  "基礎控除の逓減（合計所得2,400万円超での段階的減少）は市公式ページに明記がなく、地方税法第314条の2第2項の全国共通表としてモデル化",
+  "愛知県の実際料率一覧は見つからず（県公表は市町村標準保険料率と算定基準標準のみで、いずれも参考値）。市の決定料率は市公式ページで直接確認済み"
+ ],
+ "verification": {
+  "ichinomiya_official_cases_2026-11-29": {
+   "cases": [
+    {
+     "desc": "単身68歳・年金収入153万円（世帯合計所得43万円）、7割軽減",
+     "expected": {
+      "care": 0,
+      "child": 600,
+      "medical": 18100,
+      "support": 5500,
+      "total": 24200
+     },
+     "result": "全区分・合計とも完全一致"
+    },
+    {
+     "desc": "単身73歳・年金収入170万円（世帯合計所得60万円）、5割軽減",
+     "expected": {
+      "care": 0,
+      "child": 1500,
+      "medical": 44700,
+      "support": 14300,
+      "total": 60500
+     },
+     "result": "全区分・合計とも完全一致"
+    },
+    {
+     "desc": "2人世帯 Cさん70歳（年金収入195万円）＋妻66歳（年金収入75万円）、世帯合計所得85万円、5割軽減",
+     "expected": {
+      "care": 0,
+      "child": 3000,
+      "medical": 84000,
+      "support": 27200,
+      "total": 114200
+     },
+     "result": "全区分・合計とも完全一致"
+    },
+    {
+     "desc": "2人世帯 Dさん70歳（年金収入240万円）＋妻66歳（年金収入75万円）、世帯合計所得130万円、2割軽減",
+     "expected": {
+      "care": 0,
+      "child": 5300,
+      "medical": 151300,
+      "support": 49400,
+      "total": 206000
+     },
+     "result": "全区分・合計とも完全一致"
+    },
+    {
+     "desc": "2人世帯 Eさん60歳（営業所得188万円）＋妻55歳（所得0円）、軽減なし",
+     "expected": {
+      "care": 70400,
+      "child": 7800,
+      "medical": 219900,
+      "support": 72400,
+      "total": 370500
+     },
+     "result": "全区分・合計とも完全一致"
+    },
+    {
+     "desc": "3人世帯 Fさん41歳（給与収入290万円）＋妻35歳＋子1人（小学生）、世帯合計所得195万円、2割軽減",
+     "expected": {
+      "care": 55300,
+      "child": 7300,
+      "medical": 235400,
+      "support": 77400,
+      "total": 375400
+     },
+     "result": "全区分・合計とも完全一致"
+    },
+    {
+     "desc": "3人世帯 Gさん50歳（給与収入400万円）＋妻45歳（パート100万円）＋子1人（大学生・アルバイト70万円）、世帯合計所得316万円、軽減なし",
+     "expected": {
+      "care": 93200,
+      "child": 11700,
+      "medical": 330800,
+      "support": 109500,
+      "total": 545400
+     },
+     "result": "区分別は全て一致。合計のみ200円差（エンジン545,200円）。市の表側の不整合と判定し KNOWN とする"
+    },
+    {
+     "desc": "4人世帯 Hさん45歳（給与収入480万円）＋妻41歳＋子2人（未就学児・小学生）、世帯合計所得340万円、軽減なし",
+     "expected": {
+      "care": 109900,
+      "child": 12300,
+      "medical": 403300,
+      "support": 133900,
+      "total": 659600
+     },
+     "result": "区分別は全て一致。合計のみ200円差（エンジン659,400円）。市の表側の不整合と判定し KNOWN とする"
+    },
+    {
+     "desc": "4人世帯 Iさん45歳（営業所得650万円）＋妻41歳（専従者給与240万円）＋子2人（小学生・中学生）、世帯合計所得810万円、軽減なし",
+     "expected": {
+      "care": 170000,
+      "child": 25200,
+      "medical": 670000,
+      "support": 260000,
+      "total": 1125200
+     },
+     "result": "全区分・合計とも完全一致（医療・支援・介護分は賦課限度額に到達）"
+    }
+   ],
+   "method": "2026年2月 一宮市国民健康保険運営協議会 配布資料『保険税率の前年度比較（世帯構成別）』9例とエンジン照合（Gemini Deep Researchで資料を特定し、クマエモンがPDF実物を直接確認のうえエンジンで検算）",
+   "source": "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/069/241/siryou20260212.pdf"
+  }
+ }
+}
