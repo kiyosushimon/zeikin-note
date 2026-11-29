@@ -1,0 +1,163 @@
+{
+ "common_rules_applied": {
+  "child_component_under18_exemption": {
+   "note": "子ども分の均等割は18歳未満の被保険者について全額軽減（全国制度。群馬県内統一税率の構成。前橋市公式画像※4でも同内容を確認）"
+  },
+  "preschool_child_reduction": {
+   "applies_to": [
+    "medical",
+    "support",
+    "child"
+   ],
+   "note": "未就学児の均等割5割減額（全国共通制度。市公式ページでの直接確認は未実施）"
+  },
+  "statutory_reduction": {
+   "applies_to": "均等割額・平等割額",
+   "note": "所得基準による減額（法定軽減）。全国共通式。市公式ページでの直接確認は未実施",
+   "salary_earner_adjustment": "(給与所得者等の数-1)×100,000円（0未満は0）",
+   "tiers": [
+    {
+     "reduction_rate": 0.7,
+     "threshold_formula": "430,000 + 調整額"
+    },
+    {
+     "reduction_rate": 0.5,
+     "threshold_formula": "430,000 + 調整額 + 310,000×被保険者数"
+    },
+    {
+     "reduction_rate": 0.2,
+     "threshold_formula": "430,000 + 調整額 + 570,000×被保険者数"
+    }
+   ]
+  }
+ },
+ "exceptions": [],
+ "municipality_code": "10202",
+ "name": "高崎市",
+ "official_pages": {
+  "notice_source": "高崎市国民健康保険事業の運営に関する協議会会議録（令和8年1月29日開催、市公式PDF）",
+  "rate_page": "https://www.pref.gunma.jp/uploaded/attachment/701029.pdf",
+  "trial_page": null
+ },
+ "prefecture": "群馬県",
+ "provenance": {
+  "retrieval_method": "manual",
+  "retrieved_at": "2026-11-25",
+  "source_published": "令和8年度（群馬県『令和8年度 実際の市町村別国民健康保険税率』）",
+  "source_type": "群馬県公式『令和8年度 実際の市町村別国民健康保険税率』PDF＋市公式運営協議会会議録",
+  "source_url": "https://www.pref.gunma.jp/uploaded/attachment/701029.pdf",
+  "verification": {
+   "method": "市公式『国民健康保険税の計算』の『税額の計算例（令和8年度）』1ケースとエンジン照合（Gemini Deep Researchで資料を特定し、クマエモンが公式ページを直接確認のうえエンジンで検算）",
+   "reference_url": "https://www.city.takasaki.gunma.jp/page/3607.html",
+   "status": "照合済み",
+   "verified_at": "2026-11-29",
+   "verified_cases": 1,
+   "verified_detail": "ケース1: 本人42歳・営業所得250万円＋妻38歳・所得なし＋子12歳・所得なし＝医療244,300円／支援87,700円／介護60,100円／子ども9,600円／計401,700円。roundingUnit=100で全区分・合計が完全一致（roundingUnit=1では401,890円で不一致）。2ケース目は公式サイトに見つからず"
+  }
+ },
+ "publication_profile": {
+  "official_decision": "2026-01-29（運営協議会。令和8年4月1日適用）",
+  "page_update_month": 4
+ },
+ "rate_pattern_id": "takasaki",
+ "rate_record": {
+  "base_deduction": {
+   "amount": 430000,
+   "note": "基準総所得金額＝前年の総所得金額等－基礎控除43万円（加入者ごと）。合計所得金額2,400万円超で段階的に減少",
+   "tiers": [
+    {
+     "deduction": 430000,
+     "max_total_income": 24000000
+    },
+    {
+     "deduction": 290000,
+     "max_total_income": 24500000
+    },
+    {
+     "deduction": 150000,
+     "max_total_income": 25000000
+    },
+    {
+     "deduction": 0,
+     "max_total_income": null
+    }
+   ]
+  },
+  "components": {
+   "care": {
+    "age_band": [
+     40,
+     64
+    ],
+    "asset_rate": null,
+    "cap": 170000,
+    "income_rate": 0.021,
+    "per_capita": 10600,
+    "per_capita_adult_addon": null,
+    "per_household": 6100
+   },
+   "child": {
+    "asset_rate": null,
+    "cap": 30000,
+    "income_rate": 0.003,
+    "note": "群馬県内統一税率（0.30%・均等割1,200円＋18歳以上均等割100円・平等割800円）。運営協議会会議録で『子ども分は群馬県内統一税率』と確認。前橋市公式画像で統一値を確認",
+    "per_capita": 1200,
+    "per_capita_adult_addon": 100,
+    "per_household": 800
+   },
+   "medical": {
+    "asset_rate": null,
+    "cap": 670000,
+    "income_rate": 0.068,
+    "per_capita": 27400,
+    "per_capita_adult_addon": null,
+    "per_household": 21400
+   },
+   "support": {
+    "asset_rate": null,
+    "cap": 260000,
+    "income_rate": 0.025,
+    "per_capita": 9700,
+    "per_capita_adult_addon": null,
+    "per_household": 6900
+   }
+  },
+  "fiscal_year": 2026,
+  "levy_type": "税",
+  "method": "3方式",
+  "rate_pattern_id": "takasaki",
+  "rounding": {
+   "confirmed_at": "2026-11-29",
+   "note": "区分ごと100円未満切捨て。市公式ページ『国民健康保険税の計算』（2026年4月1日更新）で4区分すべて『（100円未満切捨て）』と明記。公式計算例1件（本人42歳・営業所得250万円＋妻38歳＋子12歳）でエンジン（roundingUnit=100）と全区分・合計が完全一致。条例に賦課額の端数規定はなし（確認できたのは納期ごとの分割金額の端数規定のみ）",
+   "per_component": "floor_100yen",
+   "source_url": "https://www.city.takasaki.gunma.jp/page/3607.html"
+  }
+ },
+ "scope_group": "chukakushi",
+ "unconfirmed": [
+  "公式の計算例は1ケースのみで、2ケース目の検証は未実施（公式サイトに2ケース目・目安表は見つからない。Gemini調査済み）",
+  "運営協議会モデル世帯の再現不一致（40代夫婦＋就学児2人、給与収入約420万円→令和8年度489,000円に対しエンジン試算498,730円。収入が『約』・世帯構成の詳細不明のため照合不可）",
+  "法定軽減の判定基準の市公式ページでの直接確認は未実施",
+  "特定世帯・特定継続世帯の平等割減額の有無は未確認",
+  "市独自の控除・軽減の有無は未確認"
+ ],
+ "verification": {
+  "takasaki_official_cases_2026-11-29": {
+   "source": "https://www.city.takasaki.gunma.jp/page/3607.html",
+   "method": "公式計算例（税額の計算例（令和8年度））とエンジン照合（Gemini Deep Researchで資料を特定し、クマエモンが公式ページを直接確認のうえエンジンで検算）",
+   "cases": [
+    {
+     "desc": "本人42歳 営業所得250万円・妻38歳 所得なし・子12歳 所得なし",
+     "expected": {
+      "medical": 244300,
+      "support": 87700,
+      "care": 60100,
+      "child": 9600,
+      "total": 401700
+     },
+     "result": "全区分・合計とも完全一致（roundingUnit=100）"
+    }
+   ]
+  }
+ }
+}
