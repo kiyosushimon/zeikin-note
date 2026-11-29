@@ -118,7 +118,12 @@ iwaki: { label: 'いわき市', roundingUnit: 100},
 mito: { label: '水戸市', roundingUnit: 100},
 hiroshima: { label: '広島市', roundingUnit: 1},
 funabashi: { label: '船橋市', roundingUnit: 10},
-takasaki: { label: '高崎市', roundingUnit: 100}
+takasaki: { label: '高崎市', roundingUnit: 100},
+otsu: { label: '大津市', roundingUnit: 1},
+fujisawa: { label: '藤沢市', roundingUnit: 10},
+ichinomiya: { label: '一宮市', roundingUnit: 100},
+akita: { label: '秋田市', roundingUnit: 100},
+kawaguchi: { label: '川口市', roundingUnit: 100}
 };
 var COMP_LABEL = { medical: '医療分', support: '後期高齢者支援金分', care: '介護分', child: '子ども・子育て支援金分'};
 
@@ -165,7 +170,7 @@ var show = (extras[i].classList.contains('nagoya-extra') && cityKey === 'nagoya'
 extras[i].style.display = show? '': 'none';
 }
 var sendai = document.querySelectorAll('.sendai-only');
-for (var j = 0; j < sendai.length; j++) sendai[j].style.display = (cityKey === 'sendai' || cityKey === 'osaka' || cityKey === 'sakai' || cityKey === 'kyoto' || cityKey === 'chiba' || cityKey === 'shizuoka' || cityKey === 'hamamatsu' || cityKey === 'okayama' || cityKey === 'toyama' || cityKey === 'kagoshima' || cityKey === 'oita' || cityKey === 'nagasaki' || cityKey === 'nara' || cityKey === 'kurashiki' || cityKey === 'nishinomiya' || cityKey === 'kanazawa' || cityKey === 'nagano' || cityKey === 'kurume' || cityKey === 'kashiwa' || cityKey === 'asahikawa' || cityKey === 'hiroshima' || cityKey.indexOf('osaka-') === 0)? '': 'none';
+for (var j = 0; j < sendai.length; j++) sendai[j].style.display = (cityKey === 'sendai' || cityKey === 'osaka' || cityKey === 'sakai' || cityKey === 'kyoto' || cityKey === 'chiba' || cityKey === 'shizuoka' || cityKey === 'hamamatsu' || cityKey === 'okayama' || cityKey === 'toyama' || cityKey === 'kagoshima' || cityKey === 'oita' || cityKey === 'nagasaki' || cityKey === 'nara' || cityKey === 'kurashiki' || cityKey === 'nishinomiya' || cityKey === 'kanazawa' || cityKey === 'nagano' || cityKey === 'kurume' || cityKey === 'kashiwa' || cityKey === 'asahikawa' || cityKey === 'hiroshima' || cityKey === 'fujisawa' || cityKey === 'ichinomiya' || cityKey === 'akita' || cityKey.indexOf('osaka-') === 0)? '': 'none';
 }
 
 /* ---------- 入力の収集 ---------- */

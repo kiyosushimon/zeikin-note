@@ -112,7 +112,12 @@ var CITIES = [
 { file: 'mito', label: '水戸市（茨城県）', roundingUnit: 100},
 { file: 'hiroshima', label: '広島市（広島県）', roundingUnit: 1},
 { file: 'funabashi', label: '船橋市（千葉県）', roundingUnit: 10},
-{ file: 'takasaki', label: '高崎市（群馬県）', roundingUnit: 100}
+{ file: 'takasaki', label: '高崎市（群馬県）', roundingUnit: 100},
+{ file: 'otsu', label: '大津市（滋賀県）', roundingUnit: 1},
+{ file: 'fujisawa', label: '藤沢市（神奈川県）', roundingUnit: 10},
+{ file: 'ichinomiya', label: '一宮市（愛知県）', roundingUnit: 100},
+{ file: 'akita', label: '秋田市（秋田県）', roundingUnit: 100},
+{ file: 'kawaguchi', label: '川口市（埼玉県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
