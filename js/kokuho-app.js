@@ -117,7 +117,8 @@ asahikawa: { label: '旭川市', roundingUnit: 10},
 iwaki: { label: 'いわき市', roundingUnit: 100},
 mito: { label: '水戸市', roundingUnit: 100},
 hiroshima: { label: '広島市', roundingUnit: 1},
-funabashi: { label: '船橋市', roundingUnit: 10}
+funabashi: { label: '船橋市', roundingUnit: 10},
+takasaki: { label: '高崎市', roundingUnit: 100}
 };
 var COMP_LABEL = { medical: '医療分', support: '後期高齢者支援金分', care: '介護分', child: '子ども・子育て支援金分'};
 

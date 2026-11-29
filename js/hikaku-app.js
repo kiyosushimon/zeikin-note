@@ -111,7 +111,8 @@ var CITIES = [
 { file: 'iwaki', label: 'いわき市（福島県）', roundingUnit: 100},
 { file: 'mito', label: '水戸市（茨城県）', roundingUnit: 100},
 { file: 'hiroshima', label: '広島市（広島県）', roundingUnit: 1},
-{ file: 'funabashi', label: '船橋市（千葉県）', roundingUnit: 10}
+{ file: 'funabashi', label: '船橋市（千葉県）', roundingUnit: 10},
+{ file: 'takasaki', label: '高崎市（群馬県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
