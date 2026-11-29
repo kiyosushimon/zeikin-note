@@ -1,0 +1,139 @@
+{
+ "common_rules_applied": {
+  "child_component_under18_exemption": {
+   "note": "子ども分の均等割は18歳到達後の最初の3月31日までの加入者について全額軽減（市公式ページに明記）"
+  },
+  "preschool_child_reduction": {
+   "applies_to": [
+    "medical",
+    "support"
+   ],
+   "note": "未就学児（6歳到達後の最初の3月末まで）の医療分・後期高齢者支援金分の均等割が半額（市公式ページに明記）。子ども分は18歳未満全額軽減のため実質影響なし"
+  },
+  "statutory_reduction": {
+   "applies_to": "均等割額・平等割額",
+   "note": "所得基準による減額（法定軽減）。市公式ページに令和8年度の判定式（43万円＋（給与所得者等の数－1）×10万円等）を明記",
+   "salary_earner_adjustment": "(給与所得者等の数-1)×100,000円（0未満は0）",
+   "tiers": [
+    {
+     "reduction_rate": 0.7,
+     "threshold_formula": "430,000 + 調整額"
+    },
+    {
+     "reduction_rate": 0.5,
+     "threshold_formula": "430,000 + 調整額 + 310,000×被保険者数"
+    },
+    {
+     "reduction_rate": 0.2,
+     "threshold_formula": "430,000 + 調整額 + 570,000×被保険者数"
+    }
+   ]
+  }
+ },
+ "exceptions": [],
+ "municipality_code": "21201",
+ "name": "岐阜市",
+ "official_pages": {
+  "notice_source": null,
+  "rate_page": "https://www.city.gifu.lg.jp/kurashi/kokuminnenkin/1001824/1022061.html",
+  "trial_page": "市公式Webシミュレーター https://www.city.gifu.lg.jp/kurashi/kokuminnenkin/1001829/1001876/1036537.html（令和8年9月5日更新、任意入力で区分別・合計額の照合が可能。2026-11-30にGemini Deep Researchで特定）"
+ },
+ "prefecture": "岐阜県",
+ "provenance": {
+  "retrieval_method": "manual",
+  "retrieved_at": "2026-11-25",
+  "source_published": "2026-06-01（告示）",
+  "source_type": "岐阜市公式『令和8年度の岐阜市国民健康保険料率が決まりました』（HTML表）。岐阜県公式『国民健康保険 市町村別の保険料（税）率の状況』PDFでも同一値を確認",
+  "source_url": "https://www.city.gifu.lg.jp/kurashi/kokuminnenkin/1001824/1022061.html",
+  "verification": {
+   "method": "市公式の国民健康保険料試算システム（サンネットのクラウド試算。市公式ページ経由の外部リンク）の2ケースで区分別まで全件一致（tools/verify_gifu_official.js、10/10）。2026-11-30にライブブラウザで試算システムを実行し公式値を得た。ケースA（単身40歳・給与収入300万円＝278,670円）・ケースB（夫45歳・給与収入400万円＋妻42歳＋子10歳＝449,890円）",
+   "reference_url": "https://hscloud.sunnet.co.jp/kokuho_gifu_R8/",
+   "status": "照合済み",
+   "verified_at": "2026-11-30",
+   "verified_cases": 2,
+   "verified_detail": "市公式試算システムの2ケースで医療・支援・介護・子ども分の区分別金額（端数処理後合計）と合計が全件一致。端数は区分ごと10円未満切捨て（条例第18条の3とも整合）。試算システムには『試算結果はあくまで「概算」です。』との注意書きあり（長崎市・川口市と同じく公式試算ツールによる照合として扱う）。個人別詳細は参考値のため照合には区分別の『端数処理後合計』を使用。公式計算例PDF（医療分のみ・1ケース）は法定軽減0円が令和8年度の公式軽減基準と不整合の疑いがあり照合源に使っていない"
+  }
+ },
+ "publication_profile": {
+  "official_decision": "2026-06-01（告示）",
+  "page_update_month": 6
+ },
+ "rate_pattern_id": "gifu",
+ "rate_record": {
+  "base_deduction": {
+   "amount": 430000,
+   "tiers": [
+    {
+     "deduction": 430000,
+     "max_total_income": 24000000
+    },
+    {
+     "deduction": 290000,
+     "max_total_income": 24500000
+    },
+    {
+     "deduction": 150000,
+     "max_total_income": 25000000
+    },
+    {
+     "deduction": 0,
+     "max_total_income": null
+    }
+   ]
+  },
+  "components": {
+   "care": {
+    "age_band": [
+     40,
+     64
+    ],
+    "asset_rate": null,
+    "cap": 170000,
+    "income_rate": 0.0162,
+    "per_capita": 7980,
+    "per_capita_adult_addon": null,
+    "per_household": 6100
+   },
+   "child": {
+    "asset_rate": null,
+    "cap": 30000,
+    "income_rate": 0.0032,
+    "note": "均等割1,180円＋18歳以上均等割110円（市公式ページに明記。18歳以上は合計1,290円）",
+    "per_capita": 1180,
+    "per_capita_adult_addon": 110,
+    "per_household": 1200
+   },
+   "medical": {
+    "asset_rate": null,
+    "cap": 670000,
+    "income_rate": 0.0755,
+    "per_capita": 28580,
+    "per_capita_adult_addon": null,
+    "per_household": 28800
+   },
+   "support": {
+    "asset_rate": null,
+    "cap": 260000,
+    "income_rate": 0.0226,
+    "per_capita": 8920,
+    "per_capita_adult_addon": null,
+    "per_household": 9000
+   }
+  },
+  "fiscal_year": 2026,
+  "levy_type": "料",
+  "method": "3方式",
+  "rate_pattern_id": "gifu",
+  "rounding": {
+   "confirmed_at": "2026-11-30",
+   "note": "区分ごと10円未満切捨て。2026-11-30に市公式の試算システム（サンネットのクラウド試算。市公式ページ経由）で2ケースを実行し、『端数処理後合計』列で確認（医療分 177,425円→177,420円、子ども分 7,578円→7,570円等）。条例第18条の3『保険料の確定金額に10円未満の端数があるときは、その端数金額を切り捨てる。』（1項のみ）とも整合し、適用単位が4区分ごとであることは試算システムの表示で確定。料率決定時の切上げ規定（第14条第2項等）と混同しないこと",
+   "per_component": "floor_10yen",
+   "source_url": "https://hscloud.sunnet.co.jp/kokuho_gifu_R8/"
+  }
+ },
+ "scope_group": "chukakushi",
+ "unconfirmed": [
+  "2026-11-30: 公式計算例PDF（医療給付費分のみ・1ケース、世帯主給与所得243万＋配偶者15万＋子2人うち未就学児1人→医療分279,830円）は、法定軽減額0円が令和8年度の公式軽減基準と不整合の疑い。世帯総所得金額等258万円は4人世帯の2割軽減基準281万円（給与所得者等2人）／271万円（1人）を下回り、エンジンの2割軽減判定は令和8年度公式基準と整合。差額25,766円は法定2割軽減28,624円と未就学児軽減の連動差2,858円で説明できる。公式PDFは軽減を捨象した簡略例（または過年度テンプレートの据え置き）の可能性が高く、照合源には使わない。公式シミュレーターでの照合が次の手（2026-11-30に実施し照合済み）",
+  "目安表・試算表（1円単位の一覧）は公式サイトに見つからない（Gemini調査済み）。代わりに令和8年度対応の公式Webシミュレーターが公開されており、2026-11-30に2ケースで照合済み（https://www.city.gifu.lg.jp/kurashi/kokuminnenkin/1001829/1001876/1036537.html）。『みんなの国保 令和8年度版』冊子29〜34頁・37頁・43〜44頁の本文は未取得のため、冊子内に他のモデル世帯表があるかは未確認"
+ ]
+}

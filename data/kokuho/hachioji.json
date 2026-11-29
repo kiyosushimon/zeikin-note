@@ -1,0 +1,145 @@
+{
+ "common_rules_applied": {
+  "child_component_under18_exemption": {
+   "note": "子ども分の均等割は18歳未満の被保険者について全額軽減（全国制度。都一覧PDFの子ども分は均等割1,800円＋18歳以上均等割100円の構成）"
+  },
+  "preschool_child_reduction": {
+   "applies_to": [
+    "medical",
+    "support",
+    "child"
+   ],
+   "note": "未就学児の均等割5割減額（全国共通制度。市公式ページでの直接確認は未実施）"
+  },
+  "statutory_reduction": {
+   "applies_to": "均等割額",
+   "note": "所得基準による減額（法定軽減）。全国共通式。市公式ページでの直接確認は未実施",
+   "salary_earner_adjustment": "(給与所得者等の数-1)×100,000円（0未満は0）",
+   "tiers": [
+    {
+     "reduction_rate": 0.7,
+     "threshold_formula": "430,000 + 調整額"
+    },
+    {
+     "reduction_rate": 0.5,
+     "threshold_formula": "430,000 + 調整額 + 310,000×被保険者数"
+    },
+    {
+     "reduction_rate": 0.2,
+     "threshold_formula": "430,000 + 調整額 + 570,000×被保険者数"
+    }
+   ]
+  }
+ },
+ "exceptions": [],
+ "municipality_code": "13201",
+ "name": "八王子市",
+ "official_pages": {
+  "calculation_page": "https://www.city.hachioji.tokyo.jp/kurashi/nenkin/001/003/001/p003505.html",
+  "notice_source": "八王子市国民健康保険運営協議会会議録（令和8年1月23日開催、市公式PDF）",
+  "rate_page": "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/shicyouson_20260518-pdf",
+  "trial_page": null
+ },
+ "prefecture": "東京都",
+ "provenance": {
+  "retrieval_method": "manual",
+  "retrieved_at": "2026-11-25",
+  "source_published": "2026-05-18（東京都保健医療局『令和8年度国民健康保険料（税）率等の状況』）",
+  "source_type": "東京都保健医療局公式PDF（令和8年4月1日現在の市町村料率一覧）＋市公式運営協議会会議録",
+  "source_url": "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/shicyouson_20260518-pdf",
+  "verification": {
+   "method": "市公式の国民健康保険税試算システム（市独自のシステム。市公式『令和8年度国民健康保険税の試算について』ページ経由の外部リンク）の2ケースで区分別まで全件一致（tools/verify_hachioji_official.js、10/10）。2026-11-30にライブブラウザで試算システムを実行し公式値を得た。ケースA（単身40歳・給与収入300万円＝286,400円）・ケースB（夫45歳・給与収入400万円＋妻42歳＋子10歳＝522,900円）",
+   "reference_url": "https://shisan.city.hachioji.tokyo.jp/",
+   "status": "照合済み",
+   "verified_at": "2026-11-30",
+   "verified_cases": 2,
+   "verified_detail": "市公式試算システムの2ケースで医療・支援・介護・子ども分の区分別金額（端数処理後合計）と合計が全件一致。端数は区分ごと100円未満切捨て（試算システムの『端数処理後合計』列で確認。条例・施行規則に賦課額の端数処理を定める明文はなし）。試算システムには『計算結果はあくまで試算です。』との注意書きあり（長崎市・川口市と同じく公式試算ツールによる照合として扱う）。個人別詳細は参考値のため照合には区分別の『端数処理後合計』を使用。運営協議会資料1のモデル世帯は会議録PDFに添付されておらず別途事前配付のため照合源に使っていない。結果画面の『1期あたり』は総額/9期"
+  }
+ },
+ "publication_profile": {
+  "official_decision": "2026-01-23（運営協議会。令和8年4月1日適用）",
+  "page_update_month": 5
+ },
+ "rate_pattern_id": "hachioji",
+ "rate_record": {
+  "base_deduction": {
+   "amount": 430000,
+   "note": "基準総所得金額＝前年の総所得金額等－基礎控除43万円（加入者ごと）。合計所得金額2,400万円超で段階的に減少",
+   "tiers": [
+    {
+     "deduction": 430000,
+     "max_total_income": 24000000
+    },
+    {
+     "deduction": 290000,
+     "max_total_income": 24500000
+    },
+    {
+     "deduction": 150000,
+     "max_total_income": 25000000
+    },
+    {
+     "deduction": 0,
+     "max_total_income": null
+    }
+   ]
+  },
+  "components": {
+   "care": {
+    "age_band": [
+     40,
+     64
+    ],
+    "asset_rate": null,
+    "cap": 170000,
+    "income_rate": 0.0241,
+    "per_capita": 18000,
+    "per_capita_adult_addon": null,
+    "per_household": null
+   },
+   "child": {
+    "asset_rate": null,
+    "cap": 30000,
+    "income_rate": 0.003,
+    "note": "均等割1,800円＋18歳以上均等割100円（都一覧PDF）。18歳未満は均等割全額軽減",
+    "per_capita": 1800,
+    "per_capita_adult_addon": 100,
+    "per_household": null
+   },
+   "medical": {
+    "asset_rate": null,
+    "cap": 670000,
+    "income_rate": 0.0742,
+    "per_capita": 42500,
+    "per_capita_adult_addon": null,
+    "per_household": null
+   },
+   "support": {
+    "asset_rate": null,
+    "cap": 260000,
+    "income_rate": 0.0285,
+    "per_capita": 17800,
+    "per_capita_adult_addon": null,
+    "per_household": null
+   }
+  },
+  "fiscal_year": 2026,
+  "levy_type": "税",
+  "method": "2方式",
+  "rate_pattern_id": "hachioji",
+  "rounding": {
+   "confirmed_at": "2026-11-30",
+   "note": "区分ごと100円未満切捨て。2026-11-30に市公式の試算システム（市独自のシステム。市公式『令和8年度国民健康保険税の試算について』ページ経由）で2ケースを実行し、『端数処理後合計』列で確認（医療分 160,478円→160,400円、子ども分 6,670円→6,600円等）。条例・施行規則・市税賦課徴収条例に賦課額自体の端数処理を定める明文はなく（賦課徴収条例第13条は滞納分の100円未満切捨てのみ、施行規則第7条は減額後の額の100円未満切捨てのみ）、100円未満切捨ては試算システムの挙動で確定。地方税法第20条の4の2第1項は市町村民税の徴収金についての規定で国保税への準用は未確定のため根拠には使わない",
+   "per_component": "floor_100yen",
+   "source_url": "https://shisan.city.hachioji.tokyo.jp/"
+  }
+ },
+ "scope_group": "chukakushi",
+ "unconfirmed": [
+  "市公式ページでのモデル世帯（運営協議会資料1）の直接確認は未実施。2026-11-30に判明：資料1は会議録PDF（kaigiroku30.pdf）には添付されておらず別途事前配付された資料のため、会議録PDFからはモデル世帯の数値は抽出できない。資料1そのものの公開ファイルの特定が次の手段（または市への問い合わせ：保険年金課 042-620-7236）。二次情報による再掲で照合したモデル世帯2件（40歳単身286,582円・40歳夫婦＋子2人584,436円）は、公式試算システムの個人別詳細（参考値）の合計と一致する値で、試算総額（端数処理後）ではないため照合源には使わない。2026-11-30に公式試算システムの2ケースで照合済み",
+  "端数処理の条例上の根拠は未確認（2026-11-30 Gemini探索＋裏取り: 国民健康保険条例・施行規則に4課税額の端数処理を定めた条文は確認範囲内に見つからず。条例第34条で市税賦課徴収条例へ準用。同条例第13条は滞納分の100円未満切捨てのみ。施行規則第7条は減額後の額の100円未満切捨て。公式『年間保険税の決め方』ページにも端数処理の記載なし。100円未満切捨て自体は2026-11-30に公式試算システムの挙動で確定）",
+  "法定軽減の判定基準の市公式ページでの直接確認は未実施",
+  "市独自の控除・軽減の有無は未確認",
+  "2026-11-29: 公式『年間保険税の決め方』ページの料率・均等割・限度額はJSONと一致。モデル世帯表は記号表記のみ（見出しは『4人世帯』だが表は5人）"
+ ]
+}

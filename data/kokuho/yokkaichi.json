@@ -1,0 +1,155 @@
+{
+ "common_rules_applied": {
+  "child_component_under18_exemption": {
+   "note": "子ども分の均等割は18歳に達する日以後最初の3月31日以前の被保険者について全額軽減（条例第17条の5。市公式ページ・子ども・子育て支援金チラシにも明記）。均等割1,100円が0円。軽減分は18歳以上の被保険者の83円ずつの上乗せでまかなう設計"
+  },
+  "preschool_child_reduction": {
+   "applies_to": [
+    "medical",
+    "support"
+   ],
+   "note": "未就学児の均等割5割軽減（条例第17条の3。医療・後期・子ども分の均等割に準用。子ども分は18歳未満全額軽減のため実質影響なし）"
+  },
+  "statutory_reduction": {
+   "applies_to": "均等割額・平等割額",
+   "note": "所得基準による減額（法定軽減）。市公式『国民健康保険料の軽減と減免について』ページの軽減判定の計算例3パターン（7件）で判定基準・65歳以上年金15万円控除を確認。判定は基礎控除を引く前の金額で行う",
+   "salary_earner_adjustment": "(給与所得者等の数-1)×100,000円（0未満は0）",
+   "tiers": [
+    {
+     "reduction_rate": 0.7,
+     "threshold_formula": "430,000 + 調整額"
+    },
+    {
+     "reduction_rate": 0.5,
+     "threshold_formula": "430,000 + 調整額 + 310,000×被保険者数"
+    },
+    {
+     "reduction_rate": 0.2,
+     "threshold_formula": "430,000 + 調整額 + 570,000×被保険者数"
+    }
+   ]
+  }
+ },
+ "exceptions": [
+  {
+   "conditions": {
+    "note": "国保加入者が後期高齢者医療制度に移行し、国保加入者が1人になる世帯（特定世帯）は平等割が移行後最初の5年間2分の1、その後3年間4分の1軽減（条例の倍率・市公式ページに明記。介護分は対象外）"
+   },
+   "engine_status": "per_household_fixed には入れていない（子ども分・特定継続世帯は541.5円と1円未満の端数が出るため、市の実務上の端数処理が未確認。エンジンの一般則（2分の1・4分の3倍）で計算）",
+   "source_note": "四日市市国民健康保険条例第13条・第13条の6の5・第13条の16＋市公式『国民健康保険料の軽減と減免について』ページ",
+   "type": "single_member_household"
+  }
+ ],
+ "municipality_code": "24202",
+ "name": "四日市市",
+ "official_pages": {
+  "notice_source": "三重県『令和8年度の標準保険料率』資料（参考・裏付けのみ。標準料率は理論値であり実際の料率ではない）",
+  "rate_page": "https://www.city.yokkaichi.lg.jp/www/contents/1001000001169/index.html",
+  "trial_page": "市公式『国民健康保険料の試算（試算システム）』（https://www.city.yokkaichi.lg.jp/www/contents/1734946942285/index.html）から外部リンク。試算システム本体は https://hscloud.sunnet.co.jp/kokuho_city.yokkaichi_R8/（サンネットのクラウド試算。対話式フォームで『あくまでも試算ですので、実際の保険料と異なる場合があります』と注意書き）。2026-11-30にURLを特定"
+ },
+ "prefecture": "三重県",
+ "provenance": {
+  "retrieval_method": "manual",
+  "retrieved_at": "2026-11-27",
+  "source_published": "2026-06-18（市公式『国民健康保険料について』ページの更新日）",
+  "source_type": "四日市市公式『国民健康保険料について』ページ（料率表・限度額・基礎控除）＋市公式『国民健康保険料の軽減と減免について』ページ（軽減判定の計算例3パターン）＋四日市市国民健康保険条例（全文）＋改正条例（令和8年3月24日・条例第10号）",
+  "source_url": "https://www.city.yokkaichi.lg.jp/www/contents/1001000001169/index.html",
+  "verification": {
+   "method": "市公式の国民健康保険料試算システム（サンネットのクラウド試算。市公式ページ経由の外部リンク）の2ケースで区分別まで全件一致（tools/verify_yokkaichi_official.js、10/10）。2026-11-30にライブブラウザで試算システムを実行し公式値を得た。ケースA（単身40歳・給与収入300万円＝331,240円）・ケースB（夫45歳・給与収入400万円＋妻42歳＋子10歳＝543,533円）",
+   "reference_url": "https://hscloud.sunnet.co.jp/kokuho_city.yokkaichi_R8/",
+   "status": "照合済み",
+   "verified_at": "2026-11-30",
+   "verified_cases": 2,
+   "verified_detail": "市公式試算システムの2ケースで医療・支援・介護・子ども分の区分別金額と合計が全件一致。端数は1円単位（端数処理なし）。ケースBの合計543,533円など1円単位の値が一致し、100円・10円切捨てを否定。条例・施行規則に賦課額自体の端数規定がないことと整合。試算システムには『計算結果はあくまで試算です。』との注意書きあり（長崎市・川口市と同じく公式試算ツールによる照合として扱う）。個人別詳細は参考値のため照合には区分別の『端数処理後合計』を使用"
+  }
+ },
+ "publication_profile": {
+  "official_decision": "2026-03-24（改正条例・四日市市条例第10号）",
+  "page_update_month": 6
+ },
+ "rate_pattern_id": "yokkaichi",
+ "rate_record": {
+  "base_deduction": {
+   "amount": 430000,
+   "note": "課税標準額＝総所得金額等－基礎控除43万円。合計所得金額2,400万円以下の場合43万円。超える場合は地方税法第314条の2第2項により逓減（条例第10条が同条第2項の控除を引用）",
+   "tiers": [
+    {
+     "deduction": 430000,
+     "max_total_income": 24000000
+    },
+    {
+     "deduction": 290000,
+     "max_total_income": 24500000
+    },
+    {
+     "deduction": 150000,
+     "max_total_income": 25000000
+    },
+    {
+     "deduction": 0,
+     "max_total_income": null
+    }
+   ]
+  },
+  "components": {
+   "care": {
+    "age_band": [
+     40,
+     64
+    ],
+    "asset_rate": null,
+    "cap": 170000,
+    "income_rate": 0.029,
+    "per_capita": 13100,
+    "per_capita_adult_addon": null,
+    "per_household": 6800
+   },
+   "child": {
+    "asset_rate": null,
+    "cap": 30000,
+    "income_rate": 0.0025,
+    "note": "均等割1,100円＋18歳以上均等割83円（合計1,183円。市公式ページに『均等割には18歳以上均等割額83円を含んでいます』と明記）。18歳未満は均等割全額軽減",
+    "per_capita": 1100,
+    "per_capita_adult_addon": 83,
+    "per_household": 722
+   },
+   "medical": {
+    "asset_rate": null,
+    "cap": 670000,
+    "income_rate": 0.081,
+    "per_capita": 31700,
+    "per_capita_adult_addon": null,
+    "per_household": 22500
+   },
+   "support": {
+    "asset_rate": null,
+    "cap": 260000,
+    "income_rate": 0.034,
+    "per_capita": 13100,
+    "per_capita_adult_addon": null,
+    "per_household": 9200
+   }
+  },
+  "fiscal_year": 2026,
+  "levy_type": "料",
+  "method": "3方式",
+  "rate_pattern_id": "yokkaichi",
+  "rounding": {
+   "confirmed_at": "2026-11-30",
+   "note": "端数処理なし（1円単位）。条例・施行規則に賦課額自体の端数処理を定めた規定は存在しないことを確定（施行規則第4章全文は2026-11-29に、条例第11条〜第27条＋附則は2026-11-30にライブブラウザで通読。条例全文に「100円」の語は0件）。市公式試算システムの2ケースでも1円単位の値がエンジンと完全一致（2026-11-30。ケースB合計543,533円）。条例にある端数規定は保険料率の決定時の切上げ（第13条第2項等）と延滞金（第20条）のみ",
+   "per_component": "floor_1yen",
+   "source_url": "https://www.city.yokkaichi.mie.jp/reiki/reiki_honbun/i603RG00000488.html",
+   "status": "confirmed"
+  }
+ },
+ "scope_group": "chukakushi",
+ "unconfirmed": [
+  "保険料額の端数処理：条例・施行規則の両方で賦課額自体の切捨て規定なしを確定（施行規則第4章全文は2026-11-29、条例第11条〜第27条＋附則は2026-11-30に通読）。市公式試算システムの2ケースで1円単位の値がエンジンと完全一致し、roundingUnit=1を確定（2026-11-30）",
+  "市公式の静的な保険料計算例（区分ごとの金額・合計つき）は市公式サイトに存在しない（試算システムのみ）。照合は市公式試算システムの2ケースで実施（tools/verify_yokkaichi_official.js、10/10）",
+  "特定世帯・特定継続世帯の平等割の確定額: 条例の倍率（1/2・3/4）からの算出値は医療11,250円・16,875円、支援4,600円・6,900円、子ども361円・541.5円。子ども分・特定継続世帯は1円未満の端数が出るため確定額としては扱えない。per_household_fixed には入れていない",
+  "所得割の小数点以下第2位未満の端数の取扱い: 条例は『規則で定める』とする。施行規則第13条〜第13条の4で所得割の保険料率の小数点以下第4位切上げを確認（2026-11-29）。所得割額自体の端数取扱いは未確認",
+  "月割りの方法: 公式ページ・条例第16条に月割の規定あり。月割額の100円未満端数は賦課期日の属する月等に合算（施行規則第15条、2026-11-29確認）",
+  "子ども分所得割の18歳未満への課否: 公式例がないため判別不能（エンジンは全年齢の賦課標準額に課す）",
+  "非自発的失業者の軽減（給与所得を100分の30として所得割を計算）・産前産後軽減・旧被扶養者の減免は市公式ページ・条例で確認したがエンジン未対応"
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "common_rules_applied": {
+  "child_component_under18_exemption": {
+   "note": "子ども分は加入者のうち18歳以上の方が対象。均等割だけでなく所得割0.30%も18歳未満にはかからない。エンジンは子ども分の所得割を全年齢の加入者の基礎額に掛けるため、所得のある未成年がいる世帯では再現できない。市公式ページの直接確認は未実施（kokuho.info 記事の市公式引用による）。市公式『福島市の国保』PDFの税率表では料率・限度額を確認済み"
+  },
+  "preschool_child_reduction": {
+   "applies_to": [
+    "medical",
+    "support"
+   ],
+   "note": "未就学児の均等割5割減額。市公式『福島市の国保』PDFの軽減措置（未就学児分）の節で医療分・支援分の軽減単価を確認（令和7年度実績：医療分軽減なし10,850円＝21,700円の半額等）。子ども分は18歳未満全額軽減のため実質影響なし"
+  },
+  "statutory_reduction": {
+   "applies_to": "均等割額・平等割額",
+   "note": "所得基準による減額（法定軽減）。市公式『福島市の国保』PDFの軽減措置の節で均等割・平等割の軽減額を確認（実績統計）",
+   "salary_earner_adjustment": "(給与所得者等の数-1)×100,000円（0未満は0）",
+   "tiers": [
+    {
+     "reduction_rate": 0.7,
+     "threshold_formula": "430,000 + 調整額"
+    },
+    {
+     "reduction_rate": 0.5,
+     "threshold_formula": "430,000 + 調整額 + 310,000×被保険者数"
+    },
+    {
+     "reduction_rate": 0.2,
+     "threshold_formula": "430,000 + 調整額 + 570,000×被保険者数"
+    }
+   ]
+  }
+ },
+ "exceptions": [
+  {
+   "conditions": {
+    "note": "18歳以下の子供が2人以上いる場合、2人目以降の子供に係る均等割額（医療分・支援分）が全額減免。申請不要で自動適用。低所得軽減に該当する場合は軽減後の均等割額が減免される。『18歳以下』の定義は令和8年度の場合、平成20年4月2日以降に生まれた子供"
+   },
+   "engine_status": "未対応（エンジンに多子減免の機能なし。照合ケースは2人目以降の子を含まない条件に限定すること）",
+   "source_note": "市公式ページの直接確認は未実施。kokuho.info 記事の市公式引用による（2026-11-25取得）。市公式『福島市の国保』PDF内では該当記載を確認できていない",
+   "type": "per_capita_exemption"
+  }
+ ],
+ "municipality_code": "07201",
+ "name": "福島市",
+ "official_pages": {
+  "notice_source": "市公式『令和8年度版 福島市の国保（令和7年度実績）』PDF",
+  "rate_page": "https://www.city.fukushima.fukushima.jp/soshiki/7/1030/2/1460.html",
+  "trial_page": "市公式『国民健康保険税の試算』ページ https://www.city.fukushima.fukushima.jp/soshiki/7/1030/2/1416.html 経由の試算サービス本体 https://hscloud.sunnet.co.jp/kokuho_fukushima_R8/（サンネットのクラウド試算。2026-11-30にURL特定・実行）"
+ },
+ "prefecture": "福島県",
+ "provenance": {
+  "retrieval_method": "manual",
+  "retrieved_at": "2026-11-25",
+  "source_published": "2026年度（令和8年度版）",
+  "source_type": "福島市公式『令和8年度版 福島市の国保（令和7年度実績）』PDF（料率表・課税限度額・軽減措置の実績統計）。市公式の国保税ページ（税率表・計算方法）は検索で特定できず、直接確認は未実施",
+  "source_url": "https://www.city.fukushima.fukushima.jp/material/files/group/32/1-07.pdf",
+  "verification": {
+   "method": "市公式の国民健康保険税試算サービス（サンネットのクラウド試算。市公式『国民健康保険税の試算』ページ経由）の2ケースで区分別まで全件一致（tools/verify_fukushima_official.js、10/10）。2026-11-30にライブブラウザで試算サービスを実行し公式値を得た。ケースA（単身40歳・給与収入300万円＝260,900円）・ケースB（夫45歳・給与収入400万円＋妻42歳＋子10歳＝423,100円）",
+   "reference_url": "https://hscloud.sunnet.co.jp/kokuho_fukushima_R8/",
+   "status": "照合済み",
+   "verified_at": "2026-11-30",
+   "verified_cases": 2,
+   "verified_detail": "市公式試算サービスの2ケースで医療・支援・介護・子ども分の区分別金額（端数処理後合計）と合計が全件一致。端数は区分ごと100円未満切捨て（市公式『国民健康保険税』ページの計算式【注釈2】でも明記）。試算サービスには『計算結果はあくまで試算です。』との注意書きあり（長崎市・川口市と同じく公式試算ツールによる照合として扱う）。個人別詳細は参考値のため照合には区分別の『端数処理後合計』を使用。議会資料のモデルケース検証6ケースは列ごと切捨てのため照合源には使っていない（従来の記録どおり）"
+  }
+ },
+ "publication_profile": {
+  "official_decision": null,
+  "page_update_month": null
+ },
+ "rate_pattern_id": "fukushima",
+ "rate_record": {
+  "base_deduction": {
+   "amount": 430000,
+   "tiers": [
+    {
+     "deduction": 430000,
+     "max_total_income": 24000000
+    },
+    {
+     "deduction": 290000,
+     "max_total_income": 24500000
+    },
+    {
+     "deduction": 150000,
+     "max_total_income": 25000000
+    },
+    {
+     "deduction": 0,
+     "max_total_income": null
+    }
+   ]
+  },
+  "components": {
+   "care": {
+    "age_band": [
+     40,
+     64
+    ],
+    "asset_rate": null,
+    "cap": 170000,
+    "income_rate": 0.024,
+    "per_capita": 10400,
+    "per_capita_adult_addon": null,
+    "per_household": 5800
+   },
+   "child": {
+    "asset_rate": null,
+    "cap": 30000,
+    "income_rate": 0.003,
+    "note": "均等割1,300円＋18歳以上均等割100円（市公式『福島市の国保』PDFの税率表で確認。kokuho.info 記事の市公式引用でも『（1,300円＋100円）×被保険者数』と記載）。子ども分は加入者のうち18歳以上の方が対象で、所得割0.30%も18歳未満にはかからない（市公式ページの直接確認は未実施）",
+    "per_capita": 1300,
+    "per_capita_adult_addon": 100,
+    "per_household": 800
+   },
+   "medical": {
+    "asset_rate": null,
+    "cap": 670000,
+    "income_rate": 0.062,
+    "per_capita": 22400,
+    "per_capita_adult_addon": null,
+    "per_household": 16700
+   },
+   "support": {
+    "asset_rate": null,
+    "cap": 260000,
+    "income_rate": 0.028,
+    "per_capita": 9500,
+    "per_capita_adult_addon": null,
+    "per_household": 8100
+   }
+  },
+  "fiscal_year": 2026,
+  "levy_type": "税",
+  "method": "3方式",
+  "rate_pattern_id": "fukushima",
+  "rounding": {
+   "confirmed_at": "2026-11-29",
+   "note": "区分ごとに100円未満切り捨て。市公式『国民健康保険税』ページの計算式のに「100円未満切捨て」と明記（4区分すべて）。条例の端数条項の原文は未確認（福島市例規集は2026-11-29のGemini調査時にアクセス不可）。公式計算例での区分別照合は未実施",
+   "per_component": "floor_100yen",
+   "source_url": "https://www.city.fukushima.fukushima.jp/soshiki/7/1030/2/1460.html"
+  }
+ },
+ "scope_group": "chukakushi",
+ "unconfirmed": [
+  "端数処理の条文上の明記：市公式『国民健康保険税』ページの計算式に区分ごと100円未満切捨てが明記されており、rounding は公式確認済みとした。条例の端数条項の原文は未確認（福島市例規集は2026-11-29のGemini調査時にアクセス不可）",
+  "子ども分均等割の内訳（1,300円＋100円）：2026-11-30に市公式『国民健康保険税』ページ（https://www.city.fukushima.fukushima.jp/soshiki/7/1030/2/1460.html）で直接確認。料率表に均等割額1,300円・100円と明記され、計算式にも『(1,300円＋100円)×被保険者数』とある",
+  "子ども分の18歳以上限定（所得割を含む）：2026-11-30に市公式『国民健康保険税』ページで直接確認。同ページは子ども分を『加入者のうち18歳以上の方が対象』と明記し、計算式の【注釈4】も『対象となるのは18歳以上の被保険者』とある。エンジンの型（per_capita=1,300円＋18歳以上100円、18歳未満は全額軽減）では18歳以上1,400円・18歳未満0円となり、公式の扱いと一致",
+  "多子世帯減免（2人目以降全額減免）の市公式ページでの直接確認（市公式PDF内では該当記載を確認できていない）。ただし議会資料のモデルケース表ケース1（4人世帯・子2人）で均等割の列が2人目無料を反映した値と一致することを手検算で確認（2026-11-29）",
+  "特定世帯・特定継続世帯の平等割額",
+  "公式の静的な計算例・目安表は市公式サイトに見つからず。照合は市公式の国民健康保険税試算サービスの2ケースで実施（tools/verify_fukushima_official.js、10/10）。議会資料『経済民生常任委員会資料』（令和8年6月市議会定例会）9ページのモデルケース検証6ケースは、所得割・均等割・平等割の列ごとの合計表で区分別金額がなく、端数処理も列ごと切捨てのためエンジン（区分ごと切捨て）と100〜200円の差が出る。公式照合には使っていない",
+  "自治体コード07201は全国地方公共団体コード表の標準値。県公式資料・既存JSONでの直接照合は未実施"
+ ]
+}

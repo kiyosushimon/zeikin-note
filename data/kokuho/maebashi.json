@@ -1,0 +1,362 @@
+{
+ "common_rules_applied": {
+  "child_component_under18_exemption": {
+   "note": "子ども分の18歳未満における均等割額は全額軽減（市公式料率表画像の※4に明記）"
+  },
+  "preschool_child_reduction": {
+   "applies_to": [
+    "medical",
+    "support",
+    "child"
+   ],
+   "note": "未就学児の均等割5割減額（市公式料率表画像の※2に明記。市公式『国民健康保険税の軽減・減免』ページの未就学児均等割一覧表でも金額を確認）"
+  },
+  "statutory_reduction": {
+   "applies_to": "均等割額・平等割額",
+   "note": "所得基準による減額（法定軽減）。市公式『国民健康保険税の軽減・減免』ページで判定基準を確認（全国標準と一致）。軽減対象は均等割額及び平等割額",
+   "salary_earner_adjustment": "(給与所得者等の数-1)×100,000円（0未満は0）",
+   "tiers": [
+    {
+     "reduction_rate": 0.7,
+     "threshold_formula": "430,000 + 調整額"
+    },
+    {
+     "reduction_rate": 0.5,
+     "threshold_formula": "430,000 + 調整額 + 310,000×被保険者数"
+    },
+    {
+     "reduction_rate": 0.2,
+     "threshold_formula": "430,000 + 調整額 + 570,000×被保険者数"
+    }
+   ]
+  }
+ },
+ "exceptions": [],
+ "municipality_code": "10201",
+ "name": "前橋市",
+ "official_pages": {
+  "notice_source": "群馬県公式『令和8年度 実際の市町村別国民健康保険税率』PDF（料率の裏取り）",
+  "rate_page": "https://www.city.maebashi.gunma.jp/soshiki/kenko/kokuminkenkohoken/gyomu/3/3/4935.html",
+  "trial_page": "https://www.city.maebashi.gunma.jp/soshiki/kenko/kokuminkenkohoken/gyomu/3/3/47850.html"
+ },
+ "prefecture": "群馬県",
+ "provenance": {
+  "retrieval_method": "manual",
+  "retrieved_at": "2026-11-25",
+  "source_published": "令和8年度",
+  "source_type": "前橋市公式『国民健康保険税（国保税）について』（料率表は画像）＋群馬県公式『令和8年度 実際の市町村別国民健康保険税率』PDFで相互確認",
+  "source_url": "https://www.city.maebashi.gunma.jp/soshiki/kenko/kokuminkenkohoken/gyomu/3/3/4935.html",
+  "verification": {
+   "method": "市公式の国民健康保険税試算システム（サンネットのクラウド試算。市公式『令和8年度国民健康保険税の試算をしたいとき』ページ経由の外部リンク）の2ケースで区分別まで全件一致（tools/verify_maebashi_official.js、10/10）。2026-11-30にライブブラウザで試算システムを実行し公式値を得た。ケースA（単身40歳・給与収入300万円＝294,800円）・ケースB（夫45歳・給与収入400万円＋妻42歳＋子10歳＝487,000円）。子ども分のみの公式試算表（運営協議会諮問資料の世帯別試算税額24ケース）との照合（tools/verify_maebashi_child.js、48チェック全パス）も維持",
+   "reference_url": "https://hscloud.sunnet.co.jp/kokuho_maebashi_R8/",
+   "status": "照合済み",
+   "verified_at": "2026-11-30",
+   "verified_cases": 2,
+   "verified_detail": "市公式試算システムの2ケースで医療・支援・介護・子ども分の区分別金額（端数処理後合計）と合計が全件一致。端数は区分ごと100円未満切捨て（試算システムの『端数処理後合計』列で確認。条例・規則に年税額算定時の直接規定はなく、過去の運営協議会資料2件の数値検算でも区分ごと切捨てを確認）。試算システムには『計算結果はあくまで試算です。』との注意書きあり（長崎市・川口市と同じく公式試算ツールによる照合として扱う）。個人別詳細は参考値のため照合には区分別の『端数処理後合計』を使用。特定世帯・特定継続世帯の平等割額は条例原文で確定し per_household_fixed に反映（医療9,700円・14,550円、支援4,200円・6,300円、介護6,200円一律、子ども400円・600円）"
+  }
+ },
+ "publication_profile": {
+  "official_decision": "2026-04-01（令和8年度税率）",
+  "page_update_month": 4
+ },
+ "rate_pattern_id": "maebashi",
+ "rate_record": {
+  "base_deduction": {
+   "amount": 430000,
+   "note": "課税標準額は各被保険者の総所得金額等から基礎控除を引いた金額の全員分合計（市公式料率表画像の※1に明記。世帯合算方式）。基礎控除は合計所得金額2,400万円以下43万円／2,450万円以下29万円／2,500万円以下15万円／超は適用なし",
+   "tiers": [
+    {
+     "deduction": 430000,
+     "max_total_income": 24000000
+    },
+    {
+     "deduction": 290000,
+     "max_total_income": 24500000
+    },
+    {
+     "deduction": 150000,
+     "max_total_income": 25000000
+    },
+    {
+     "deduction": 0,
+     "max_total_income": null
+    }
+   ]
+  },
+  "components": {
+   "care": {
+    "age_band": [
+     40,
+     64
+    ],
+    "asset_rate": null,
+    "cap": 170000,
+    "income_rate": 0.025,
+    "per_capita": 12200,
+    "per_capita_adult_addon": null,
+    "per_household": 6200,
+    "per_household_fixed": {
+     "tokutei": 6200,
+     "keizoku": 6200
+    }
+   },
+   "child": {
+    "asset_rate": null,
+    "cap": 30000,
+    "income_rate": 0.003,
+    "note": "均等割1,200円＋18歳以上均等割100円（市公式料率表画像の※5に『均等割額に18歳以上均等割額（1人あたり100円）を含んでいます』と明記。表中の均等割1,300円は18歳以上の額）",
+    "per_capita": 1200,
+    "per_capita_adult_addon": 100,
+    "per_household": 800,
+    "per_household_fixed": {
+     "tokutei": 400,
+     "keizoku": 600
+    }
+   },
+   "medical": {
+    "asset_rate": null,
+    "cap": 670000,
+    "income_rate": 0.07,
+    "per_capita": 29000,
+    "per_capita_adult_addon": null,
+    "per_household": 19400,
+    "per_household_fixed": {
+     "tokutei": 9700,
+     "keizoku": 14550
+    }
+   },
+   "support": {
+    "asset_rate": null,
+    "cap": 260000,
+    "income_rate": 0.031,
+    "per_capita": 12600,
+    "per_capita_adult_addon": null,
+    "per_household": 8400,
+    "per_household_fixed": {
+     "tokutei": 4200,
+     "keizoku": 6300
+    }
+   }
+  },
+  "fiscal_year": 2026,
+  "levy_aggregation": "household",
+  "levy_type": "税",
+  "method": "3方式",
+  "rate_pattern_id": "maebashi",
+  "rounding": {
+   "confirmed_at": "2026-11-30",
+   "note": "区分ごと100円未満切捨て。2026-11-30に市公式の試算システム（サンネットのクラウド試算。市公式ページ経由）で2ケースを実行し、『端数処理後合計』列で確認（支援金分 70,290円→70,200円、子ども分 6,870円→6,800円等）。条例・規則に年税額算定時の100円未満切捨ての直接規定はなく、過去の運営協議会資料2件（R1siryou.pdf・3simonsiryo.pdf）の数値検算でも区分ごと切捨てが確認されている（エッジケースで合算後一括切捨てと100円の差が生じ、公式総計は区分ごと切捨てと完全一致）。子ども分の年税額は公式諮問資料の24ケース全てで100円未満切捨てと一致",
+   "per_component": "floor_100yen",
+   "source_url": "https://hscloud.sunnet.co.jp/kokuho_maebashi_R8/"
+  }
+ },
+ "scope_group": "chukakushi",
+ "unconfirmed": [
+  "2026-11-30 Gemini Deep Research: 4区分合算の公式計算例・目安表・モデル世帯は見つからず（市公式サイト国保税案内・試算案内・納税通知書の見方・令和7年度第2回運営協議会資料・広報まえばし令和8年7月号・条例・関連規則を横断探索。試算は外部Webシステムのみ）。2026-11-30に公式試算システムの2ケースで照合済み",
+  "2026-11-29: 前橋市国民健康保険税条例を全文検索し、4区分の課税額の端数処理を定めた条文は見つからず（「切捨て」0件。「切り捨て」は平成21・22年度分の特別徴収の附則第5項のみ。第13条の2は納期分割金額の端数で課税額の端数ではない）。2026-11-30 Gemini Deep Researchで再確認：『前橋市国民健康保険税条例施行規則』という名称の規則は存在しない（例規集体系目次で確認）。関連規則（減免規則・普通徴収に係る納付方法に関する規則・収納嘱託員設置規則）にも年税額算定時の端数処理規定なし。100円未満切捨て自体は2026-11-30に公式試算システムの挙動で確定",
+  "特定世帯・特定継続世帯の平等割額は2026-11-30に条例原文で確定し per_household_fixed に反映済み（医療分 9,700円・14,550円、支援分 4,200円・6,300円、介護分 6,200円一律・減額なし、子ども分 400円・600円。条例第5条の2・第5条の5・第7条の3・第7条の7）。市公式FAQでは減額対象として医療・支援分のみ記載されており子ども分の記載が未反映の可能性あり（条例原文を正とする）。条例第12条の特定世帯平等割に対する法定軽減額（例：医療分・特定継続世帯14,550円に対する7割軽減額10,185円）は全て10円単位の整数で、エンジンの一般則の計算と一致",
+  "非自発的失業者の軽減（給与所得を30/100とみなす）は市公式ページで確認したがエンジン未対応",
+  "2026-11-30 Gemini Deep Research: 令和8年9月30日現在の前橋市国民健康保険税条例と確定済み料率は全項目で完全一致。ただし諮問資料shimon1-1.pdfの比較表では医療分限度額が改正前66万円と表記されており、同日の諮問第2号による改正で現行67万円に引き上げられている。子ども分24ケース表中の5割・2割軽減の所得水準は令和8年度新基準（31万円・57万円）ではなく改正前（令和7年度）基準の上限値と一致（Geminiの検算による推定・注記）。令和7年度第2回『諮問事項2_説明資料』（課税限度額到達目安表）はアクセス不可のため具体値は未確認"
+ ],
+ "verification": {
+  "maebashi_child_component_2026-11-29": {
+   "cases": [
+    {
+     "desc": "1人世帯 所得430000円（7割軽減）",
+     "expected": {
+      "child": 600,
+      "monthly": 50
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "1人世帯 所得735000円（5割軽減）",
+     "expected": {
+      "child": 1900,
+      "monthly": 158
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "1人世帯 所得990000円（2割軽減）",
+     "expected": {
+      "child": 3300,
+      "monthly": 275
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "1人世帯 所得3000000円（軽減なし）",
+     "expected": {
+      "child": 9800,
+      "monthly": 816
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "1人世帯 所得6000000円（軽減なし）",
+     "expected": {
+      "child": 18800,
+      "monthly": 1566
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "1人世帯 所得9000000円（軽減なし）",
+     "expected": {
+      "child": 27800,
+      "monthly": 2316
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "2人世帯 所得430000円（7割軽減）",
+     "expected": {
+      "child": 1000,
+      "monthly": 83
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "2人世帯 所得1040000円（5割軽減）",
+     "expected": {
+      "child": 3500,
+      "monthly": 291
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "2人世帯 所得1550000円（2割軽減）",
+     "expected": {
+      "child": 6000,
+      "monthly": 500
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "2人世帯 所得3000000円（軽減なし）",
+     "expected": {
+      "child": 11100,
+      "monthly": 925
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "2人世帯 所得6000000円（軽減なし）",
+     "expected": {
+      "child": 20100,
+      "monthly": 1675
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "2人世帯 所得9000000円（軽減なし）",
+     "expected": {
+      "child": 29100,
+      "monthly": 2425
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "3人世帯 所得430000円（7割軽減）",
+     "expected": {
+      "child": 1400,
+      "monthly": 116
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "3人世帯 所得1345000円（5割軽減）",
+     "expected": {
+      "child": 5000,
+      "monthly": 416
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "3人世帯 所得2110000円（2割軽減）",
+     "expected": {
+      "child": 8800,
+      "monthly": 733
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "3人世帯 所得3000000円（軽減なし）",
+     "expected": {
+      "child": 12400,
+      "monthly": 1033
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "3人世帯 所得6000000円（軽減なし）",
+     "expected": {
+      "child": 21400,
+      "monthly": 1783
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "3人世帯 所得9000000円（軽減なし）",
+     "expected": {
+      "child": 30000,
+      "monthly": 2500
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "4人世帯 所得430000円（7割軽減）",
+     "expected": {
+      "child": 1800,
+      "monthly": 150
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "4人世帯 所得1650000円（5割軽減）",
+     "expected": {
+      "child": 6600,
+      "monthly": 550
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "4人世帯 所得2670000円（2割軽減）",
+     "expected": {
+      "child": 11500,
+      "monthly": 958
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "4人世帯 所得3000000円（軽減なし）",
+     "expected": {
+      "child": 13700,
+      "monthly": 1141
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "4人世帯 所得6000000円（軽減なし）",
+     "expected": {
+      "child": 22700,
+      "monthly": 1891
+     },
+     "result": "完全一致"
+    },
+    {
+     "desc": "4人世帯 所得9000000円（軽減なし）",
+     "expected": {
+      "child": 30000,
+      "monthly": 2500
+     },
+     "result": "完全一致"
+    }
+   ],
+   "method": "公式諮問資料の子ども分世帯別試算税額24ケースとエンジン照合（Gemini Deep Researchで資料を特定し、クマエモンがPDF実物とエンジンで検算）",
+   "note": "4区分合算の照合ではない。子ども分のみの部分照合。月額は年税額÷12の1円未満切捨て。",
+   "source": "https://www.city.maebashi.gunma.jp/material/files/group/44/shimon1-1.pdf"
+  }
+ }
+}
