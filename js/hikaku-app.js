@@ -128,7 +128,11 @@ var CITIES = [
 { file: 'toyohashi', label: '豊橋市（愛知県）', roundingUnit: 100},
 { file: 'naha', label: '那覇市（沖縄県）', roundingUnit: 100},
 { file: 'fukui', label: '福井市（福井県）', roundingUnit: 100},
-{ file: 'tsu', label: '津市（三重県）', roundingUnit: 10}
+{ file: 'tsu', label: '津市（三重県）', roundingUnit: 10},
+{ file: 'tokushima', label: '徳島市（徳島県）', roundingUnit: 100},
+{ file: 'sasebo', label: '佐世保市（長崎県）', roundingUnit: 100},
+{ file: 'matsumoto', label: '松本市（長野県）', roundingUnit: 100},
+{ file: 'tottori', label: '鳥取市（鳥取県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
