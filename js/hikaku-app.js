@@ -123,7 +123,10 @@ var CITIES = [
 { file: 'fukushima', label: '福島市（福島県）', roundingUnit: 100},
 { file: 'gifu', label: '岐阜市（岐阜県）', roundingUnit: 10},
 { file: 'hachioji', label: '八王子市（東京都）', roundingUnit: 100},
-{ file: 'maebashi', label: '前橋市（群馬県）', roundingUnit: 100}
+{ file: 'maebashi', label: '前橋市（群馬県）', roundingUnit: 100},
+{ file: 'yokosuka', label: '横須賀市（神奈川県）', roundingUnit: 1},
+{ file: 'toyohashi', label: '豊橋市（愛知県）', roundingUnit: 100},
+{ file: 'naha', label: '那覇市（沖縄県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
