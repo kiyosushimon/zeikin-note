@@ -112,14 +112,14 @@
     "single": 868430,
     "singleMonthly": 72369,
     "couple": 917140,
-    "median": 876617,
-    "diff": -8187
+    "median": 874802,
+    "diff": -6372
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 310700,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -240,14 +240,14 @@
     "single": 736700,
     "singleMonthly": 61391,
     "couple": 772100,
-    "median": 876617,
-    "diff": -139917
+    "median": 874802,
+    "diff": -138102
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 286150,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -373,14 +373,14 @@
     "single": 750300,
     "singleMonthly": 62525,
     "couple": 802800,
-    "median": 876617,
-    "diff": -126317
+    "median": 874802,
+    "diff": -124502
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 269600,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -501,14 +501,14 @@
     "single": 782619,
     "singleMonthly": 65218,
     "couple": 826019,
-    "median": 876617,
-    "diff": -93998
+    "median": 874802,
+    "diff": -92183
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 289209,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -629,14 +629,14 @@
     "single": 878710,
     "singleMonthly": 73225,
     "couple": 963060,
-    "median": 876617,
-    "diff": 2093
+    "median": 874802,
+    "diff": 3908
    }
   ],
   "prefRank": 2,
   "prefCount": 5,
   "prefMean": 298498,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -774,14 +774,14 @@
     "single": 818000,
     "singleMonthly": 68166,
     "couple": 855600,
-    "median": 876617,
-    "diff": -58617
+    "median": 874802,
+    "diff": -56802
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 276500,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -902,14 +902,14 @@
     "single": 877833,
     "singleMonthly": 73152,
     "couple": 924053,
-    "median": 876617,
-    "diff": 1216
+    "median": 874802,
+    "diff": 3031
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 296036,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -1035,14 +1035,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -1332,14 +1332,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -1629,14 +1629,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -1926,14 +1926,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -2223,14 +2223,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -2520,14 +2520,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -2817,14 +2817,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -3114,14 +3114,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -3411,14 +3411,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -3708,14 +3708,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -4005,14 +4005,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -4302,14 +4302,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -4599,14 +4599,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -4896,14 +4896,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -5193,14 +5193,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -5490,14 +5490,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -5787,14 +5787,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -6084,14 +6084,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -6381,14 +6381,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -6678,14 +6678,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -6975,14 +6975,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -7272,14 +7272,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -7569,14 +7569,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -7866,14 +7866,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -8163,14 +8163,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -8460,14 +8460,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -8757,14 +8757,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -9054,14 +9054,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -9351,14 +9351,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -9648,14 +9648,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -9945,14 +9945,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -10242,14 +10242,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -10539,14 +10539,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -10836,14 +10836,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -11133,14 +11133,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -11430,14 +11430,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -11727,14 +11727,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -12024,14 +12024,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -12321,14 +12321,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -12618,14 +12618,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -12915,14 +12915,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -13212,14 +13212,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -13509,14 +13509,14 @@
     "single": 812800,
     "singleMonthly": 67733,
     "couple": 888800,
-    "median": 876617,
-    "diff": -63817
+    "median": 874802,
+    "diff": -62002
    }
   ],
   "prefRank": 2,
   "prefCount": 3,
   "prefMean": 281567,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -13646,14 +13646,14 @@
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 876617,
-    "diff": 110288
+    "median": 874802,
+    "diff": 112103
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -13943,14 +13943,14 @@
     "single": 866980,
     "singleMonthly": 72248,
     "couple": 900980,
-    "median": 876617,
-    "diff": -9637
+    "median": 874802,
+    "diff": -7822
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 303365,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14076,14 +14076,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14289,14 +14289,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14502,14 +14502,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14715,14 +14715,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14928,14 +14928,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -15141,14 +15141,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -15354,14 +15354,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -15567,14 +15567,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -15780,14 +15780,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -15993,14 +15993,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -16206,14 +16206,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -16419,14 +16419,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -16632,14 +16632,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -16845,14 +16845,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17058,14 +17058,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17271,14 +17271,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17484,14 +17484,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17697,14 +17697,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17910,14 +17910,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18123,14 +18123,14 @@
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 876617,
-    "diff": -54077
+    "median": 874802,
+    "diff": -52262
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18336,14 +18336,14 @@
     "single": 717250,
     "singleMonthly": 59770,
     "couple": 761370,
-    "median": 876617,
-    "diff": -159367
+    "median": 874802,
+    "diff": -157552
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 255800,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18464,14 +18464,14 @@
     "single": 754600,
     "singleMonthly": 62883,
     "couple": 807300,
-    "median": 876617,
-    "diff": -122017
+    "median": 874802,
+    "diff": -120202
    }
   ],
   "prefRank": 5,
   "prefCount": 5,
   "prefMean": 298498,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18609,14 +18609,14 @@
     "single": 906900,
     "singleMonthly": 75575,
     "couple": 951300,
-    "median": 876617,
-    "diff": 30283
+    "median": 874802,
+    "diff": 32098
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 312000,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18737,14 +18737,14 @@
     "single": 837140,
     "singleMonthly": 69761,
     "couple": 881440,
-    "median": 876617,
-    "diff": -39477
+    "median": 874802,
+    "diff": -37662
    }
   ],
   "prefRank": 3,
   "prefCount": 3,
   "prefMean": 306992,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18874,14 +18874,14 @@
     "single": 857880,
     "singleMonthly": 71490,
     "couple": 894740,
-    "median": 876617,
-    "diff": -18737
+    "median": 874802,
+    "diff": -16922
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 298100,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19002,14 +19002,14 @@
     "single": 929800,
     "singleMonthly": 77483,
     "couple": 981000,
-    "median": 876617,
-    "diff": 53183
+    "median": 874802,
+    "diff": 54998
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 321100,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19130,14 +19130,14 @@
     "single": 931140,
     "singleMonthly": 77595,
     "couple": 976450,
-    "median": 876617,
-    "diff": 54523
+    "median": 874802,
+    "diff": 56338
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 325260,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19258,14 +19258,14 @@
     "single": 889400,
     "singleMonthly": 74116,
     "couple": 949400,
-    "median": 876617,
-    "diff": 12783
+    "median": 874802,
+    "diff": 14598
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 319900,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19386,14 +19386,14 @@
     "single": 884300,
     "singleMonthly": 73691,
     "couple": 930800,
-    "median": 876617,
-    "diff": 7683
+    "median": 874802,
+    "diff": 9498
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 304500,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19514,14 +19514,14 @@
     "single": 966400,
     "singleMonthly": 80533,
     "couple": 1007100,
-    "median": 876617,
-    "diff": 89783
+    "median": 874802,
+    "diff": 91598
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 329000,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19642,14 +19642,14 @@
     "single": 875400,
     "singleMonthly": 72950,
     "couple": 916400,
-    "median": 876617,
-    "diff": -1217
+    "median": 874802,
+    "diff": 598
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 312600,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19770,14 +19770,14 @@
     "single": 893200,
     "singleMonthly": 74433,
     "couple": 944700,
-    "median": 876617,
-    "diff": 16583
+    "median": 874802,
+    "diff": 18398
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 316000,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19898,14 +19898,14 @@
     "single": 863313,
     "singleMonthly": 71942,
     "couple": 907040,
-    "median": 876617,
-    "diff": -13304
+    "median": 874802,
+    "diff": -11489
    }
   ],
   "prefRank": 1,
   "prefCount": 3,
   "prefMean": 306992,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20035,14 +20035,14 @@
     "single": 912171,
     "singleMonthly": 76014,
     "couple": 961131,
-    "median": 876617,
-    "diff": 35554
+    "median": 874802,
+    "diff": 37369
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 319347,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20163,14 +20163,14 @@
     "single": 807270,
     "singleMonthly": 67272,
     "couple": 853900,
-    "median": 876617,
-    "diff": -69347
+    "median": 874802,
+    "diff": -67532
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 296036,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20296,14 +20296,14 @@
     "single": 846362,
     "singleMonthly": 70530,
     "couple": 893078,
-    "median": 876617,
-    "diff": -30255
+    "median": 874802,
+    "diff": -28440
    }
   ],
   "prefRank": 2,
   "prefCount": 3,
   "prefMean": 306992,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20433,14 +20433,14 @@
     "single": 793100,
     "singleMonthly": 66091,
     "couple": 872500,
-    "median": 876617,
-    "diff": -83517
+    "median": 874802,
+    "diff": -81702
    }
   ],
   "prefRank": 3,
   "prefCount": 3,
   "prefMean": 281567,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20570,14 +20570,14 @@
     "single": 897600,
     "singleMonthly": 74800,
     "couple": 948100,
-    "median": 876617,
-    "diff": 20983
+    "median": 874802,
+    "diff": 22798
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 286150,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20703,14 +20703,14 @@
     "single": 857850,
     "singleMonthly": 71487,
     "couple": 890030,
-    "median": 876617,
-    "diff": -18767
+    "median": 874802,
+    "diff": -16952
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 290730,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20831,14 +20831,14 @@
     "single": 775200,
     "singleMonthly": 64600,
     "couple": 837900,
-    "median": 876617,
-    "diff": -101417
+    "median": 874802,
+    "diff": -99602
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 265115,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20964,14 +20964,14 @@
     "single": 722100,
     "singleMonthly": 60175,
     "couple": 793500,
-    "median": 876617,
-    "diff": -154517
+    "median": 874802,
+    "diff": -152702
    }
   ],
   "prefRank": 22,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21177,14 +21177,14 @@
     "single": 792800,
     "singleMonthly": 66066,
     "couple": 844500,
-    "median": 876617,
-    "diff": -83817
+    "median": 874802,
+    "diff": -82002
    }
   ],
   "prefRank": 3,
   "prefCount": 5,
   "prefMean": 298498,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21322,14 +21322,14 @@
     "single": 840950,
     "singleMonthly": 70079,
     "couple": 888810,
-    "median": 876617,
-    "diff": -35667
+    "median": 874802,
+    "diff": -33852
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 303365,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21455,14 +21455,14 @@
     "single": 834200,
     "singleMonthly": 69516,
     "couple": 873900,
-    "median": 876617,
-    "diff": -42417
+    "median": 874802,
+    "diff": -40602
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 274050,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21588,14 +21588,14 @@
     "single": 854000,
     "singleMonthly": 71166,
     "couple": 917300,
-    "median": 876617,
-    "diff": -22617
+    "median": 874802,
+    "diff": -20802
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 284900,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21716,14 +21716,14 @@
     "single": 744670,
     "singleMonthly": 62055,
     "couple": 812370,
-    "median": 876617,
-    "diff": -131947
+    "median": 874802,
+    "diff": -130132
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 265115,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21849,14 +21849,14 @@
     "single": 874204,
     "singleMonthly": 72850,
     "couple": 925715,
-    "median": 876617,
-    "diff": -2413
+    "median": 874802,
+    "diff": -598
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 318916,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21977,14 +21977,14 @@
     "single": 747400,
     "singleMonthly": 62283,
     "couple": 796400,
-    "median": 876617,
-    "diff": -129217
+    "median": 874802,
+    "diff": -127402
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 282400,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22110,14 +22110,14 @@
     "single": 918900,
     "singleMonthly": 76575,
     "couple": 949900,
-    "median": 876617,
-    "diff": 42283
+    "median": 874802,
+    "diff": 44098
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 322100,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22238,14 +22238,14 @@
     "single": 813370,
     "singleMonthly": 67780,
     "couple": 864970,
-    "median": 876617,
-    "diff": -63247
+    "median": 874802,
+    "diff": -61432
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 301450,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22371,14 +22371,14 @@
     "single": 915200,
     "singleMonthly": 76266,
     "couple": 966400,
-    "median": 876617,
-    "diff": 38583
+    "median": 874802,
+    "diff": 40398
    }
   ],
   "prefRank": 1,
   "prefCount": 5,
   "prefMean": 298498,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22516,14 +22516,14 @@
     "single": 807600,
     "singleMonthly": 67300,
     "couple": 886100,
-    "median": 876617,
-    "diff": -69017
+    "median": 874802,
+    "diff": -67202
    }
   ],
   "prefRank": 1,
   "prefCount": 3,
   "prefMean": 281567,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22653,14 +22653,14 @@
     "single": 781312,
     "singleMonthly": 65109,
     "couple": 835859,
-    "median": 876617,
-    "diff": -95305
+    "median": 874802,
+    "diff": -93490
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 281512,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22781,14 +22781,14 @@
     "single": 738300,
     "singleMonthly": 61525,
     "couple": 782000,
-    "median": 876617,
-    "diff": -138317
+    "median": 874802,
+    "diff": -136502
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 274050,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22914,14 +22914,14 @@
     "single": 758080,
     "singleMonthly": 63173,
     "couple": 804850,
-    "median": 876617,
-    "diff": -118537
+    "median": 874802,
+    "diff": -116722
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 278670,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23042,14 +23042,14 @@
     "single": 816000,
     "singleMonthly": 68000,
     "couple": 893600,
-    "median": 876617,
-    "diff": -60617
+    "median": 874802,
+    "diff": -58802
    }
   ],
   "prefRank": 21,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23255,14 +23255,14 @@
     "single": 777500,
     "singleMonthly": 64791,
     "couple": 826300,
-    "median": 876617,
-    "diff": -99117
+    "median": 874802,
+    "diff": -97302
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 277700,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23383,20 +23383,25 @@
     "single": 914630,
     "singleMonthly": 76219,
     "couple": 960613,
-    "median": 876617,
-    "diff": 38013
+    "median": 874802,
+    "diff": 39828
    }
   ],
   "prefRank": 1,
-  "prefCount": 1,
-  "prefMean": 331240,
-  "allMean": 317717,
+  "prefCount": 2,
+  "prefMean": 322005,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
    "0.2": 1650000
   },
-  "neighbors": []
+  "neighbors": [
+   {
+    "slug": "tsu",
+    "total": 312770
+   }
+  ]
  },
  "maebashi": {
   "slug": "maebashi",
@@ -23511,14 +23516,14 @@
     "single": 821200,
     "singleMonthly": 68433,
     "couple": 874000,
-    "median": 876617,
-    "diff": -55417
+    "median": 874802,
+    "diff": -53602
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 282400,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23644,14 +23649,14 @@
     "single": 810900,
     "singleMonthly": 67575,
     "couple": 841500,
-    "median": 876617,
-    "diff": -65717
+    "median": 874802,
+    "diff": -63902
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 275300,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23772,14 +23777,14 @@
     "single": 790200,
     "singleMonthly": 65850,
     "couple": 839100,
-    "median": 876617,
-    "diff": -86417
+    "median": 874802,
+    "diff": -84602
    }
   ],
   "prefRank": 4,
   "prefCount": 5,
   "prefMean": 298498,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23917,14 +23922,14 @@
     "single": 853505,
     "singleMonthly": 71125,
     "couple": 886603,
-    "median": 876617,
-    "diff": -23112
+    "median": 874802,
+    "diff": -21297
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 301450,
-  "allMean": 317717,
+  "allMean": 317226,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23934,6 +23939,267 @@
    {
     "slug": "fujisawa",
     "total": 289100
+   }
+  ]
+ },
+ "fukui": {
+  "slug": "fukui",
+  "name": "福井市",
+  "repTotal": 265700,
+  "repComponents": {
+   "medical": 141100,
+   "support": 60700,
+   "care": 60600,
+   "child": 3300
+  },
+  "hayami": [
+   {
+    "rev": 150,
+    "young": 86600,
+    "mid": 111900,
+    "couple": 113000
+   },
+   {
+    "rev": 200,
+    "young": 141500,
+    "mid": 183100,
+    "couple": 206600
+   },
+   {
+    "rev": 250,
+    "young": 173300,
+    "mid": 224400,
+    "couple": 273400
+   },
+   {
+    "rev": 300,
+    "young": 205100,
+    "mid": 265700,
+    "couple": 314700
+   },
+   {
+    "rev": 400,
+    "young": 272400,
+    "mid": 353100,
+    "couple": 402100
+   },
+   {
+    "rev": 500,
+    "young": 345200,
+    "mid": 447700,
+    "couple": 496700
+   },
+   {
+    "rev": 600,
+    "young": 418000,
+    "mid": 542200,
+    "couple": 591200
+   },
+   {
+    "rev": 800,
+    "young": 576500,
+    "mid": 746500,
+    "couple": 784100
+   }
+  ],
+  "example": {
+   "revenue": 3000000,
+   "income": 2020000,
+   "deduction": 980000,
+   "baseDeduction": 430000,
+   "base": 1590000
+  },
+  "qa": [
+   {
+    "rev": 200,
+    "single": 183100,
+    "singleMonthly": 15258,
+    "couple": 206600,
+    "median": 213506,
+    "diff": -30406
+   },
+   {
+    "rev": 300,
+    "single": 265700,
+    "singleMonthly": 22141,
+    "couple": 314700,
+    "median": 311350,
+    "diff": -45650
+   },
+   {
+    "rev": 400,
+    "single": 353100,
+    "singleMonthly": 29425,
+    "couple": 402100,
+    "median": 414406,
+    "diff": -61306
+   },
+   {
+    "rev": 500,
+    "single": 447700,
+    "singleMonthly": 37308,
+    "couple": 496700,
+    "median": 525955,
+    "diff": -78255
+   },
+   {
+    "rev": 600,
+    "single": 542200,
+    "singleMonthly": 45183,
+    "couple": 591200,
+    "median": 637245,
+    "diff": -95045
+   },
+   {
+    "rev": 800,
+    "single": 746500,
+    "singleMonthly": 62208,
+    "couple": 784100,
+    "median": 874802,
+    "diff": -128302
+   }
+  ],
+  "prefRank": 1,
+  "prefCount": 1,
+  "prefMean": 265700,
+  "allMean": 317226,
+  "thresholds": {
+   "0.7": 1080000,
+   "0.5": 1390000,
+   "0.2": 1650000
+  },
+  "neighbors": []
+ },
+ "tsu": {
+  "slug": "tsu",
+  "name": "津市",
+  "repTotal": 312770,
+  "repComponents": {
+   "medical": 177900,
+   "support": 64210,
+   "care": 64610,
+   "child": 6050
+  },
+  "hayami": [
+   {
+    "rev": 150,
+    "young": 103440,
+    "mid": 130420,
+    "couple": 130300
+   },
+   {
+    "rev": 200,
+    "young": 170040,
+    "mid": 214350,
+    "couple": 239130
+   },
+   {
+    "rev": 250,
+    "young": 209100,
+    "mid": 263560,
+    "couple": 316850
+   },
+   {
+    "rev": 300,
+    "young": 248160,
+    "mid": 312770,
+    "couple": 366060
+   },
+   {
+    "rev": 400,
+    "young": 330740,
+    "mid": 416810,
+    "couple": 470100
+   },
+   {
+    "rev": 500,
+    "young": 420020,
+    "mid": 529290,
+    "couple": 582580
+   },
+   {
+    "rev": 600,
+    "young": 509300,
+    "mid": 641770,
+    "couple": 695060
+   },
+   {
+    "rev": 800,
+    "young": 703490,
+    "mid": 873490,
+    "couple": 914280
+   }
+  ],
+  "example": {
+   "revenue": 3000000,
+   "income": 2020000,
+   "deduction": 980000,
+   "baseDeduction": 430000,
+   "base": 1590000
+  },
+  "qa": [
+   {
+    "rev": 200,
+    "single": 214350,
+    "singleMonthly": 17862,
+    "couple": 239130,
+    "median": 213506,
+    "diff": 844
+   },
+   {
+    "rev": 300,
+    "single": 312770,
+    "singleMonthly": 26064,
+    "couple": 366060,
+    "median": 311350,
+    "diff": 1420
+   },
+   {
+    "rev": 400,
+    "single": 416810,
+    "singleMonthly": 34734,
+    "couple": 470100,
+    "median": 414406,
+    "diff": 2404
+   },
+   {
+    "rev": 500,
+    "single": 529290,
+    "singleMonthly": 44107,
+    "couple": 582580,
+    "median": 525955,
+    "diff": 3335
+   },
+   {
+    "rev": 600,
+    "single": 641770,
+    "singleMonthly": 53480,
+    "couple": 695060,
+    "median": 637245,
+    "diff": 4525
+   },
+   {
+    "rev": 800,
+    "single": 873490,
+    "singleMonthly": 72790,
+    "couple": 914280,
+    "median": 874802,
+    "diff": -1312
+   }
+  ],
+  "prefRank": 2,
+  "prefCount": 2,
+  "prefMean": 322005,
+  "allMean": 317226,
+  "thresholds": {
+   "0.7": 1080000,
+   "0.5": 1390000,
+   "0.2": 1650000
+  },
+  "neighbors": [
+   {
+    "slug": "yokkaichi",
+    "total": 331240
    }
   ]
  }
