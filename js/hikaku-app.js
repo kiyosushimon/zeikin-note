@@ -126,7 +126,9 @@ var CITIES = [
 { file: 'maebashi', label: '前橋市（群馬県）', roundingUnit: 100},
 { file: 'yokosuka', label: '横須賀市（神奈川県）', roundingUnit: 1},
 { file: 'toyohashi', label: '豊橋市（愛知県）', roundingUnit: 100},
-{ file: 'naha', label: '那覇市（沖縄県）', roundingUnit: 100}
+{ file: 'naha', label: '那覇市（沖縄県）', roundingUnit: 100},
+{ file: 'fukui', label: '福井市（福井県）', roundingUnit: 100},
+{ file: 'tsu', label: '津市（三重県）', roundingUnit: 10}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 

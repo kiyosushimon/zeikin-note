@@ -22,7 +22,7 @@ var t = $('toast'); t.textContent = msg; t.classList.add('show');
 setTimeout(function () { t.classList.remove('show');}, 5000);
 }
 
-/* 国保対応125自治体（js/kokuho-app.js の CITIES と同じ対応表を共用） */
+/* 国保対応127自治体（js/kokuho-app.js の CITIES と同じ対応表を共用） */
 var CITIES = {
 nagoya: { label: '名古屋市', roundingUnit: 10},
 osaka: { label: '大阪市', roundingUnit: 1},
@@ -148,7 +148,9 @@ hachioji: { label: '八王子市', roundingUnit: 100},
 maebashi: { label: '前橋市', roundingUnit: 100},
 yokosuka: { label: '横須賀市', roundingUnit: 1},
 toyohashi: { label: '豊橋市', roundingUnit: 100},
-naha: { label: '那覇市', roundingUnit: 100}
+naha: { label: '那覇市', roundingUnit: 100},
+fukui: { label: '福井市', roundingUnit: 100},
+tsu: { label: '津市', roundingUnit: 10}
 };
 /* 住民税の精密計算ができる6市（data/juminzei/cities.json の実レコードを使う） */
 var JUMINZEI_PRECISE = {
@@ -166,7 +168,7 @@ nagano: '長野県', kurume: '福岡県', kawagoe: '埼玉県',
 machida: '東京都', kashiwa: '千葉県', okazaki: '愛知県',
 asahikawa: '北海道', iwaki: '福島県', mito: '茨城県', hiroshima: '広島県', funabashi: '千葉県', takasaki: '群馬県',
 otsu: '滋賀県', fujisawa: '神奈川県', ichinomiya: '愛知県', akita: '秋田県', kawaguchi: '埼玉県',
-utsunomiya: '栃木県', yokkaichi: '三重県', fukushima: '福島県', gifu: '岐阜県', hachioji: '東京都', maebashi: '群馬県', yokosuka: '神奈川県', toyohashi: '愛知県', naha: '沖縄県'
+utsunomiya: '栃木県', yokkaichi: '三重県', fukushima: '福島県', gifu: '岐阜県', hachioji: '東京都', maebashi: '群馬県', yokosuka: '神奈川県', toyohashi: '愛知県', naha: '沖縄県', fukui: '福井県', tsu: '三重県'
 };
 function cityPrefecture(key) {
 if (CITY_PREFECTURE[key]) return CITY_PREFECTURE[key];
@@ -318,7 +320,7 @@ function kindBadge(kind) { return ' <span class="badge">' + kind + '</span>';}
 function render(input, r) {
 if (r.errors.indexOf('age-reselect-required') >= 0) { renderAgeReselect(); return;}
 if (r.errors.indexOf('kokuho-unavailable') >= 0) {
-$('formError').innerHTML = '<div class="error">自営業コースは、国民健康保険料のデータがある自治体（対応125自治体）でのみ計算できます。お住まいの自治体が「その他」の場合は、会社員コースか、<a href="../kokuho/">国民健康保険料シミュレーター</a>の対応状況をご確認ください。</div>';
+$('formError').innerHTML = '<div class="error">自営業コースは、国民健康保険料のデータがある自治体（対応127自治体）でのみ計算できます。お住まいの自治体が「その他」の場合は、会社員コースか、<a href="../kokuho/">国民健康保険料シミュレーター</a>の対応状況をご確認ください。</div>';
 $('totalBig').textContent = '— 円';
 $('resultRows').innerHTML = '';
 $('selfIncomeTaxNote').textContent = '';
@@ -728,7 +730,7 @@ fetch('../data/kenpo/rates-2026.json').then(function (r) { return r.json();}),
 fetch('../data/shaho/params-2026.json').then(function (r) { return r.json();})
 ]).then(function (ds) {
 DATA = { tables: ds[0], juminzeiRules: ds[1], juminzeiCities: ds[2], kenpo: ds[3], shahoParams: ds[4]};
-/* 自治体セレクト（国保対応125自治体＋その他） */
+/* 自治体セレクト（国保対応127自治体＋その他） */
 var citySel = $('cityKey');
 Object.keys(CITIES).forEach(function (key) {
 var o = document.createElement('option');
