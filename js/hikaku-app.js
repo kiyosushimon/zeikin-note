@@ -132,7 +132,9 @@ var CITIES = [
 { file: 'tokushima', label: '徳島市（徳島県）', roundingUnit: 100},
 { file: 'sasebo', label: '佐世保市（長崎県）', roundingUnit: 100},
 { file: 'matsumoto', label: '松本市（長野県）', roundingUnit: 100},
-{ file: 'tottori', label: '鳥取市（鳥取県）', roundingUnit: 100}
+{ file: 'tottori', label: '鳥取市（鳥取県）', roundingUnit: 100},
+{ file: 'matsudo', label: '松戸市（千葉県）', roundingUnit: 10},
+{ file: 'ichikawa', label: '市川市（千葉県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
