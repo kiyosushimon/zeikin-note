@@ -136,7 +136,8 @@ var CITIES = [
 { file: 'matsudo', label: '松戸市（千葉県）', roundingUnit: 10},
 { file: 'ichikawa', label: '市川市（千葉県）', roundingUnit: 100},
 { file: 'nagaoka', label: '長岡市（新潟県）', roundingUnit: 100},
-{ file: 'shimonoseki', label: '下関市（山口県）', roundingUnit: 100}
+{ file: 'shimonoseki', label: '下関市（山口県）', roundingUnit: 100},
+{ file: 'chigasaki', label: '茅ヶ崎市（神奈川県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
