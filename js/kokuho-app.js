@@ -142,7 +142,8 @@ tottori: { label: '鳥取市', roundingUnit: 100},
 matsudo: { label: '松戸市', roundingUnit: 10},
 ichikawa: { label: '市川市', roundingUnit: 100},
 nagaoka: { label: '長岡市', roundingUnit: 100},
-shimonoseki: { label: '下関市', roundingUnit: 100}
+shimonoseki: { label: '下関市', roundingUnit: 100},
+chigasaki: { label: '茅ヶ崎市', roundingUnit: 100}
 };
 var COMP_LABEL = { medical: '医療分', support: '後期高齢者支援金分', care: '介護分', child: '子ども・子育て支援金分'};
 
