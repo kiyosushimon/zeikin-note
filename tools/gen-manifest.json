@@ -72,54 +72,54 @@
     "single": 215010,
     "singleMonthly": 17917,
     "couple": 235300,
-    "median": 209111,
-    "diff": 5899
+    "median": 209066,
+    "diff": 5944
    },
    {
     "rev": 300,
     "single": 310700,
     "singleMonthly": 25891,
     "couple": 359410,
-    "median": 306792,
-    "diff": 3908
+    "median": 305646,
+    "diff": 5054
    },
    {
     "rev": 400,
     "single": 411860,
     "singleMonthly": 34321,
     "couple": 460570,
-    "median": 409700,
-    "diff": 2160
+    "median": 408350,
+    "diff": 3510
    },
    {
     "rev": 500,
     "single": 521220,
     "singleMonthly": 43435,
     "couple": 569930,
-    "median": 520000,
-    "diff": 1220
+    "median": 519926,
+    "diff": 1294
    },
    {
     "rev": 600,
     "single": 630580,
     "singleMonthly": 52548,
     "couple": 679290,
-    "median": 630580,
-    "diff": 0
+    "median": 629190,
+    "diff": 1390
    },
    {
     "rev": 800,
     "single": 868430,
     "singleMonthly": 72369,
     "couple": 917140,
-    "median": 868430,
-    "diff": 0
+    "median": 867705,
+    "diff": 725
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 310700,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -200,54 +200,54 @@
     "single": 181800,
     "singleMonthly": 15150,
     "couple": 199100,
-    "median": 209111,
-    "diff": -27311
+    "median": 209066,
+    "diff": -27266
    },
    {
     "rev": 300,
     "single": 263100,
     "singleMonthly": 21925,
     "couple": 304500,
-    "median": 306792,
-    "diff": -43692
+    "median": 305646,
+    "diff": -42546
    },
    {
     "rev": 400,
     "single": 348900,
     "singleMonthly": 29075,
     "couple": 390300,
-    "median": 409700,
-    "diff": -60800
+    "median": 408350,
+    "diff": -59450
    },
    {
     "rev": 500,
     "single": 441900,
     "singleMonthly": 36825,
     "couple": 483300,
-    "median": 520000,
-    "diff": -78100
+    "median": 519926,
+    "diff": -78026
    },
    {
     "rev": 600,
     "single": 534600,
     "singleMonthly": 44550,
     "couple": 576100,
-    "median": 630580,
-    "diff": -95980
+    "median": 629190,
+    "diff": -94590
    },
    {
     "rev": 800,
     "single": 736700,
     "singleMonthly": 61391,
     "couple": 772100,
-    "median": 868430,
-    "diff": -131730
+    "median": 867705,
+    "diff": -131005
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 286150,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -333,54 +333,54 @@
     "single": 187200,
     "singleMonthly": 15600,
     "couple": 212700,
-    "median": 209111,
-    "diff": -21911
+    "median": 209066,
+    "diff": -21866
    },
    {
     "rev": 300,
     "single": 269600,
     "singleMonthly": 22466,
     "couple": 322100,
-    "median": 306792,
-    "diff": -37192
+    "median": 305646,
+    "diff": -36046
    },
    {
     "rev": 400,
     "single": 356700,
     "singleMonthly": 29725,
     "couple": 409200,
-    "median": 409700,
-    "diff": -53000
+    "median": 408350,
+    "diff": -51650
    },
    {
     "rev": 500,
     "single": 451000,
     "singleMonthly": 37583,
     "couple": 503500,
-    "median": 520000,
-    "diff": -69000
+    "median": 519926,
+    "diff": -68926
    },
    {
     "rev": 600,
     "single": 545200,
     "singleMonthly": 45433,
     "couple": 597700,
-    "median": 630580,
-    "diff": -85380
+    "median": 629190,
+    "diff": -83990
    },
    {
     "rev": 800,
     "single": 750300,
     "singleMonthly": 62525,
     "couple": 802800,
-    "median": 868430,
-    "diff": -118130
+    "median": 867705,
+    "diff": -117405
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 269600,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -461,54 +461,54 @@
     "single": 201639,
     "singleMonthly": 16803,
     "couple": 234539,
-    "median": 209111,
-    "diff": -7472
+    "median": 209066,
+    "diff": -7427
    },
    {
     "rev": 300,
     "single": 289209,
     "singleMonthly": 24100,
     "couple": 352909,
-    "median": 306792,
-    "diff": -17583
+    "median": 305646,
+    "diff": -16437
    },
    {
     "rev": 400,
     "single": 381783,
     "singleMonthly": 31815,
     "couple": 445483,
-    "median": 409700,
-    "diff": -27917
+    "median": 408350,
+    "diff": -26567
    },
    {
     "rev": 500,
     "single": 481863,
     "singleMonthly": 40155,
     "couple": 545563,
-    "median": 520000,
-    "diff": -38137
+    "median": 519926,
+    "diff": -38063
    },
    {
     "rev": 600,
     "single": 581943,
     "singleMonthly": 48495,
     "couple": 645643,
-    "median": 630580,
-    "diff": -48637
+    "median": 629190,
+    "diff": -47247
    },
    {
     "rev": 800,
     "single": 782619,
     "singleMonthly": 65218,
     "couple": 826019,
-    "median": 868430,
-    "diff": -85811
+    "median": 867705,
+    "diff": -85086
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 289209,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -589,54 +589,54 @@
     "single": 209020,
     "singleMonthly": 17418,
     "couple": 255640,
-    "median": 209111,
-    "diff": -91
+    "median": 209066,
+    "diff": -46
    },
    {
     "rev": 300,
     "single": 307090,
     "singleMonthly": 25590,
     "couple": 391460,
-    "median": 306792,
-    "diff": 298
+    "median": 305646,
+    "diff": 1444
    },
    {
     "rev": 400,
     "single": 410780,
     "singleMonthly": 34231,
     "couple": 495140,
-    "median": 409700,
-    "diff": 1080
+    "median": 408350,
+    "diff": 2430
    },
    {
     "rev": 500,
     "single": 522860,
     "singleMonthly": 43571,
     "couple": 607220,
-    "median": 520000,
-    "diff": 2860
+    "median": 519926,
+    "diff": 2934
    },
    {
     "rev": 600,
     "single": 634940,
     "singleMonthly": 52911,
     "couple": 719300,
-    "median": 630580,
-    "diff": 4360
+    "median": 629190,
+    "diff": 5750
    },
    {
     "rev": 800,
     "single": 878710,
     "singleMonthly": 73225,
     "couple": 963060,
-    "median": 868430,
-    "diff": 10280
+    "median": 867705,
+    "diff": 11005
    }
   ],
   "prefRank": 2,
   "prefCount": 5,
   "prefMean": 298498,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -734,54 +734,54 @@
     "single": 183700,
     "singleMonthly": 15308,
     "couple": 200700,
-    "median": 209111,
-    "diff": -25411
+    "median": 209066,
+    "diff": -25366
    },
    {
     "rev": 300,
     "single": 276500,
     "singleMonthly": 23041,
     "couple": 314100,
-    "median": 306792,
-    "diff": -30292
+    "median": 305646,
+    "diff": -29146
    },
    {
     "rev": 400,
     "single": 374800,
     "singleMonthly": 31233,
     "couple": 412400,
-    "median": 409700,
-    "diff": -34900
+    "median": 408350,
+    "diff": -33550
    },
    {
     "rev": 500,
     "single": 481000,
     "singleMonthly": 40083,
     "couple": 518600,
-    "median": 520000,
-    "diff": -39000
+    "median": 519926,
+    "diff": -38926
    },
    {
     "rev": 600,
     "single": 587200,
     "singleMonthly": 48933,
     "couple": 624800,
-    "median": 630580,
-    "diff": -43380
+    "median": 629190,
+    "diff": -41990
    },
    {
     "rev": 800,
     "single": 818000,
     "singleMonthly": 68166,
     "couple": 855600,
-    "median": 868430,
-    "diff": -50430
+    "median": 867705,
+    "diff": -49705
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 247050,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -867,54 +867,54 @@
     "single": 209111,
     "singleMonthly": 17425,
     "couple": 232799,
-    "median": 209111,
-    "diff": 0
+    "median": 209066,
+    "diff": 45
    },
    {
     "rev": 300,
     "single": 307041,
     "singleMonthly": 25586,
     "couple": 357801,
-    "median": 306792,
-    "diff": 249
+    "median": 305646,
+    "diff": 1395
    },
    {
     "rev": 400,
     "single": 410567,
     "singleMonthly": 34213,
     "couple": 461327,
-    "median": 409700,
-    "diff": 867
+    "median": 408350,
+    "diff": 2217
    },
    {
     "rev": 500,
     "single": 522487,
     "singleMonthly": 43540,
     "couple": 573247,
-    "median": 520000,
-    "diff": 2487
+    "median": 519926,
+    "diff": 2561
    },
    {
     "rev": 600,
     "single": 634407,
     "singleMonthly": 52867,
     "couple": 685167,
-    "median": 630580,
-    "diff": 3827
+    "median": 629190,
+    "diff": 5217
    },
    {
     "rev": 800,
     "single": 877833,
     "singleMonthly": 73152,
     "couple": 924053,
-    "median": 868430,
-    "diff": 9403
+    "median": 867705,
+    "diff": 10128
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 296036,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -1000,54 +1000,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -1297,54 +1297,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -1594,54 +1594,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -1891,54 +1891,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -2188,54 +2188,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -2485,54 +2485,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -2782,54 +2782,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -3079,54 +3079,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -3376,54 +3376,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -3673,54 +3673,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -3970,54 +3970,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -4267,54 +4267,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -4564,54 +4564,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -4861,54 +4861,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -5158,54 +5158,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -5455,54 +5455,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -5752,54 +5752,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -6049,54 +6049,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -6346,54 +6346,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -6643,54 +6643,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -6940,54 +6940,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -7237,54 +7237,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -7534,54 +7534,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -7831,54 +7831,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -8128,54 +8128,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -8425,54 +8425,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -8722,54 +8722,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -9019,54 +9019,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -9316,54 +9316,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -9613,54 +9613,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -9910,54 +9910,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -10207,54 +10207,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -10504,54 +10504,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -10801,54 +10801,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -11098,54 +11098,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -11395,54 +11395,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -11692,54 +11692,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -11989,54 +11989,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -12286,54 +12286,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -12583,54 +12583,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -12880,54 +12880,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -13177,54 +13177,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -13474,54 +13474,54 @@
     "single": 191400,
     "singleMonthly": 15950,
     "couple": 237100,
-    "median": 209111,
-    "diff": -17711
+    "median": 209066,
+    "diff": -17666
    },
    {
     "rev": 300,
     "single": 282500,
     "singleMonthly": 23541,
     "couple": 358500,
-    "median": 306792,
-    "diff": -24292
+    "median": 305646,
+    "diff": -23146
    },
    {
     "rev": 400,
     "single": 378800,
     "singleMonthly": 31566,
     "couple": 454800,
-    "median": 409700,
-    "diff": -30900
+    "median": 408350,
+    "diff": -29550
    },
    {
     "rev": 500,
     "single": 482700,
     "singleMonthly": 40225,
     "couple": 558700,
-    "median": 520000,
-    "diff": -37300
+    "median": 519926,
+    "diff": -37226
    },
    {
     "rev": 600,
     "single": 586700,
     "singleMonthly": 48891,
     "couple": 662700,
-    "median": 630580,
-    "diff": -43880
+    "median": 629190,
+    "diff": -42490
    },
    {
     "rev": 800,
     "single": 812800,
     "singleMonthly": 67733,
     "couple": 888800,
-    "median": 868430,
-    "diff": -55630
+    "median": 867705,
+    "diff": -54905
    }
   ],
   "prefRank": 2,
   "prefCount": 3,
   "prefMean": 281567,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -13611,54 +13611,54 @@
     "single": 248873,
     "singleMonthly": 20739,
     "couple": 279940,
-    "median": 209111,
-    "diff": 39762
+    "median": 209066,
+    "diff": 39807
    },
    {
     "rev": 300,
     "single": 356953,
     "singleMonthly": 29746,
     "couple": 423657,
-    "median": 306792,
-    "diff": 50161
+    "median": 305646,
+    "diff": 51307
    },
    {
     "rev": 400,
     "single": 471209,
     "singleMonthly": 39267,
     "couple": 537913,
-    "median": 409700,
-    "diff": 61509
+    "median": 408350,
+    "diff": 62859
    },
    {
     "rev": 500,
     "single": 594729,
     "singleMonthly": 49560,
     "couple": 661433,
-    "median": 520000,
-    "diff": 74729
+    "median": 519926,
+    "diff": 74803
    },
    {
     "rev": 600,
     "single": 718249,
     "singleMonthly": 59854,
     "couple": 784953,
-    "median": 630580,
-    "diff": 87669
+    "median": 629190,
+    "diff": 89059
    },
    {
     "rev": 800,
     "single": 986905,
     "singleMonthly": 82242,
     "couple": 1038825,
-    "median": 868430,
-    "diff": 118475
+    "median": 867705,
+    "diff": 119200
    }
   ],
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -13908,54 +13908,54 @@
     "single": 207810,
     "singleMonthly": 17317,
     "couple": 218000,
-    "median": 209111,
-    "diff": -1301
+    "median": 209066,
+    "diff": -1256
    },
    {
     "rev": 300,
     "single": 304340,
     "singleMonthly": 25361,
     "couple": 338340,
-    "median": 306792,
-    "diff": -2452
+    "median": 305646,
+    "diff": -1306
    },
    {
     "rev": 400,
     "single": 406380,
     "singleMonthly": 33865,
     "couple": 440380,
-    "median": 409700,
-    "diff": -3320
+    "median": 408350,
+    "diff": -1970
    },
    {
     "rev": 500,
     "single": 516700,
     "singleMonthly": 43058,
     "couple": 550700,
-    "median": 520000,
-    "diff": -3300
+    "median": 519926,
+    "diff": -3226
    },
    {
     "rev": 600,
     "single": 627020,
     "singleMonthly": 52251,
     "couple": 661020,
-    "median": 630580,
-    "diff": -3560
+    "median": 629190,
+    "diff": -2170
    },
    {
     "rev": 800,
     "single": 866980,
     "singleMonthly": 72248,
     "couple": 900980,
-    "median": 868430,
-    "diff": -1450
+    "median": 867705,
+    "diff": -725
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 303365,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14041,54 +14041,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14254,54 +14254,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14467,54 +14467,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14680,54 +14680,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14893,54 +14893,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -15106,54 +15106,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -15319,54 +15319,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -15532,54 +15532,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -15745,54 +15745,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -15958,54 +15958,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -16171,54 +16171,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -16384,54 +16384,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -16597,54 +16597,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -16810,54 +16810,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17023,54 +17023,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17236,54 +17236,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17449,54 +17449,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17662,54 +17662,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17875,54 +17875,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18088,54 +18088,54 @@
     "single": 200662,
     "singleMonthly": 16721,
     "couple": 251585,
-    "median": 209111,
-    "diff": -8449
+    "median": 209066,
+    "diff": -8404
    },
    {
     "rev": 300,
     "single": 291732,
     "singleMonthly": 24311,
     "couple": 376605,
-    "median": 306792,
-    "diff": -15060
+    "median": 305646,
+    "diff": -13914
    },
    {
     "rev": 400,
     "single": 388006,
     "singleMonthly": 32333,
     "couple": 472879,
-    "median": 409700,
-    "diff": -21694
+    "median": 408350,
+    "diff": -20344
    },
    {
     "rev": 500,
     "single": 492086,
     "singleMonthly": 41007,
     "couple": 576959,
-    "median": 520000,
-    "diff": -27914
+    "median": 519926,
+    "diff": -27840
    },
    {
     "rev": 600,
     "single": 596166,
     "singleMonthly": 49680,
     "couple": 681039,
-    "median": 630580,
-    "diff": -34414
+    "median": 629190,
+    "diff": -33024
    },
    {
     "rev": 800,
     "single": 822540,
     "singleMonthly": 68545,
     "couple": 904032,
-    "median": 868430,
-    "diff": -45890
+    "median": 867705,
+    "diff": -45165
    }
   ],
   "prefRank": 1,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18301,54 +18301,54 @@
     "single": 176630,
     "singleMonthly": 14719,
     "couple": 196730,
-    "median": 209111,
-    "diff": -32481
+    "median": 209066,
+    "diff": -32436
    },
    {
     "rev": 300,
     "single": 255800,
     "singleMonthly": 21316,
     "couple": 299920,
-    "median": 306792,
-    "diff": -50992
+    "median": 305646,
+    "diff": -49846
    },
    {
     "rev": 400,
     "single": 339500,
     "singleMonthly": 28291,
     "couple": 383620,
-    "median": 409700,
-    "diff": -70200
+    "median": 408350,
+    "diff": -68850
    },
    {
     "rev": 500,
     "single": 429980,
     "singleMonthly": 35831,
     "couple": 474100,
-    "median": 520000,
-    "diff": -90020
+    "median": 519926,
+    "diff": -89946
    },
    {
     "rev": 600,
     "single": 520460,
     "singleMonthly": 43371,
     "couple": 564580,
-    "median": 630580,
-    "diff": -110120
+    "median": 629190,
+    "diff": -108730
    },
    {
     "rev": 800,
     "single": 717250,
     "singleMonthly": 59770,
     "couple": 761370,
-    "median": 868430,
-    "diff": -151180
+    "median": 867705,
+    "diff": -150455
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 255800,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18429,54 +18429,54 @@
     "single": 192900,
     "singleMonthly": 16075,
     "couple": 217400,
-    "median": 209111,
-    "diff": -16211
+    "median": 209066,
+    "diff": -16166
    },
    {
     "rev": 300,
     "single": 275200,
     "singleMonthly": 22933,
     "couple": 328000,
-    "median": 306792,
-    "diff": -31592
+    "median": 305646,
+    "diff": -30446
    },
    {
     "rev": 400,
     "single": 362000,
     "singleMonthly": 30166,
     "couple": 414800,
-    "median": 409700,
-    "diff": -47700
+    "median": 408350,
+    "diff": -46350
    },
    {
     "rev": 500,
     "single": 456100,
     "singleMonthly": 38008,
     "couple": 508900,
-    "median": 520000,
-    "diff": -63900
+    "median": 519926,
+    "diff": -63826
    },
    {
     "rev": 600,
     "single": 550100,
     "singleMonthly": 45841,
     "couple": 602800,
-    "median": 630580,
-    "diff": -80480
+    "median": 629190,
+    "diff": -79090
    },
    {
     "rev": 800,
     "single": 754600,
     "singleMonthly": 62883,
     "couple": 807300,
-    "median": 868430,
-    "diff": -113830
+    "median": 867705,
+    "diff": -113105
    }
   ],
   "prefRank": 5,
   "prefCount": 5,
   "prefMean": 298498,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18574,54 +18574,54 @@
     "single": 210000,
     "singleMonthly": 17500,
     "couple": 229300,
-    "median": 209111,
-    "diff": 889
+    "median": 209066,
+    "diff": 934
    },
    {
     "rev": 300,
     "single": 312000,
     "singleMonthly": 26000,
     "couple": 356400,
-    "median": 306792,
-    "diff": 5208
+    "median": 305646,
+    "diff": 6354
    },
    {
     "rev": 400,
     "single": 419900,
     "singleMonthly": 34991,
     "couple": 464300,
-    "median": 409700,
-    "diff": 10200
+    "median": 408350,
+    "diff": 11550
    },
    {
     "rev": 500,
     "single": 536600,
     "singleMonthly": 44716,
     "couple": 581000,
-    "median": 520000,
-    "diff": 16600
+    "median": 519926,
+    "diff": 16674
    },
    {
     "rev": 600,
     "single": 653200,
     "singleMonthly": 54433,
     "couple": 697600,
-    "median": 630580,
-    "diff": 22620
+    "median": 629190,
+    "diff": 24010
    },
    {
     "rev": 800,
     "single": 906900,
     "singleMonthly": 75575,
     "couple": 951300,
-    "median": 868430,
-    "diff": 38470
+    "median": 867705,
+    "diff": 39195
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 312000,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18702,54 +18702,54 @@
     "single": 208590,
     "singleMonthly": 17382,
     "couple": 236140,
-    "median": 209111,
-    "diff": -521
+    "median": 209066,
+    "diff": -476
    },
    {
     "rev": 300,
     "single": 300990,
     "singleMonthly": 25082,
     "couple": 358220,
-    "median": 306792,
-    "diff": -5802
+    "median": 305646,
+    "diff": -4656
    },
    {
     "rev": 400,
     "single": 398670,
     "singleMonthly": 33222,
     "couple": 455900,
-    "median": 409700,
-    "diff": -11030
+    "median": 408350,
+    "diff": -9680
    },
    {
     "rev": 500,
     "single": 504270,
     "singleMonthly": 42022,
     "couple": 561500,
-    "median": 520000,
-    "diff": -15730
+    "median": 519926,
+    "diff": -15656
    },
    {
     "rev": 600,
     "single": 609870,
     "singleMonthly": 50822,
     "couple": 667100,
-    "median": 630580,
-    "diff": -20710
+    "median": 629190,
+    "diff": -19320
    },
    {
     "rev": 800,
     "single": 837140,
     "singleMonthly": 69761,
     "couple": 881440,
-    "median": 868430,
-    "diff": -31290
+    "median": 867705,
+    "diff": -30565
    }
   ],
   "prefRank": 3,
   "prefCount": 3,
   "prefMean": 306992,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18839,54 +18839,54 @@
     "single": 202060,
     "singleMonthly": 16838,
     "couple": 222670,
-    "median": 209111,
-    "diff": -7051
+    "median": 209066,
+    "diff": -7006
    },
    {
     "rev": 300,
     "single": 298100,
     "singleMonthly": 24841,
     "couple": 343860,
-    "median": 306792,
-    "diff": -8692
+    "median": 305646,
+    "diff": -7546
    },
    {
     "rev": 400,
     "single": 399630,
     "singleMonthly": 33302,
     "couple": 445380,
-    "median": 409700,
-    "diff": -10070
+    "median": 408350,
+    "diff": -8720
    },
    {
     "rev": 500,
     "single": 509390,
     "singleMonthly": 42449,
     "couple": 555140,
-    "median": 520000,
-    "diff": -10610
+    "median": 519926,
+    "diff": -10536
    },
    {
     "rev": 600,
     "single": 619150,
     "singleMonthly": 51595,
     "couple": 664900,
-    "median": 630580,
-    "diff": -11430
+    "median": 629190,
+    "diff": -10040
    },
    {
     "rev": 800,
     "single": 857880,
     "singleMonthly": 71490,
     "couple": 894740,
-    "median": 868430,
-    "diff": -10550
+    "median": 867705,
+    "diff": -9825
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 298100,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18967,54 +18967,54 @@
     "single": 216700,
     "singleMonthly": 18058,
     "couple": 240900,
-    "median": 209111,
-    "diff": 7589
+    "median": 209066,
+    "diff": 7634
    },
    {
     "rev": 300,
     "single": 321100,
     "singleMonthly": 26758,
     "couple": 372300,
-    "median": 306792,
-    "diff": 14308
+    "median": 305646,
+    "diff": 15454
    },
    {
     "rev": 400,
     "single": 431600,
     "singleMonthly": 35966,
     "couple": 482800,
-    "median": 409700,
-    "diff": 21900
+    "median": 408350,
+    "diff": 23250
    },
    {
     "rev": 500,
     "single": 550900,
     "singleMonthly": 45908,
     "couple": 602100,
-    "median": 520000,
-    "diff": 30900
+    "median": 519926,
+    "diff": 30974
    },
    {
     "rev": 600,
     "single": 670200,
     "singleMonthly": 55850,
     "couple": 721400,
-    "median": 630580,
-    "diff": 39620
+    "median": 629190,
+    "diff": 41010
    },
    {
     "rev": 800,
     "single": 929800,
     "singleMonthly": 77483,
     "couple": 981000,
-    "median": 868430,
-    "diff": 61370
+    "median": 867705,
+    "diff": 62095
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 321100,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19095,54 +19095,54 @@
     "single": 221310,
     "singleMonthly": 18442,
     "couple": 245810,
-    "median": 209111,
-    "diff": 12199
+    "median": 209066,
+    "diff": 12244
    },
    {
     "rev": 300,
     "single": 325260,
     "singleMonthly": 27105,
     "couple": 378180,
-    "median": 306792,
-    "diff": 18468
+    "median": 305646,
+    "diff": 19614
    },
    {
     "rev": 400,
     "single": 435150,
     "singleMonthly": 36262,
     "couple": 488070,
-    "median": 409700,
-    "diff": 25450
+    "median": 408350,
+    "diff": 26800
    },
    {
     "rev": 500,
     "single": 553950,
     "singleMonthly": 46162,
     "couple": 606870,
-    "median": 520000,
-    "diff": 33950
+    "median": 519926,
+    "diff": 34024
    },
    {
     "rev": 600,
     "single": 672750,
     "singleMonthly": 56062,
     "couple": 725670,
-    "median": 630580,
-    "diff": 42170
+    "median": 629190,
+    "diff": 43560
    },
    {
     "rev": 800,
     "single": 931140,
     "singleMonthly": 77595,
     "couple": 976450,
-    "median": 868430,
-    "diff": 62710
+    "median": 867705,
+    "diff": 63435
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 325260,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19223,54 +19223,54 @@
     "single": 222100,
     "singleMonthly": 18508,
     "couple": 250500,
-    "median": 209111,
-    "diff": 12989
+    "median": 209066,
+    "diff": 13034
    },
    {
     "rev": 300,
     "single": 319900,
     "singleMonthly": 26658,
     "couple": 379900,
-    "median": 306792,
-    "diff": 13108
+    "median": 305646,
+    "diff": 14254
    },
    {
     "rev": 400,
     "single": 423200,
     "singleMonthly": 35266,
     "couple": 483300,
-    "median": 409700,
-    "diff": 13500
+    "median": 408350,
+    "diff": 14850
    },
    {
     "rev": 500,
     "single": 534900,
     "singleMonthly": 44575,
     "couple": 595000,
-    "median": 520000,
-    "diff": 14900
+    "median": 519926,
+    "diff": 14974
    },
    {
     "rev": 600,
     "single": 646500,
     "singleMonthly": 53875,
     "couple": 706600,
-    "median": 630580,
-    "diff": 15920
+    "median": 629190,
+    "diff": 17310
    },
    {
     "rev": 800,
     "single": 889400,
     "singleMonthly": 74116,
     "couple": 949400,
-    "median": 868430,
-    "diff": 20970
+    "median": 867705,
+    "diff": 21695
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 319900,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19351,54 +19351,54 @@
     "single": 205000,
     "singleMonthly": 17083,
     "couple": 226500,
-    "median": 209111,
-    "diff": -4111
+    "median": 209066,
+    "diff": -4066
    },
    {
     "rev": 300,
     "single": 304500,
     "singleMonthly": 25375,
     "couple": 351100,
-    "median": 306792,
-    "diff": -2292
+    "median": 305646,
+    "diff": -1146
    },
    {
     "rev": 400,
     "single": 409700,
     "singleMonthly": 34141,
     "couple": 456300,
-    "median": 409700,
-    "diff": 0
+    "median": 408350,
+    "diff": 1350
    },
    {
     "rev": 500,
     "single": 523400,
     "singleMonthly": 43616,
     "couple": 569900,
-    "median": 520000,
-    "diff": 3400
+    "median": 519926,
+    "diff": 3474
    },
    {
     "rev": 600,
     "single": 637100,
     "singleMonthly": 53091,
     "couple": 683600,
-    "median": 630580,
-    "diff": 6520
+    "median": 629190,
+    "diff": 7910
    },
    {
     "rev": 800,
     "single": 884300,
     "singleMonthly": 73691,
     "couple": 930800,
-    "median": 868430,
-    "diff": 15870
+    "median": 867705,
+    "diff": 16595
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 304500,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19479,54 +19479,54 @@
     "single": 219700,
     "singleMonthly": 18308,
     "couple": 242100,
-    "median": 209111,
-    "diff": 10589
+    "median": 209066,
+    "diff": 10634
    },
    {
     "rev": 300,
     "single": 329000,
     "singleMonthly": 27416,
     "couple": 377100,
-    "median": 306792,
-    "diff": 22208
+    "median": 305646,
+    "diff": 23354
    },
    {
     "rev": 400,
     "single": 444600,
     "singleMonthly": 37050,
     "couple": 492700,
-    "median": 409700,
-    "diff": 34900
+    "median": 408350,
+    "diff": 36250
    },
    {
     "rev": 500,
     "single": 569600,
     "singleMonthly": 47466,
     "couple": 617600,
-    "median": 520000,
-    "diff": 49600
+    "median": 519926,
+    "diff": 49674
    },
    {
     "rev": 600,
     "single": 694500,
     "singleMonthly": 57875,
     "couple": 742600,
-    "median": 630580,
-    "diff": 63920
+    "median": 629190,
+    "diff": 65310
    },
    {
     "rev": 800,
     "single": 966400,
     "singleMonthly": 80533,
     "couple": 1007100,
-    "median": 868430,
-    "diff": 97970
+    "median": 867705,
+    "diff": 98695
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 315700,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19612,54 +19612,54 @@
     "single": 212900,
     "singleMonthly": 17741,
     "couple": 242000,
-    "median": 209111,
-    "diff": 3789
+    "median": 209066,
+    "diff": 3834
    },
    {
     "rev": 300,
     "single": 312600,
     "singleMonthly": 26050,
     "couple": 370500,
-    "median": 306792,
-    "diff": 5808
+    "median": 305646,
+    "diff": 6954
    },
    {
     "rev": 400,
     "single": 418100,
     "singleMonthly": 34841,
     "couple": 476000,
-    "median": 409700,
-    "diff": 8400
+    "median": 408350,
+    "diff": 9750
    },
    {
     "rev": 500,
     "single": 532200,
     "singleMonthly": 44350,
     "couple": 590100,
-    "median": 520000,
-    "diff": 12200
+    "median": 519926,
+    "diff": 12274
    },
    {
     "rev": 600,
     "single": 646100,
     "singleMonthly": 53841,
     "couple": 704000,
-    "median": 630580,
-    "diff": 15520
+    "median": 629190,
+    "diff": 16910
    },
    {
     "rev": 800,
     "single": 875400,
     "singleMonthly": 72950,
     "couple": 916400,
-    "median": 868430,
-    "diff": 6970
+    "median": 867705,
+    "diff": 7695
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 312600,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19740,54 +19740,54 @@
     "single": 216800,
     "singleMonthly": 18066,
     "couple": 239800,
-    "median": 209111,
-    "diff": 7689
+    "median": 209066,
+    "diff": 7734
    },
    {
     "rev": 300,
     "single": 316000,
     "singleMonthly": 26333,
     "couple": 367500,
-    "median": 306792,
-    "diff": 9208
+    "median": 305646,
+    "diff": 10354
    },
    {
     "rev": 400,
     "single": 420600,
     "singleMonthly": 35050,
     "couple": 472100,
-    "median": 409700,
-    "diff": 10900
+    "median": 408350,
+    "diff": 12250
    },
    {
     "rev": 500,
     "single": 533800,
     "singleMonthly": 44483,
     "couple": 585300,
-    "median": 520000,
-    "diff": 13800
+    "median": 519926,
+    "diff": 13874
    },
    {
     "rev": 600,
     "single": 647000,
     "singleMonthly": 53916,
     "couple": 698500,
-    "median": 630580,
-    "diff": 16420
+    "median": 629190,
+    "diff": 17810
    },
    {
     "rev": 800,
     "single": 893200,
     "singleMonthly": 74433,
     "couple": 944700,
-    "median": 868430,
-    "diff": 24770
+    "median": 867705,
+    "diff": 25495
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 316000,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19868,54 +19868,54 @@
     "single": 214565,
     "singleMonthly": 17880,
     "couple": 241619,
-    "median": 209111,
-    "diff": 5454
+    "median": 209066,
+    "diff": 5499
    },
    {
     "rev": 300,
     "single": 313195,
     "singleMonthly": 26099,
     "couple": 369313,
-    "median": 306792,
-    "diff": 6403
+    "median": 305646,
+    "diff": 7549
    },
    {
     "rev": 400,
     "single": 417461,
     "singleMonthly": 34788,
     "couple": 473579,
-    "median": 409700,
-    "diff": 7761
+    "median": 408350,
+    "diff": 9111
    },
    {
     "rev": 500,
     "single": 530181,
     "singleMonthly": 44181,
     "couple": 586299,
-    "median": 520000,
-    "diff": 10181
+    "median": 519926,
+    "diff": 10255
    },
    {
     "rev": 600,
     "single": 642901,
     "singleMonthly": 53575,
     "couple": 699019,
-    "median": 630580,
-    "diff": 12321
+    "median": 629190,
+    "diff": 13711
    },
    {
     "rev": 800,
     "single": 863313,
     "singleMonthly": 71942,
     "couple": 907040,
-    "median": 868430,
-    "diff": -5117
+    "median": 867705,
+    "diff": -4392
    }
   ],
   "prefRank": 1,
   "prefCount": 3,
   "prefMean": 306992,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20005,54 +20005,54 @@
     "single": 217637,
     "singleMonthly": 18136,
     "couple": 239141,
-    "median": 209111,
-    "diff": 8526
+    "median": 209066,
+    "diff": 8571
    },
    {
     "rev": 300,
     "single": 319347,
     "singleMonthly": 26612,
     "couple": 368307,
-    "median": 306792,
-    "diff": 12555
+    "median": 305646,
+    "diff": 13701
    },
    {
     "rev": 400,
     "single": 426869,
     "singleMonthly": 35572,
     "couple": 475829,
-    "median": 409700,
-    "diff": 17169
+    "median": 408350,
+    "diff": 18519
    },
    {
     "rev": 500,
     "single": 543109,
     "singleMonthly": 45259,
     "couple": 592069,
-    "median": 520000,
-    "diff": 23109
+    "median": 519926,
+    "diff": 23183
    },
    {
     "rev": 600,
     "single": 659349,
     "singleMonthly": 54945,
     "couple": 708309,
-    "median": 630580,
-    "diff": 28769
+    "median": 629190,
+    "diff": 30159
    },
    {
     "rev": 800,
     "single": 912171,
     "singleMonthly": 76014,
     "couple": 961131,
-    "median": 868430,
-    "diff": 43741
+    "median": 867705,
+    "diff": 44466
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 319347,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20133,54 +20133,54 @@
     "single": 195430,
     "singleMonthly": 16285,
     "couple": 216400,
-    "median": 209111,
-    "diff": -13681
+    "median": 209066,
+    "diff": -13636
    },
    {
     "rev": 300,
     "single": 285030,
     "singleMonthly": 23752,
     "couple": 331660,
-    "median": 306792,
-    "diff": -21762
+    "median": 305646,
+    "diff": -20616
    },
    {
     "rev": 400,
     "single": 379750,
     "singleMonthly": 31645,
     "couple": 426380,
-    "median": 409700,
-    "diff": -29950
+    "median": 408350,
+    "diff": -28600
    },
    {
     "rev": 500,
     "single": 482150,
     "singleMonthly": 40179,
     "couple": 528780,
-    "median": 520000,
-    "diff": -37850
+    "median": 519926,
+    "diff": -37776
    },
    {
     "rev": 600,
     "single": 584550,
     "singleMonthly": 48712,
     "couple": 631180,
-    "median": 630580,
-    "diff": -46030
+    "median": 629190,
+    "diff": -44640
    },
    {
     "rev": 800,
     "single": 807270,
     "singleMonthly": 67272,
     "couple": 853900,
-    "median": 868430,
-    "diff": -61160
+    "median": 867705,
+    "diff": -60435
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 296036,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20266,54 +20266,54 @@
     "single": 214112,
     "singleMonthly": 17842,
     "couple": 242692,
-    "median": 209111,
-    "diff": 5001
+    "median": 209066,
+    "diff": 5046
    },
    {
     "rev": 300,
     "single": 306792,
     "singleMonthly": 25566,
     "couple": 366588,
-    "median": 306792,
-    "diff": 0
+    "median": 305646,
+    "diff": 1146
    },
    {
     "rev": 400,
     "single": 404768,
     "singleMonthly": 33730,
     "couple": 464564,
-    "median": 409700,
-    "diff": -4932
+    "median": 408350,
+    "diff": -3582
    },
    {
     "rev": 500,
     "single": 510688,
     "singleMonthly": 42557,
     "couple": 570484,
-    "median": 520000,
-    "diff": -9312
+    "median": 519926,
+    "diff": -9238
    },
    {
     "rev": 600,
     "single": 616608,
     "singleMonthly": 51384,
     "couple": 676404,
-    "median": 630580,
-    "diff": -13972
+    "median": 629190,
+    "diff": -12582
    },
    {
     "rev": 800,
     "single": 846362,
     "singleMonthly": 70530,
     "couple": 893078,
-    "median": 868430,
-    "diff": -22068
+    "median": 867705,
+    "diff": -21343
    }
   ],
   "prefRank": 2,
   "prefCount": 3,
   "prefMean": 306992,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20403,54 +20403,54 @@
     "single": 191300,
     "singleMonthly": 15941,
     "couple": 238800,
-    "median": 209111,
-    "diff": -17811
+    "median": 209066,
+    "diff": -17766
    },
    {
     "rev": 300,
     "single": 279400,
     "singleMonthly": 23283,
     "couple": 358800,
-    "median": 306792,
-    "diff": -27392
+    "median": 305646,
+    "diff": -26246
    },
    {
     "rev": 400,
     "single": 372500,
     "singleMonthly": 31041,
     "couple": 451900,
-    "median": 409700,
-    "diff": -37200
+    "median": 408350,
+    "diff": -35850
    },
    {
     "rev": 500,
     "single": 473300,
     "singleMonthly": 39441,
     "couple": 552700,
-    "median": 520000,
-    "diff": -46700
+    "median": 519926,
+    "diff": -46626
    },
    {
     "rev": 600,
     "single": 574000,
     "singleMonthly": 47833,
     "couple": 653400,
-    "median": 630580,
-    "diff": -56580
+    "median": 629190,
+    "diff": -55190
    },
    {
     "rev": 800,
     "single": 793100,
     "singleMonthly": 66091,
     "couple": 872500,
-    "median": 868430,
-    "diff": -75330
+    "median": 867705,
+    "diff": -74605
    }
   ],
   "prefRank": 3,
   "prefCount": 3,
   "prefMean": 281567,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20540,54 +20540,54 @@
     "single": 208200,
     "singleMonthly": 17350,
     "couple": 232600,
-    "median": 209111,
-    "diff": -911
+    "median": 209066,
+    "diff": -866
    },
    {
     "rev": 300,
     "single": 309200,
     "singleMonthly": 25766,
     "couple": 359700,
-    "median": 306792,
-    "diff": 2408
+    "median": 305646,
+    "diff": 3554
    },
    {
     "rev": 400,
     "single": 416000,
     "singleMonthly": 34666,
     "couple": 466500,
-    "median": 409700,
-    "diff": 6300
+    "median": 408350,
+    "diff": 7650
    },
    {
     "rev": 500,
     "single": 531300,
     "singleMonthly": 44275,
     "couple": 581800,
-    "median": 520000,
-    "diff": 11300
+    "median": 519926,
+    "diff": 11374
    },
    {
     "rev": 600,
     "single": 646800,
     "singleMonthly": 53900,
     "couple": 697300,
-    "median": 630580,
-    "diff": 16220
+    "median": 629190,
+    "diff": 17610
    },
    {
     "rev": 800,
     "single": 897600,
     "singleMonthly": 74800,
     "couple": 948100,
-    "median": 868430,
-    "diff": 29170
+    "median": 867705,
+    "diff": 29895
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 286150,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20673,54 +20673,54 @@
     "single": 193430,
     "singleMonthly": 16119,
     "couple": 206840,
-    "median": 209111,
-    "diff": -15681
+    "median": 209066,
+    "diff": -15636
    },
    {
     "rev": 300,
     "single": 290730,
     "singleMonthly": 24227,
     "couple": 324930,
-    "median": 306792,
-    "diff": -16062
+    "median": 305646,
+    "diff": -14916
    },
    {
     "rev": 400,
     "single": 393590,
     "singleMonthly": 32799,
     "couple": 427790,
-    "median": 409700,
-    "diff": -16110
+    "median": 408350,
+    "diff": -14760
    },
    {
     "rev": 500,
     "single": 504790,
     "singleMonthly": 42065,
     "couple": 538990,
-    "median": 520000,
-    "diff": -15210
+    "median": 519926,
+    "diff": -15136
    },
    {
     "rev": 600,
     "single": 615990,
     "singleMonthly": 51332,
     "couple": 650190,
-    "median": 630580,
-    "diff": -14590
+    "median": 629190,
+    "diff": -13200
    },
    {
     "rev": 800,
     "single": 857850,
     "singleMonthly": 71487,
     "couple": 890030,
-    "median": 868430,
-    "diff": -10580
+    "median": 867705,
+    "diff": -9855
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 292865,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20806,54 +20806,54 @@
     "single": 186400,
     "singleMonthly": 15533,
     "couple": 221200,
-    "median": 209111,
-    "diff": -22711
+    "median": 209066,
+    "diff": -22666
    },
    {
     "rev": 300,
     "single": 272700,
     "singleMonthly": 22725,
     "couple": 335400,
-    "median": 306792,
-    "diff": -34092
+    "median": 305646,
+    "diff": -32946
    },
    {
     "rev": 400,
     "single": 363900,
     "singleMonthly": 30325,
     "couple": 426500,
-    "median": 409700,
-    "diff": -45800
+    "median": 408350,
+    "diff": -44450
    },
    {
     "rev": 500,
     "single": 462500,
     "singleMonthly": 38541,
     "couple": 525200,
-    "median": 520000,
-    "diff": -57500
+    "median": 519926,
+    "diff": -57426
    },
    {
     "rev": 600,
     "single": 561000,
     "singleMonthly": 46750,
     "couple": 623700,
-    "median": 630580,
-    "diff": -69580
+    "median": 629190,
+    "diff": -68190
    },
    {
     "rev": 800,
     "single": 775200,
     "singleMonthly": 64600,
     "couple": 837900,
-    "median": 868430,
-    "diff": -93230
+    "median": 867705,
+    "diff": -92505
    }
   ],
   "prefRank": 2,
   "prefCount": 4,
   "prefMean": 265025,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20947,54 +20947,54 @@
     "single": 173400,
     "singleMonthly": 14450,
     "couple": 216200,
-    "median": 209111,
-    "diff": -35711
+    "median": 209066,
+    "diff": -35666
    },
    {
     "rev": 300,
     "single": 253700,
     "singleMonthly": 21141,
     "couple": 325000,
-    "median": 306792,
-    "diff": -53092
+    "median": 305646,
+    "diff": -51946
    },
    {
     "rev": 400,
     "single": 338600,
     "singleMonthly": 28216,
     "couple": 410000,
-    "median": 409700,
-    "diff": -71100
+    "median": 408350,
+    "diff": -69750
    },
    {
     "rev": 500,
     "single": 430600,
     "singleMonthly": 35883,
     "couple": 502000,
-    "median": 520000,
-    "diff": -89400
+    "median": 519926,
+    "diff": -89326
    },
    {
     "rev": 600,
     "single": 522300,
     "singleMonthly": 43525,
     "couple": 593700,
-    "median": 630580,
-    "diff": -108280
+    "median": 629190,
+    "diff": -106890
    },
    {
     "rev": 800,
     "single": 722100,
     "singleMonthly": 60175,
     "couple": 793500,
-    "median": 868430,
-    "diff": -146330
+    "median": 867705,
+    "diff": -145605
    }
   ],
   "prefRank": 22,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21160,54 +21160,54 @@
     "single": 210000,
     "singleMonthly": 17500,
     "couple": 231200,
-    "median": 209111,
-    "diff": 889
+    "median": 209066,
+    "diff": 934
    },
    {
     "rev": 300,
     "single": 295300,
     "singleMonthly": 24608,
     "couple": 347200,
-    "median": 306792,
-    "diff": -11492
+    "median": 305646,
+    "diff": -10346
    },
    {
     "rev": 400,
     "single": 385600,
     "singleMonthly": 32133,
     "couple": 437400,
-    "median": 409700,
-    "diff": -24100
+    "median": 408350,
+    "diff": -22750
    },
    {
     "rev": 500,
     "single": 483100,
     "singleMonthly": 40258,
     "couple": 535000,
-    "median": 520000,
-    "diff": -36900
+    "median": 519926,
+    "diff": -36826
    },
    {
     "rev": 600,
     "single": 580700,
     "singleMonthly": 48391,
     "couple": 632400,
-    "median": 630580,
-    "diff": -49880
+    "median": 629190,
+    "diff": -48490
    },
    {
     "rev": 800,
     "single": 792800,
     "singleMonthly": 66066,
     "couple": 844500,
-    "median": 868430,
-    "diff": -75630
+    "median": 867705,
+    "diff": -74905
    }
   ],
   "prefRank": 3,
   "prefCount": 5,
   "prefMean": 298498,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21305,54 +21305,54 @@
     "single": 209990,
     "singleMonthly": 17499,
     "couple": 229740,
-    "median": 209111,
-    "diff": 879
+    "median": 209066,
+    "diff": 924
    },
    {
     "rev": 300,
     "single": 302390,
     "singleMonthly": 25199,
     "couple": 350250,
-    "median": 306792,
-    "diff": -4402
+    "median": 305646,
+    "diff": -3256
    },
    {
     "rev": 400,
     "single": 400060,
     "singleMonthly": 33338,
     "couple": 447920,
-    "median": 409700,
-    "diff": -9640
+    "median": 408350,
+    "diff": -8290
    },
    {
     "rev": 500,
     "single": 505660,
     "singleMonthly": 42138,
     "couple": 553520,
-    "median": 520000,
-    "diff": -14340
+    "median": 519926,
+    "diff": -14266
    },
    {
     "rev": 600,
     "single": 611260,
     "singleMonthly": 50938,
     "couple": 659120,
-    "median": 630580,
-    "diff": -19320
+    "median": 629190,
+    "diff": -17930
    },
    {
     "rev": 800,
     "single": 840950,
     "singleMonthly": 70079,
     "couple": 888810,
-    "median": 868430,
-    "diff": -27480
+    "median": 867705,
+    "diff": -26755
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 303365,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21438,54 +21438,54 @@
     "single": 193300,
     "singleMonthly": 16108,
     "couple": 210200,
-    "median": 209111,
-    "diff": -15811
+    "median": 209066,
+    "diff": -15766
    },
    {
     "rev": 300,
     "single": 287200,
     "singleMonthly": 23933,
     "couple": 326900,
-    "median": 306792,
-    "diff": -19592
+    "median": 305646,
+    "diff": -18446
    },
    {
     "rev": 400,
     "single": 386400,
     "singleMonthly": 32200,
     "couple": 426100,
-    "median": 409700,
-    "diff": -23300
+    "median": 408350,
+    "diff": -21950
    },
    {
     "rev": 500,
     "single": 493700,
     "singleMonthly": 41141,
     "couple": 533400,
-    "median": 520000,
-    "diff": -26300
+    "median": 519926,
+    "diff": -26226
    },
    {
     "rev": 600,
     "single": 600900,
     "singleMonthly": 50075,
     "couple": 640600,
-    "median": 630580,
-    "diff": -29680
+    "median": 629190,
+    "diff": -28290
    },
    {
     "rev": 800,
     "single": 834200,
     "singleMonthly": 69516,
     "couple": 873900,
-    "median": 868430,
-    "diff": -34230
+    "median": 867705,
+    "diff": -33505
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 274050,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21571,54 +21571,54 @@
     "single": 187200,
     "singleMonthly": 15600,
     "couple": 225200,
-    "median": 209111,
-    "diff": -21911
+    "median": 209066,
+    "diff": -21866
    },
    {
     "rev": 300,
     "single": 284900,
     "singleMonthly": 23741,
     "couple": 348200,
-    "median": 306792,
-    "diff": -21892
+    "median": 305646,
+    "diff": -20746
    },
    {
     "rev": 400,
     "single": 388200,
     "singleMonthly": 32350,
     "couple": 451500,
-    "median": 409700,
-    "diff": -21500
+    "median": 408350,
+    "diff": -20150
    },
    {
     "rev": 500,
     "single": 499700,
     "singleMonthly": 41641,
     "couple": 563000,
-    "median": 520000,
-    "diff": -20300
+    "median": 519926,
+    "diff": -20226
    },
    {
     "rev": 600,
     "single": 611400,
     "singleMonthly": 50950,
     "couple": 674700,
-    "median": 630580,
-    "diff": -19180
+    "median": 629190,
+    "diff": -17790
    },
    {
     "rev": 800,
     "single": 854000,
     "singleMonthly": 71166,
     "couple": 917300,
-    "median": 868430,
-    "diff": -14430
+    "median": 867705,
+    "diff": -13705
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 284900,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21699,54 +21699,54 @@
     "single": 173950,
     "singleMonthly": 14495,
     "couple": 214570,
-    "median": 209111,
-    "diff": -35161
+    "median": 209066,
+    "diff": -35116
    },
    {
     "rev": 300,
     "single": 257530,
     "singleMonthly": 21460,
     "couple": 325230,
-    "median": 306792,
-    "diff": -49262
+    "median": 305646,
+    "diff": -48116
    },
    {
     "rev": 400,
     "single": 345890,
     "singleMonthly": 28824,
     "couple": 413590,
-    "median": 409700,
-    "diff": -63810
+    "median": 408350,
+    "diff": -62460
    },
    {
     "rev": 500,
     "single": 441410,
     "singleMonthly": 36784,
     "couple": 509110,
-    "median": 520000,
-    "diff": -78590
+    "median": 519926,
+    "diff": -78516
    },
    {
     "rev": 600,
     "single": 536930,
     "singleMonthly": 44744,
     "couple": 604630,
-    "median": 630580,
-    "diff": -93650
+    "median": 629190,
+    "diff": -92260
    },
    {
     "rev": 800,
     "single": 744670,
     "singleMonthly": 62055,
     "couple": 812370,
-    "median": 868430,
-    "diff": -123760
+    "median": 867705,
+    "diff": -123035
    }
   ],
   "prefRank": 3,
   "prefCount": 4,
   "prefMean": 265025,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21840,54 +21840,54 @@
     "single": 223646,
     "singleMonthly": 18637,
     "couple": 245649,
-    "median": 209111,
-    "diff": 14535
+    "median": 209066,
+    "diff": 14580
    },
    {
     "rev": 300,
     "single": 318916,
     "singleMonthly": 26576,
     "couple": 372057,
-    "median": 306792,
-    "diff": 12124
+    "median": 305646,
+    "diff": 13270
    },
    {
     "rev": 400,
     "single": 419630,
     "singleMonthly": 34969,
     "couple": 472771,
-    "median": 409700,
-    "diff": 9930
+    "median": 408350,
+    "diff": 11280
    },
    {
     "rev": 500,
     "single": 528510,
     "singleMonthly": 44042,
     "couple": 581651,
-    "median": 520000,
-    "diff": 8510
+    "median": 519926,
+    "diff": 8584
    },
    {
     "rev": 600,
     "single": 637390,
     "singleMonthly": 53115,
     "couple": 690531,
-    "median": 630580,
-    "diff": 6810
+    "median": 629190,
+    "diff": 8200
    },
    {
     "rev": 800,
     "single": 874204,
     "singleMonthly": 72850,
     "couple": 925715,
-    "median": 868430,
-    "diff": 5774
+    "median": 867705,
+    "diff": 6499
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 318916,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21968,54 +21968,54 @@
     "single": 188100,
     "singleMonthly": 15675,
     "couple": 210400,
-    "median": 209111,
-    "diff": -21011
+    "median": 209066,
+    "diff": -20966
    },
    {
     "rev": 300,
     "single": 270000,
     "singleMonthly": 22500,
     "couple": 319000,
-    "median": 306792,
-    "diff": -36792
+    "median": 305646,
+    "diff": -35646
    },
    {
     "rev": 400,
     "single": 356600,
     "singleMonthly": 29716,
     "couple": 405600,
-    "median": 409700,
-    "diff": -53100
+    "median": 408350,
+    "diff": -51750
    },
    {
     "rev": 500,
     "single": 450200,
     "singleMonthly": 37516,
     "couple": 499200,
-    "median": 520000,
-    "diff": -69800
+    "median": 519926,
+    "diff": -69726
    },
    {
     "rev": 600,
     "single": 543800,
     "singleMonthly": 45316,
     "couple": 592800,
-    "median": 630580,
-    "diff": -86780
+    "median": 629190,
+    "diff": -85390
    },
    {
     "rev": 800,
     "single": 747400,
     "singleMonthly": 62283,
     "couple": 796400,
-    "median": 868430,
-    "diff": -121030
+    "median": 867705,
+    "diff": -120305
    }
   ],
   "prefRank": 3,
   "prefCount": 3,
   "prefMean": 279000,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22105,54 +22105,54 @@
     "single": 218000,
     "singleMonthly": 18166,
     "couple": 232700,
-    "median": 209111,
-    "diff": 8889
+    "median": 209066,
+    "diff": 8934
    },
    {
     "rev": 300,
     "single": 322100,
     "singleMonthly": 26841,
     "couple": 362100,
-    "median": 306792,
-    "diff": 15308
+    "median": 305646,
+    "diff": 16454
    },
    {
     "rev": 400,
     "single": 432300,
     "singleMonthly": 36025,
     "couple": 472300,
-    "median": 409700,
-    "diff": 22600
+    "median": 408350,
+    "diff": 23950
    },
    {
     "rev": 500,
     "single": 551400,
     "singleMonthly": 45950,
     "couple": 591400,
-    "median": 520000,
-    "diff": 31400
+    "median": 519926,
+    "diff": 31474
    },
    {
     "rev": 600,
     "single": 670600,
     "singleMonthly": 55883,
     "couple": 710500,
-    "median": 630580,
-    "diff": 40020
+    "median": 629190,
+    "diff": 41410
    },
    {
     "rev": 800,
     "single": 918900,
     "singleMonthly": 76575,
     "couple": 949900,
-    "median": 868430,
-    "diff": 50470
+    "median": 867705,
+    "diff": 51195
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 322100,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22233,54 +22233,54 @@
     "single": 199150,
     "singleMonthly": 16595,
     "couple": 227360,
-    "median": 209111,
-    "diff": -9961
+    "median": 209066,
+    "diff": -9916
    },
    {
     "rev": 300,
     "single": 289100,
     "singleMonthly": 24091,
     "couple": 345570,
-    "median": 306792,
-    "diff": -17692
+    "median": 305646,
+    "diff": -16546
    },
    {
     "rev": 400,
     "single": 384180,
     "singleMonthly": 32015,
     "couple": 440650,
-    "median": 409700,
-    "diff": -25520
+    "median": 408350,
+    "diff": -24170
    },
    {
     "rev": 500,
     "single": 486980,
     "singleMonthly": 40581,
     "couple": 543450,
-    "median": 520000,
-    "diff": -33020
+    "median": 519926,
+    "diff": -32946
    },
    {
     "rev": 600,
     "single": 589780,
     "singleMonthly": 49148,
     "couple": 646250,
-    "median": 630580,
-    "diff": -40800
+    "median": 629190,
+    "diff": -39410
    },
    {
     "rev": 800,
     "single": 813370,
     "singleMonthly": 67780,
     "couple": 864970,
-    "median": 868430,
-    "diff": -55060
+    "median": 867705,
+    "diff": -54335
    }
   ],
-  "prefRank": 2,
-  "prefCount": 4,
-  "prefMean": 288225,
-  "allMean": 313763,
+  "prefRank": 3,
+  "prefCount": 5,
+  "prefMean": 288720,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22290,6 +22290,10 @@
    {
     "slug": "yokosuka",
     "total": 313800
+   },
+   {
+    "slug": "odawara",
+    "total": 290700
    },
    {
     "slug": "chigasaki",
@@ -22374,54 +22378,54 @@
     "single": 228800,
     "singleMonthly": 19066,
     "couple": 257700,
-    "median": 209111,
-    "diff": 19689
+    "median": 209066,
+    "diff": 19734
    },
    {
     "rev": 300,
     "single": 329400,
     "singleMonthly": 27450,
     "couple": 390700,
-    "median": 306792,
-    "diff": 22608
+    "median": 305646,
+    "diff": 23754
    },
    {
     "rev": 400,
     "single": 435500,
     "singleMonthly": 36291,
     "couple": 496800,
-    "median": 409700,
-    "diff": 25800
+    "median": 408350,
+    "diff": 27150
    },
    {
     "rev": 500,
     "single": 550400,
     "singleMonthly": 45866,
     "couple": 611700,
-    "median": 520000,
-    "diff": 30400
+    "median": 519926,
+    "diff": 30474
    },
    {
     "rev": 600,
     "single": 665300,
     "singleMonthly": 55441,
     "couple": 726600,
-    "median": 630580,
-    "diff": 34720
+    "median": 629190,
+    "diff": 36110
    },
    {
     "rev": 800,
     "single": 915200,
     "singleMonthly": 76266,
     "couple": 966400,
-    "median": 868430,
-    "diff": 46770
+    "median": 867705,
+    "diff": 47495
    }
   ],
   "prefRank": 1,
   "prefCount": 5,
   "prefMean": 298498,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22519,54 +22523,54 @@
     "single": 192900,
     "singleMonthly": 16075,
     "couple": 240000,
-    "median": 209111,
-    "diff": -16211
+    "median": 209066,
+    "diff": -16166
    },
    {
     "rev": 300,
     "single": 282800,
     "singleMonthly": 23566,
     "couple": 361300,
-    "median": 306792,
-    "diff": -23992
+    "median": 305646,
+    "diff": -22846
    },
    {
     "rev": 400,
     "single": 377800,
     "singleMonthly": 31483,
     "couple": 456300,
-    "median": 409700,
-    "diff": -31900
+    "median": 408350,
+    "diff": -30550
    },
    {
     "rev": 500,
     "single": 480800,
     "singleMonthly": 40066,
     "couple": 559300,
-    "median": 520000,
-    "diff": -39200
+    "median": 519926,
+    "diff": -39126
    },
    {
     "rev": 600,
     "single": 583700,
     "singleMonthly": 48641,
     "couple": 662200,
-    "median": 630580,
-    "diff": -46880
+    "median": 629190,
+    "diff": -45490
    },
    {
     "rev": 800,
     "single": 807600,
     "singleMonthly": 67300,
     "couple": 886100,
-    "median": 868430,
-    "diff": -60830
+    "median": 867705,
+    "diff": -60105
    }
   ],
   "prefRank": 1,
   "prefCount": 3,
   "prefMean": 281567,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22656,54 +22660,54 @@
     "single": 195762,
     "singleMonthly": 16313,
     "couple": 222050,
-    "median": 209111,
-    "diff": -13349
+    "median": 209066,
+    "diff": -13304
    },
    {
     "rev": 300,
     "single": 281512,
     "singleMonthly": 23459,
     "couple": 336059,
-    "median": 306792,
-    "diff": -25280
+    "median": 305646,
+    "diff": -24134
    },
    {
     "rev": 400,
     "single": 372162,
     "singleMonthly": 31013,
     "couple": 426709,
-    "median": 409700,
-    "diff": -37538
+    "median": 408350,
+    "diff": -36188
    },
    {
     "rev": 500,
     "single": 470162,
     "singleMonthly": 39180,
     "couple": 524709,
-    "median": 520000,
-    "diff": -49838
+    "median": 519926,
+    "diff": -49764
    },
    {
     "rev": 600,
     "single": 568163,
     "singleMonthly": 47346,
     "couple": 622710,
-    "median": 630580,
-    "diff": -62417
+    "median": 629190,
+    "diff": -61027
    },
    {
     "rev": 800,
     "single": 781312,
     "singleMonthly": 65109,
     "couple": 835859,
-    "median": 868430,
-    "diff": -87118
+    "median": 867705,
+    "diff": -86393
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 281512,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22784,54 +22788,54 @@
     "single": 179000,
     "singleMonthly": 14916,
     "couple": 199000,
-    "median": 209111,
-    "diff": -30111
+    "median": 209066,
+    "diff": -30066
    },
    {
     "rev": 300,
     "single": 260900,
     "singleMonthly": 21741,
     "couple": 304600,
-    "median": 306792,
-    "diff": -45892
+    "median": 305646,
+    "diff": -44746
    },
    {
     "rev": 400,
     "single": 347500,
     "singleMonthly": 28958,
     "couple": 391200,
-    "median": 409700,
-    "diff": -62200
+    "median": 408350,
+    "diff": -60850
    },
    {
     "rev": 500,
     "single": 441100,
     "singleMonthly": 36758,
     "couple": 484800,
-    "median": 520000,
-    "diff": -78900
+    "median": 519926,
+    "diff": -78826
    },
    {
     "rev": 600,
     "single": 534700,
     "singleMonthly": 44558,
     "couple": 578400,
-    "median": 630580,
-    "diff": -95880
+    "median": 629190,
+    "diff": -94490
    },
    {
     "rev": 800,
     "single": 738300,
     "singleMonthly": 61525,
     "couple": 782000,
-    "median": 868430,
-    "diff": -130130
+    "median": 867705,
+    "diff": -129405
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 274050,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22917,54 +22921,54 @@
     "single": 196420,
     "singleMonthly": 16368,
     "couple": 215470,
-    "median": 209111,
-    "diff": -12691
+    "median": 209066,
+    "diff": -12646
    },
    {
     "rev": 300,
     "single": 278670,
     "singleMonthly": 23222,
     "couple": 325440,
-    "median": 306792,
-    "diff": -28122
+    "median": 305646,
+    "diff": -26976
    },
    {
     "rev": 400,
     "single": 365620,
     "singleMonthly": 30468,
     "couple": 412390,
-    "median": 409700,
-    "diff": -44080
+    "median": 408350,
+    "diff": -42730
    },
    {
     "rev": 500,
     "single": 459620,
     "singleMonthly": 38301,
     "couple": 506390,
-    "median": 520000,
-    "diff": -60380
+    "median": 519926,
+    "diff": -60306
    },
    {
     "rev": 600,
     "single": 553620,
     "singleMonthly": 46135,
     "couple": 600390,
-    "median": 630580,
-    "diff": -76960
+    "median": 629190,
+    "diff": -75570
    },
    {
     "rev": 800,
     "single": 758080,
     "singleMonthly": 63173,
     "couple": 804850,
-    "median": 868430,
-    "diff": -110350
+    "median": 867705,
+    "diff": -109625
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 278670,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23045,54 +23049,54 @@
     "single": 195500,
     "singleMonthly": 16291,
     "couple": 243700,
-    "median": 209111,
-    "diff": -13611
+    "median": 209066,
+    "diff": -13566
    },
    {
     "rev": 300,
     "single": 286400,
     "singleMonthly": 23866,
     "couple": 366600,
-    "median": 306792,
-    "diff": -20392
+    "median": 305646,
+    "diff": -19246
    },
    {
     "rev": 400,
     "single": 382400,
     "singleMonthly": 31866,
     "couple": 462600,
-    "median": 409700,
-    "diff": -27300
+    "median": 408350,
+    "diff": -25950
    },
    {
     "rev": 500,
     "single": 486300,
     "singleMonthly": 40525,
     "couple": 566500,
-    "median": 520000,
-    "diff": -33700
+    "median": 519926,
+    "diff": -33626
    },
    {
     "rev": 600,
     "single": 590200,
     "singleMonthly": 49183,
     "couple": 670400,
-    "median": 630580,
-    "diff": -40380
+    "median": 629190,
+    "diff": -38990
    },
    {
     "rev": 800,
     "single": 816000,
     "singleMonthly": 68000,
     "couple": 893600,
-    "median": 868430,
-    "diff": -52430
+    "median": 867705,
+    "diff": -51705
    }
   ],
   "prefRank": 21,
   "prefCount": 22,
   "prefMean": 289761,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23258,54 +23262,54 @@
     "single": 191900,
     "singleMonthly": 15991,
     "couple": 214300,
-    "median": 209111,
-    "diff": -17211
+    "median": 209066,
+    "diff": -17166
    },
    {
     "rev": 300,
     "single": 277700,
     "singleMonthly": 23141,
     "couple": 326500,
-    "median": 306792,
-    "diff": -29092
+    "median": 305646,
+    "diff": -27946
    },
    {
     "rev": 400,
     "single": 368300,
     "singleMonthly": 30691,
     "couple": 417100,
-    "median": 409700,
-    "diff": -41400
+    "median": 408350,
+    "diff": -40050
    },
    {
     "rev": 500,
     "single": 466300,
     "singleMonthly": 38858,
     "couple": 515100,
-    "median": 520000,
-    "diff": -53700
+    "median": 519926,
+    "diff": -53626
    },
    {
     "rev": 600,
     "single": 564300,
     "singleMonthly": 47025,
     "couple": 613100,
-    "median": 630580,
-    "diff": -66280
+    "median": 629190,
+    "diff": -64890
    },
    {
     "rev": 800,
     "single": 777500,
     "singleMonthly": 64791,
     "couple": 826300,
-    "median": 868430,
-    "diff": -90930
+    "median": 867705,
+    "diff": -90205
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 277700,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23386,54 +23390,54 @@
     "single": 228690,
     "singleMonthly": 19057,
     "couple": 256294,
-    "median": 209111,
-    "diff": 19579
+    "median": 209066,
+    "diff": 19624
    },
    {
     "rev": 300,
     "single": 331240,
     "singleMonthly": 27603,
     "couple": 390323,
-    "median": 306792,
-    "diff": 24448
+    "median": 305646,
+    "diff": 25594
    },
    {
     "rev": 400,
     "single": 439650,
     "singleMonthly": 36637,
     "couple": 498733,
-    "median": 409700,
-    "diff": 29950
+    "median": 408350,
+    "diff": 31300
    },
    {
     "rev": 500,
     "single": 556850,
     "singleMonthly": 46404,
     "couple": 615933,
-    "median": 520000,
-    "diff": 36850
+    "median": 519926,
+    "diff": 36924
    },
    {
     "rev": 600,
     "single": 674050,
     "singleMonthly": 56170,
     "couple": 733133,
-    "median": 630580,
-    "diff": 43470
+    "median": 629190,
+    "diff": 44860
    },
    {
     "rev": 800,
     "single": 914630,
     "singleMonthly": 76219,
     "couple": 960613,
-    "median": 868430,
-    "diff": 46200
+    "median": 867705,
+    "diff": 46925
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 322005,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23519,54 +23523,54 @@
     "single": 204500,
     "singleMonthly": 17041,
     "couple": 230600,
-    "median": 209111,
-    "diff": -4611
+    "median": 209066,
+    "diff": -4566
    },
    {
     "rev": 300,
     "single": 294800,
     "singleMonthly": 24566,
     "couple": 349900,
-    "median": 306792,
-    "diff": -11992
+    "median": 305646,
+    "diff": -10846
    },
    {
     "rev": 400,
     "single": 390300,
     "singleMonthly": 32525,
     "couple": 445400,
-    "median": 409700,
-    "diff": -19400
+    "median": 408350,
+    "diff": -18050
    },
    {
     "rev": 500,
     "single": 493500,
     "singleMonthly": 41125,
     "couple": 548600,
-    "median": 520000,
-    "diff": -26500
+    "median": 519926,
+    "diff": -26426
    },
    {
     "rev": 600,
     "single": 596700,
     "singleMonthly": 49725,
     "couple": 651800,
-    "median": 630580,
-    "diff": -33880
+    "median": 629190,
+    "diff": -32490
    },
    {
     "rev": 800,
     "single": 821200,
     "singleMonthly": 68433,
     "couple": 874000,
-    "median": 868430,
-    "diff": -47230
+    "median": 867705,
+    "diff": -46505
    }
   ],
   "prefRank": 1,
   "prefCount": 3,
   "prefMean": 279000,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23656,54 +23660,54 @@
     "single": 183300,
     "singleMonthly": 15275,
     "couple": 194400,
-    "median": 209111,
-    "diff": -25811
+    "median": 209066,
+    "diff": -25766
    },
    {
     "rev": 300,
     "single": 275300,
     "singleMonthly": 22941,
     "couple": 305900,
-    "median": 306792,
-    "diff": -31492
+    "median": 305646,
+    "diff": -30346
    },
    {
     "rev": 400,
     "single": 372500,
     "singleMonthly": 31041,
     "couple": 403000,
-    "median": 409700,
-    "diff": -37200
+    "median": 408350,
+    "diff": -35850
    },
    {
     "rev": 500,
     "single": 477500,
     "singleMonthly": 39791,
     "couple": 508100,
-    "median": 520000,
-    "diff": -42500
+    "median": 519926,
+    "diff": -42426
    },
    {
     "rev": 600,
     "single": 582500,
     "singleMonthly": 48541,
     "couple": 613100,
-    "median": 630580,
-    "diff": -48080
+    "median": 629190,
+    "diff": -46690
    },
    {
     "rev": 800,
     "single": 810900,
     "singleMonthly": 67575,
     "couple": 841500,
-    "median": 868430,
-    "diff": -57530
+    "median": 867705,
+    "diff": -56805
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 275300,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23784,54 +23788,54 @@
     "single": 199000,
     "singleMonthly": 16583,
     "couple": 220300,
-    "median": 209111,
-    "diff": -10111
+    "median": 209066,
+    "diff": -10066
    },
    {
     "rev": 300,
     "single": 285500,
     "singleMonthly": 23791,
     "couple": 334400,
-    "median": 306792,
-    "diff": -21292
+    "median": 305646,
+    "diff": -20146
    },
    {
     "rev": 400,
     "single": 377100,
     "singleMonthly": 31425,
     "couple": 425900,
-    "median": 409700,
-    "diff": -32600
+    "median": 408350,
+    "diff": -31250
    },
    {
     "rev": 500,
     "single": 476000,
     "singleMonthly": 39666,
     "couple": 524900,
-    "median": 520000,
-    "diff": -44000
+    "median": 519926,
+    "diff": -43926
    },
    {
     "rev": 600,
     "single": 574900,
     "singleMonthly": 47908,
     "couple": 623800,
-    "median": 630580,
-    "diff": -55680
+    "median": 629190,
+    "diff": -54290
    },
    {
     "rev": 800,
     "single": 790200,
     "singleMonthly": 65850,
     "couple": 839100,
-    "median": 868430,
-    "diff": -78230
+    "median": 867705,
+    "diff": -77505
    }
   ],
   "prefRank": 4,
   "prefCount": 5,
   "prefMean": 298498,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23929,60 +23933,64 @@
     "single": 220140,
     "singleMonthly": 18345,
     "couple": 233574,
-    "median": 209111,
-    "diff": 11029
+    "median": 209066,
+    "diff": 11074
    },
    {
     "rev": 300,
     "single": 313800,
     "singleMonthly": 26150,
     "couple": 355858,
-    "median": 306792,
-    "diff": 7008
+    "median": 305646,
+    "diff": 8154
    },
    {
     "rev": 400,
     "single": 412812,
     "singleMonthly": 34401,
     "couple": 454870,
-    "median": 409700,
-    "diff": 3112
+    "median": 408350,
+    "diff": 4462
    },
    {
     "rev": 500,
     "single": 519852,
     "singleMonthly": 43321,
     "couple": 561910,
-    "median": 520000,
-    "diff": -148
+    "median": 519926,
+    "diff": -74
    },
    {
     "rev": 600,
     "single": 626892,
     "singleMonthly": 52241,
     "couple": 668950,
-    "median": 630580,
-    "diff": -3688
+    "median": 629190,
+    "diff": -2298
    },
    {
     "rev": 800,
     "single": 853505,
     "singleMonthly": 71125,
     "couple": 886603,
-    "median": 868430,
-    "diff": -14925
+    "median": 867705,
+    "diff": -14200
    }
   ],
   "prefRank": 1,
-  "prefCount": 4,
-  "prefMean": 288225,
-  "allMean": 313763,
+  "prefCount": 5,
+  "prefMean": 288720,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
    "0.2": 1650000
   },
   "neighbors": [
+   {
+    "slug": "odawara",
+    "total": 290700
+   },
    {
     "slug": "fujisawa",
     "total": 289100
@@ -24070,54 +24078,54 @@
     "single": 183100,
     "singleMonthly": 15258,
     "couple": 206600,
-    "median": 209111,
-    "diff": -26011
+    "median": 209066,
+    "diff": -25966
    },
    {
     "rev": 300,
     "single": 265700,
     "singleMonthly": 22141,
     "couple": 314700,
-    "median": 306792,
-    "diff": -41092
+    "median": 305646,
+    "diff": -39946
    },
    {
     "rev": 400,
     "single": 353100,
     "singleMonthly": 29425,
     "couple": 402100,
-    "median": 409700,
-    "diff": -56600
+    "median": 408350,
+    "diff": -55250
    },
    {
     "rev": 500,
     "single": 447700,
     "singleMonthly": 37308,
     "couple": 496700,
-    "median": 520000,
-    "diff": -72300
+    "median": 519926,
+    "diff": -72226
    },
    {
     "rev": 600,
     "single": 542200,
     "singleMonthly": 45183,
     "couple": 591200,
-    "median": 630580,
-    "diff": -88380
+    "median": 629190,
+    "diff": -86990
    },
    {
     "rev": 800,
     "single": 746500,
     "singleMonthly": 62208,
     "couple": 784100,
-    "median": 868430,
-    "diff": -121930
+    "median": 867705,
+    "diff": -121205
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 265700,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -24198,54 +24206,54 @@
     "single": 214350,
     "singleMonthly": 17862,
     "couple": 239130,
-    "median": 209111,
-    "diff": 5239
+    "median": 209066,
+    "diff": 5284
    },
    {
     "rev": 300,
     "single": 312770,
     "singleMonthly": 26064,
     "couple": 366060,
-    "median": 306792,
-    "diff": 5978
+    "median": 305646,
+    "diff": 7124
    },
    {
     "rev": 400,
     "single": 416810,
     "singleMonthly": 34734,
     "couple": 470100,
-    "median": 409700,
-    "diff": 7110
+    "median": 408350,
+    "diff": 8460
    },
    {
     "rev": 500,
     "single": 529290,
     "singleMonthly": 44107,
     "couple": 582580,
-    "median": 520000,
-    "diff": 9290
+    "median": 519926,
+    "diff": 9364
    },
    {
     "rev": 600,
     "single": 641770,
     "singleMonthly": 53480,
     "couple": 695060,
-    "median": 630580,
-    "diff": 11190
+    "median": 629190,
+    "diff": 12580
    },
    {
     "rev": 800,
     "single": 873490,
     "singleMonthly": 72790,
     "couple": 914280,
-    "median": 868430,
-    "diff": 5060
+    "median": 867705,
+    "diff": 5785
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 322005,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -24331,54 +24339,54 @@
     "single": 195500,
     "singleMonthly": 16291,
     "couple": 207800,
-    "median": 209111,
-    "diff": -13611
+    "median": 209066,
+    "diff": -13566
    },
    {
     "rev": 300,
     "single": 295000,
     "singleMonthly": 24583,
     "couple": 327500,
-    "median": 306792,
-    "diff": -11792
+    "median": 305646,
+    "diff": -10646
    },
    {
     "rev": 400,
     "single": 400300,
     "singleMonthly": 33358,
     "couple": 432800,
-    "median": 409700,
-    "diff": -9400
+    "median": 408350,
+    "diff": -8050
    },
    {
     "rev": 500,
     "single": 514000,
     "singleMonthly": 42833,
     "couple": 546600,
-    "median": 520000,
-    "diff": -6000
+    "median": 519926,
+    "diff": -5926
    },
    {
     "rev": 600,
     "single": 627800,
     "singleMonthly": 52316,
     "couple": 660300,
-    "median": 630580,
-    "diff": -2780
+    "median": 629190,
+    "diff": -1390
    },
    {
     "rev": 800,
     "single": 875300,
     "singleMonthly": 72941,
     "couple": 907800,
-    "median": 868430,
-    "diff": 6870
+    "median": 867705,
+    "diff": 7595
    }
   ],
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 292865,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -24464,54 +24472,54 @@
     "single": 203500,
     "singleMonthly": 16958,
     "couple": 225400,
-    "median": 209111,
-    "diff": -5611
+    "median": 209066,
+    "diff": -5566
    },
    {
     "rev": 300,
     "single": 302400,
     "singleMonthly": 25200,
     "couple": 349400,
-    "median": 306792,
-    "diff": -4392
+    "median": 305646,
+    "diff": -3246
    },
    {
     "rev": 400,
     "single": 407000,
     "singleMonthly": 33916,
     "couple": 453900,
-    "median": 409700,
-    "diff": -2700
+    "median": 408350,
+    "diff": -1350
    },
    {
     "rev": 500,
     "single": 520000,
     "singleMonthly": 43333,
     "couple": 567000,
-    "median": 520000,
-    "diff": 0
+    "median": 519926,
+    "diff": 74
    },
    {
     "rev": 600,
     "single": 633100,
     "singleMonthly": 52758,
     "couple": 680000,
-    "median": 630580,
-    "diff": 2520
+    "median": 629190,
+    "diff": 3910
    },
    {
     "rev": 800,
     "single": 878900,
     "singleMonthly": 73241,
     "couple": 916600,
-    "median": 868430,
-    "diff": 10470
+    "median": 867705,
+    "diff": 11195
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 315700,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -24597,54 +24605,54 @@
     "single": 218300,
     "singleMonthly": 18191,
     "couple": 245700,
-    "median": 209111,
-    "diff": 9189
+    "median": 209066,
+    "diff": 9234
    },
    {
     "rev": 300,
     "single": 316400,
     "singleMonthly": 26366,
     "couple": 374100,
-    "median": 306792,
-    "diff": 9608
+    "median": 305646,
+    "diff": 10754
    },
    {
     "rev": 400,
     "single": 420100,
     "singleMonthly": 35008,
     "couple": 477800,
-    "median": 409700,
-    "diff": 10400
+    "median": 408350,
+    "diff": 11750
    },
    {
     "rev": 500,
     "single": 532300,
     "singleMonthly": 44358,
     "couple": 589900,
-    "median": 520000,
-    "diff": 12300
+    "median": 519926,
+    "diff": 12374
    },
    {
     "rev": 600,
     "single": 644400,
     "singleMonthly": 53700,
     "couple": 702100,
-    "median": 630580,
-    "diff": 13820
+    "median": 629190,
+    "diff": 15210
    },
    {
     "rev": 800,
     "single": 888500,
     "singleMonthly": 74041,
     "couple": 937400,
-    "median": 868430,
-    "diff": 20070
+    "median": 867705,
+    "diff": 20795
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 316400,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -24725,54 +24733,54 @@
     "single": 188400,
     "singleMonthly": 15700,
     "couple": 205900,
-    "median": 209111,
-    "diff": -20711
+    "median": 209066,
+    "diff": -20666
    },
    {
     "rev": 300,
     "single": 272300,
     "singleMonthly": 22691,
     "couple": 314700,
-    "median": 306792,
-    "diff": -34492
+    "median": 305646,
+    "diff": -33346
    },
    {
     "rev": 400,
     "single": 361000,
     "singleMonthly": 30083,
     "couple": 403400,
-    "median": 409700,
-    "diff": -48700
+    "median": 408350,
+    "diff": -47350
    },
    {
     "rev": 500,
     "single": 456800,
     "singleMonthly": 38066,
     "couple": 499200,
-    "median": 520000,
-    "diff": -63200
+    "median": 519926,
+    "diff": -63126
    },
    {
     "rev": 600,
     "single": 552700,
     "singleMonthly": 46058,
     "couple": 595100,
-    "median": 630580,
-    "diff": -77880
+    "median": 629190,
+    "diff": -76490
    },
    {
     "rev": 800,
     "single": 761000,
     "singleMonthly": 63416,
     "couple": 803400,
-    "median": 868430,
-    "diff": -107430
+    "median": 867705,
+    "diff": -106705
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 272300,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -24853,54 +24861,54 @@
     "single": 160700,
     "singleMonthly": 13391,
     "couple": 178500,
-    "median": 209111,
-    "diff": -48411
+    "median": 209066,
+    "diff": -48366
    },
    {
     "rev": 300,
     "single": 242400,
     "singleMonthly": 20200,
     "couple": 278900,
-    "median": 306792,
-    "diff": -64392
+    "median": 305646,
+    "diff": -63246
    },
    {
     "rev": 400,
     "single": 328800,
     "singleMonthly": 27400,
     "couple": 365300,
-    "median": 409700,
-    "diff": -80900
+    "median": 408350,
+    "diff": -79550
    },
    {
     "rev": 500,
     "single": 422200,
     "singleMonthly": 35183,
     "couple": 458700,
-    "median": 520000,
-    "diff": -97800
+    "median": 519926,
+    "diff": -97726
    },
    {
     "rev": 600,
     "single": 515700,
     "singleMonthly": 42975,
     "couple": 552200,
-    "median": 630580,
-    "diff": -114880
+    "median": 629190,
+    "diff": -113490
    },
    {
     "rev": 800,
     "single": 719000,
     "singleMonthly": 59916,
     "couple": 755500,
-    "median": 868430,
-    "diff": -149430
+    "median": 867705,
+    "diff": -148705
    }
   ],
   "prefRank": 4,
   "prefCount": 4,
   "prefMean": 265025,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -24994,54 +25002,54 @@
     "single": 196120,
     "singleMonthly": 16343,
     "couple": 229720,
-    "median": 209111,
-    "diff": -12991
+    "median": 209066,
+    "diff": -12946
    },
    {
     "rev": 300,
     "single": 287470,
     "singleMonthly": 23955,
     "couple": 349470,
-    "median": 306792,
-    "diff": -19322
+    "median": 305646,
+    "diff": -18176
    },
    {
     "rev": 400,
     "single": 384040,
     "singleMonthly": 32003,
     "couple": 446040,
-    "median": 409700,
-    "diff": -25660
+    "median": 408350,
+    "diff": -24310
    },
    {
     "rev": 500,
     "single": 488440,
     "singleMonthly": 40703,
     "couple": 550440,
-    "median": 520000,
-    "diff": -31560
+    "median": 519926,
+    "diff": -31486
    },
    {
     "rev": 600,
     "single": 592840,
     "singleMonthly": 49403,
     "couple": 654840,
-    "median": 630580,
-    "diff": -37740
+    "median": 629190,
+    "diff": -36350
    },
    {
     "rev": 800,
     "single": 819920,
     "singleMonthly": 68326,
     "couple": 881920,
-    "median": 868430,
-    "diff": -48510
+    "median": 867705,
+    "diff": -47785
    }
   ],
   "prefRank": 1,
   "prefCount": 4,
   "prefMean": 265025,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -25135,54 +25143,54 @@
     "single": 151700,
     "singleMonthly": 12641,
     "couple": 180600,
-    "median": 209111,
-    "diff": -57411
+    "median": 209066,
+    "diff": -57366
    },
    {
     "rev": 300,
     "single": 217600,
     "singleMonthly": 18133,
     "couple": 270800,
-    "median": 306792,
-    "diff": -89192
+    "median": 305646,
+    "diff": -88046
    },
    {
     "rev": 400,
     "single": 287300,
     "singleMonthly": 23941,
     "couple": 340500,
-    "median": 409700,
-    "diff": -122400
+    "median": 408350,
+    "diff": -121050
    },
    {
     "rev": 500,
     "single": 362600,
     "singleMonthly": 30216,
     "couple": 415800,
-    "median": 520000,
-    "diff": -157400
+    "median": 519926,
+    "diff": -157326
    },
    {
     "rev": 600,
     "single": 438000,
     "singleMonthly": 36500,
     "couple": 491200,
-    "median": 630580,
-    "diff": -192580
+    "median": 629190,
+    "diff": -191190
    },
    {
     "rev": 800,
     "single": 601800,
     "singleMonthly": 50150,
     "couple": 655100,
-    "median": 868430,
-    "diff": -266630
+    "median": 867705,
+    "diff": -265905
    }
   ],
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 247050,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -25268,54 +25276,54 @@
     "single": 199400,
     "singleMonthly": 16616,
     "couple": 218500,
-    "median": 209111,
-    "diff": -9711
+    "median": 209066,
+    "diff": -9666
    },
    {
     "rev": 300,
     "single": 293900,
     "singleMonthly": 24491,
     "couple": 337600,
-    "median": 306792,
-    "diff": -12892
+    "median": 305646,
+    "diff": -11746
    },
    {
     "rev": 400,
     "single": 393800,
     "singleMonthly": 32816,
     "couple": 437500,
-    "median": 409700,
-    "diff": -15900
+    "median": 408350,
+    "diff": -14550
    },
    {
     "rev": 500,
     "single": 501800,
     "singleMonthly": 41816,
     "couple": 545500,
-    "median": 520000,
-    "diff": -18200
+    "median": 519926,
+    "diff": -18126
    },
    {
     "rev": 600,
     "single": 609800,
     "singleMonthly": 50816,
     "couple": 653500,
-    "median": 630580,
-    "diff": -20780
+    "median": 629190,
+    "diff": -19390
    },
    {
     "rev": 800,
     "single": 844600,
     "singleMonthly": 70383,
     "couple": 888300,
-    "median": 868430,
-    "diff": -23830
+    "median": 867705,
+    "diff": -23105
    }
   ],
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 293900,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -25396,54 +25404,54 @@
     "single": 201100,
     "singleMonthly": 16758,
     "couple": 217000,
-    "median": 209111,
-    "diff": -8011
+    "median": 209066,
+    "diff": -7966
    },
    {
     "rev": 300,
     "single": 287100,
     "singleMonthly": 23925,
     "couple": 329900,
-    "median": 306792,
-    "diff": -19692
+    "median": 305646,
+    "diff": -18546
    },
    {
     "rev": 400,
     "single": 377900,
     "singleMonthly": 31491,
     "couple": 420700,
-    "median": 409700,
-    "diff": -31800
+    "median": 408350,
+    "diff": -30450
    },
    {
     "rev": 500,
     "single": 476000,
     "singleMonthly": 39666,
     "couple": 518900,
-    "median": 520000,
-    "diff": -44000
+    "median": 519926,
+    "diff": -43926
    },
    {
     "rev": 600,
     "single": 574200,
     "singleMonthly": 47850,
     "couple": 617100,
-    "median": 630580,
-    "diff": -56380
+    "median": 629190,
+    "diff": -54990
    },
    {
     "rev": 800,
     "single": 787700,
     "singleMonthly": 65641,
     "couple": 829100,
-    "median": 868430,
-    "diff": -80730
+    "median": 867705,
+    "diff": -80005
    }
   ],
-  "prefRank": 3,
-  "prefCount": 4,
-  "prefMean": 288225,
-  "allMean": 313763,
+  "prefRank": 4,
+  "prefCount": 5,
+  "prefMean": 288720,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -25453,6 +25461,10 @@
    {
     "slug": "yokosuka",
     "total": 313800
+   },
+   {
+    "slug": "odawara",
+    "total": 290700
    },
    {
     "slug": "fujisawa",
@@ -25537,54 +25549,54 @@
     "single": 185400,
     "singleMonthly": 15450,
     "couple": 205500,
-    "median": 209111,
-    "diff": -23711
+    "median": 209066,
+    "diff": -23666
    },
    {
     "rev": 300,
     "single": 262900,
     "singleMonthly": 21908,
     "couple": 309900,
-    "median": 306792,
-    "diff": -43892
+    "median": 305646,
+    "diff": -42746
    },
    {
     "rev": 400,
     "single": 344900,
     "singleMonthly": 28741,
     "couple": 391800,
-    "median": 409700,
-    "diff": -64800
+    "median": 408350,
+    "diff": -63450
    },
    {
     "rev": 500,
     "single": 433600,
     "singleMonthly": 36133,
     "couple": 480500,
-    "median": 520000,
-    "diff": -86400
+    "median": 519926,
+    "diff": -86326
    },
    {
     "rev": 600,
     "single": 522200,
     "singleMonthly": 43516,
     "couple": 569000,
-    "median": 630580,
-    "diff": -108380
+    "median": 629190,
+    "diff": -106990
    },
    {
     "rev": 800,
     "single": 715000,
     "singleMonthly": 59583,
     "couple": 761800,
-    "median": 868430,
-    "diff": -153430
+    "median": 867705,
+    "diff": -152705
    }
   ],
-  "prefRank": 4,
-  "prefCount": 4,
-  "prefMean": 288225,
-  "allMean": 313763,
+  "prefRank": 5,
+  "prefCount": 5,
+  "prefMean": 288720,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -25594,6 +25606,10 @@
    {
     "slug": "yokosuka",
     "total": 313800
+   },
+   {
+    "slug": "odawara",
+    "total": 290700
    },
    {
     "slug": "fujisawa",
@@ -25678,54 +25694,54 @@
     "single": 188900,
     "singleMonthly": 15741,
     "couple": 210900,
-    "median": 209111,
-    "diff": -20211
+    "median": 209066,
+    "diff": -20166
    },
    {
     "rev": 300,
     "single": 272200,
     "singleMonthly": 22683,
     "couple": 320500,
-    "median": 306792,
-    "diff": -34592
+    "median": 305646,
+    "diff": -33446
    },
    {
     "rev": 400,
     "single": 360200,
     "singleMonthly": 30016,
     "couple": 408500,
-    "median": 409700,
-    "diff": -49500
+    "median": 408350,
+    "diff": -48150
    },
    {
     "rev": 500,
     "single": 455400,
     "singleMonthly": 37950,
     "couple": 503700,
-    "median": 520000,
-    "diff": -64600
+    "median": 519926,
+    "diff": -64526
    },
    {
     "rev": 600,
     "single": 550600,
     "singleMonthly": 45883,
     "couple": 598900,
-    "median": 630580,
-    "diff": -79980
+    "median": 629190,
+    "diff": -78590
    },
    {
     "rev": 800,
     "single": 757800,
     "singleMonthly": 63150,
     "couple": 806100,
-    "median": 868430,
-    "diff": -110630
+    "median": 867705,
+    "diff": -109905
    }
   ],
   "prefRank": 2,
   "prefCount": 3,
   "prefMean": 279000,
-  "allMean": 313763,
+  "allMean": 313582,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -25739,6 +25755,151 @@
    {
     "slug": "takasaki",
     "total": 270000
+   }
+  ]
+ },
+ "odawara": {
+  "slug": "odawara",
+  "name": "小田原市",
+  "repTotal": 290700,
+  "repComponents": {
+   "medical": 161100,
+   "support": 63200,
+   "care": 60100,
+   "child": 6300
+  },
+  "hayami": [
+   {
+    "rev": 150,
+    "young": 97000,
+    "mid": 122000,
+    "couple": 121900
+   },
+   {
+    "rev": 200,
+    "young": 158800,
+    "mid": 199900,
+    "couple": 223300
+   },
+   {
+    "rev": 250,
+    "young": 194700,
+    "mid": 245300,
+    "couple": 295800
+   },
+   {
+    "rev": 300,
+    "young": 230600,
+    "mid": 290700,
+    "couple": 341200
+   },
+   {
+    "rev": 400,
+    "young": 306700,
+    "mid": 386900,
+    "couple": 437200
+   },
+   {
+    "rev": 500,
+    "young": 388800,
+    "mid": 490600,
+    "couple": 541100
+   },
+   {
+    "rev": 600,
+    "young": 471000,
+    "mid": 594500,
+    "couple": 645000
+   },
+   {
+    "rev": 800,
+    "young": 649600,
+    "mid": 819600,
+    "couple": 859200
+   }
+  ],
+  "example": {
+   "revenue": 3000000,
+   "income": 2020000,
+   "deduction": 980000,
+   "baseDeduction": 430000,
+   "base": 1590000
+  },
+  "qa": [
+   {
+    "rev": 200,
+    "single": 199900,
+    "singleMonthly": 16658,
+    "couple": 223300,
+    "median": 209066,
+    "diff": -9166
+   },
+   {
+    "rev": 300,
+    "single": 290700,
+    "singleMonthly": 24225,
+    "couple": 341200,
+    "median": 305646,
+    "diff": -14946
+   },
+   {
+    "rev": 400,
+    "single": 386900,
+    "singleMonthly": 32241,
+    "couple": 437200,
+    "median": 408350,
+    "diff": -21450
+   },
+   {
+    "rev": 500,
+    "single": 490600,
+    "singleMonthly": 40883,
+    "couple": 541100,
+    "median": 519926,
+    "diff": -29326
+   },
+   {
+    "rev": 600,
+    "single": 594500,
+    "singleMonthly": 49541,
+    "couple": 645000,
+    "median": 629190,
+    "diff": -34690
+   },
+   {
+    "rev": 800,
+    "single": 819600,
+    "singleMonthly": 68300,
+    "couple": 859200,
+    "median": 867705,
+    "diff": -48105
+   }
+  ],
+  "prefRank": 2,
+  "prefCount": 5,
+  "prefMean": 288720,
+  "allMean": 313582,
+  "thresholds": {
+   "0.7": 1080000,
+   "0.5": 1390000,
+   "0.2": 1650000
+  },
+  "neighbors": [
+   {
+    "slug": "yokosuka",
+    "total": 313800
+   },
+   {
+    "slug": "fujisawa",
+    "total": 289100
+   },
+   {
+    "slug": "chigasaki",
+    "total": 287100
+   },
+   {
+    "slug": "atsugi",
+    "total": 262900
    }
   ]
  }
