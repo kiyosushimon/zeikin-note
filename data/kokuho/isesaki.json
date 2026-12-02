@@ -1,0 +1,244 @@
+{
+ "common_rules_applied": {
+  "child_component_under18_exemption": {
+   "note": "子ども分の均等割は18歳に達する日以後の最初の3月31日以前である被保険者について減額（市公式ページ注釈2）、18歳以上均等割は同範囲の被保険者について課税しない（同注釈3）。公式計算例でも14歳の子は均等割0円で再現"
+  },
+  "preschool_child_reduction": {
+   "applies_to": [
+    "medical",
+    "support"
+   ],
+   "note": "未就学児（6歳に達する日以後の最初の3月31日以前である被保険者）の均等割5割減額。市公式ページ軽減制度4の就学前均等割額表は医療分・支援金分のみを掲示（7割世帯 医療3,900円・支援1,500円、5割世帯 6,500円・2,500円、2割世帯 10,400円・4,000円、軽減なし 13,000円・5,000円）。子ども分は18歳未満全額減額のため対象外、介護分は未就学児が対象年齢外のため対象外"
+  },
+  "statutory_reduction": {
+   "applies_to": "均等割額・平等割額",
+   "note": "所得基準による減額（法定軽減）。市公式ページ軽減制度1で判定基準を確認（全国標準・令和8年度新基準と一致）。軽減対象は均等割額及び平等割額。医療分と同様に後期高齢者支援金分と介護納付金分の均等割額及び平等割額も軽減になる旨が市公式ページに明記。子ども分の平等割・均等割への適用は市公式ページに明記なし（全国共通の定め・太田市条例の減額表に依拠しエンジン既定どおり適用。unconfirmed参照）",
+   "salary_earner_adjustment": "(給与所得者等の数-1)×100,000円（0未満は0）",
+   "tiers": [
+    {
+     "reduction_rate": 0.7,
+     "threshold_formula": "430,000 + 調整額"
+    },
+    {
+     "reduction_rate": 0.5,
+     "threshold_formula": "430,000 + 調整額 + 310,000×被保険者数"
+    },
+    {
+     "reduction_rate": 0.2,
+     "threshold_formula": "430,000 + 調整額 + 570,000×被保険者数"
+    }
+   ]
+  }
+ },
+ "exceptions": [],
+ "fiscal_year": 2026,
+ "levy_type": "税",
+ "method": "3方式",
+ "municipality_code": "10204",
+ "name": "伊勢崎市",
+ "official_pages": {
+  "notice_source": "伊勢崎市公式『国民健康保険の課税』（令和8年度税率表・基礎控除額表・軽減制度1〜5・月割課税）＋同『国民健康保険税の計算例』（令和8年度分・公式計算例1件）＋群馬県公式『令和8年度 実際の市町村別国民健康保険税率』PDF（伊勢崎市行で料率が市公式ページと一致）＋伊勢崎市公式『令和8年3月に公布した条例』（第5号・第15号。子ども分新設・医療分限度額66万円→67万円・軽減基準の改定）",
+  "rate_page": "https://www.city.isesaki.lg.jp/soshiki/kensui/kokumin/huka/2111.html",
+  "trial_page": "https://www.city.isesaki.lg.jp/soshiki/kensui/kokumin/huka/2114.html"
+ },
+ "prefecture": "群馬県",
+ "provenance": {
+  "retrieval_method": "manual",
+  "retrieved_at": "2026-12-02",
+  "source_published": "令和8年度",
+  "source_type": "伊勢崎市公式『国民健康保険の課税』（令和8年度税率表）＋同『国民健康保険税の計算例』（令和8年度分）＋群馬県公式『令和8年度 実際の市町村別国民健康保険税率』PDFで相互確認",
+  "source_url": "https://www.city.isesaki.lg.jp/soshiki/kensui/kokumin/huka/2111.html",
+  "verification": {
+   "method": "市公式『国民健康保険税の計算例』（令和8年度分）1ケースとエンジン照合（tools/verify_isesaki.js、A節）。B節は市公式ページ軽減制度4の就学前均等割額表（7割・5割・2割の3行）からの派生照合。C節は二次情報（taishokushiori.com）の単身早見表2件の再現確認で、照合源には使わず status には数えない",
+   "reference_url": "https://www.city.isesaki.lg.jp/soshiki/kensui/kokumin/huka/2114.html",
+   "status": "照合済み",
+   "verified_at": "2026-12-02",
+   "verified_cases": 1,
+   "verified_detail": "公式計算例: 世帯主45歳・給与収入400万円（給与所得276万円）＋配偶者43歳・所得なし＋子14歳・所得なし＝医療259,200円／支援98,000円／介護77,000円／子ども10,300円／合計444,500円。roundingUnit=100で全区分・合計が完全一致（所得割160,770円は区分合計259,270円→259,200円と100円未満切捨てで再現）。市公式ページの注釈（注意2）に「百円未満切捨て」と明記。派生照合: 就学前均等割額表の7割・5割・2割の3行は、2人世帯（大人＋未就学児）のエンジン計算と全区分・合計が一致"
+  }
+ },
+ "publication_profile": {
+  "official_decision": "2026-03（伊勢崎市国民健康保険税条例の一部を改正する条例 第5号・第15号公布。令和8年4月1日施行）",
+  "page_update_month": 4
+ },
+ "rate_pattern_id": "isesaki",
+ "rate_record": {
+  "base_deduction": {
+   "amount": 430000,
+   "note": "基礎控除額は合計所得金額2,400万円以下43万円／2,450万円以下29万円／2,500万円以下15万円／超は適用なし（市公式ページの基礎控除額表で確認）",
+   "tiers": [
+    {
+     "deduction": 430000,
+     "max_total_income": 24000000
+    },
+    {
+     "deduction": 290000,
+     "max_total_income": 24500000
+    },
+    {
+     "deduction": 150000,
+     "max_total_income": 25000000
+    },
+    {
+     "deduction": 0,
+     "max_total_income": null
+    }
+   ]
+  },
+  "components": {
+   "care": {
+    "age_band": [
+     40,
+     64
+    ],
+    "asset_rate": null,
+    "cap": 170000,
+    "income_rate": 0.021,
+    "per_capita": 11000,
+    "per_capita_adult_addon": null,
+    "per_household": 6100,
+    "per_household_fixed": {
+     "keizoku": 6100,
+     "tokutei": 6100
+    }
+   },
+   "child": {
+    "asset_rate": null,
+    "cap": 30000,
+    "income_rate": 0.003,
+    "note": "均等割1,200円＋18歳以上均等割100円（市公式ページの税率表で確認）。18歳未満の均等割は全額減額（同注釈2・注釈3）。群馬県の子ども分は県内統一保険税率（第3期群馬県国民健康保険運営方針・令和8年3月一部改定）で、前橋市・高崎市・太田市の条例・市公式確認値とも0.30%・1,200円・100円・800円で一致。市公式ページ注釈1: 令和8年度より開始、令和10年度にかけて段階的に引上げ予定",
+    "per_capita": 1200,
+    "per_capita_adult_addon": 100,
+    "per_household": 800,
+    "per_household_fixed": {
+     "keizoku": 600,
+     "tokutei": 400
+    }
+   },
+   "medical": {
+    "asset_rate": null,
+    "cap": 670000,
+    "income_rate": 0.069,
+    "per_capita": 26000,
+    "per_capita_adult_addon": null,
+    "per_household": 20500,
+    "per_household_fixed": {
+     "keizoku": 15375,
+     "tokutei": 10250
+    }
+   },
+   "support": {
+    "asset_rate": null,
+    "cap": 260000,
+    "income_rate": 0.026,
+    "per_capita": 10000,
+    "per_capita_adult_addon": null,
+    "per_household": 7500,
+    "per_household_fixed": {
+     "keizoku": 5625,
+     "tokutei": 3750
+    }
+   }
+  },
+  "fiscal_year": 2026,
+  "levy_type": "税",
+  "method": "3方式",
+  "rate_pattern_id": "isesaki",
+  "rounding": {
+   "confirmed_at": "2026-12-02",
+   "note": "区分ごと100円未満切捨て。市公式『国民健康保険税の計算例』の（注意2）に「百円未満切捨て」と明記。公式計算例の4区分すべてで再現（医療分は所得割160,770円→区分合計259,270円→259,200円）",
+   "per_component": "floor_100yen",
+   "source_url": "https://www.city.isesaki.lg.jp/soshiki/kensui/kokumin/huka/2114.html"
+  }
+ },
+ "scope_group": "chukakushi",
+ "unconfirmed": [
+  "特定世帯・特定継続世帯の平等割額の市条例原文での直接確認は未実施。市公式ページ軽減制度2に「国保加入者が1人になる世帯は5年間、平等割額の2分の1が軽減（特定世帯）。5年経過後も3年間、平等割額の4分の1が軽減（特定継続世帯）」とあり、ここから医療10,250円・15,375円、支援3,750円・5,625円、子ども400円・600円を算出。介護分は特定世帯の区別なし（国民健康保険法・地方税法の定め。前橋市条例でも介護分は一律6,200円）として6,100円一律とした",
+  "子ども分の均等割・平等割への法定軽減の適用: 市公式ページ軽減制度1は「医療分と同様に後期高齢者支援金分と介護納付金分」と記載し子ども分への言及がない。全国共通の定め（地方税法施行令）および太田市条例の子ども分減額表（7割軽減額840円・70円・560円）に依拠し、エンジン既定どおり子ども分にも法定軽減を適用した",
+  "所得割の算定単位（加入者ごと vs 世帯合算）: 公式計算例は世帯主のみに所得があるため判別不能。エンジン既定（加入者ごと）で置いている。県内では前橋市のみ世帯合算を確認",
+  "月割りの方法: 市公式ページに「国保税の変更については月割で計算します」とあるが、月割りの具体的な計算式・端数処理は未確認。エンジンは年額のみ計算",
+  "非自発的失業者の軽減（給与所得を30/100とみなす）・産前産後期間の免除は市公式ページで確認したがエンジン未対応",
+  "市独自の軽減・減免の全体像（減免ページの内容）: 市公式ページに減免の案内があるが、エンジンへの反映は未対応のため内容の精査は未実施",
+  "scope_group は chukakushi とした。伊勢崎市は中核市の指定を受けていないが、サイト内の人口規模別の grouping 慣行（富士市・つくば市・平塚市と同じ扱い）に従った",
+  "自治体コード10204は全国地方公共団体コード表の標準値（群馬県公式PDFの掲載順 1前橋市10201・2高崎市10202・3桐生市10203・4伊勢崎市10204・5太田市10205 と一致）。総務省コード表PDFでの直接照合は未実施",
+  "市公式の試算表（エクセルファイル）は軽減制度を適用した税額を計算できない旨の注意書きがあり、追加の公式照合ケースとしては未使用"
+ ],
+ "verification": {
+  "isesaki_official_example_2026-12-02": {
+   "cases": [
+    {
+     "desc": "世帯主45歳 給与収入400万円（給与所得276万円）・配偶者43歳 所得なし・子14歳 所得なし",
+     "expected": {
+      "care": 77000,
+      "child": 10300,
+      "medical": 259200,
+      "support": 98000,
+      "total": 444500
+     },
+     "result": "全区分・合計とも完全一致（roundingUnit=100）"
+    }
+   ],
+   "method": "市公式『国民健康保険税の計算例』（令和8年度分）とエンジン照合",
+   "source": "https://www.city.isesaki.lg.jp/soshiki/kensui/kokumin/huka/2114.html"
+  },
+  "isesaki_preschool_table_derived_2026-12-02": {
+   "cases": [
+    {
+     "desc": "大人＋未就学児5歳の2人世帯、所得0円（7割軽減）",
+     "expected": {
+      "care": 0,
+      "child": 600,
+      "medical": 17800,
+      "support": 6700,
+      "total": 25100
+     },
+     "result": "全区分・合計とも完全一致（roundingUnit=100）。就学前均等割額表の7割行（医療3,900円・支援1,500円）を再現"
+    },
+    {
+     "desc": "大人（総所得金額等100万円）＋未就学児5歳の2人世帯（5割軽減）",
+     "expected": {
+      "care": 0,
+      "child": 2700,
+      "medical": 69000,
+      "support": 26000,
+      "total": 97700
+     },
+     "result": "全区分・合計とも完全一致（roundingUnit=100）。就学前均等割額表の5割行（医療6,500円・支援2,500円）を再現"
+    },
+    {
+     "desc": "大人（給与所得150万円）＋未就学児5歳の2人世帯（2割軽減）",
+     "expected": {
+      "care": 0,
+      "child": 4800,
+      "medical": 121400,
+      "support": 45800,
+      "total": 172000
+     },
+     "result": "全区分・合計とも完全一致（roundingUnit=100）。就学前均等割額表の2割行（医療10,400円・支援4,000円）を再現"
+    }
+   ],
+   "method": "市公式ページ軽減制度4の就学前均等割額表（7割・5割・2割の3行）からの派生照合。世帯合計での再現であり、表の金額そのものとの直接照合ではない",
+   "source": "https://www.city.isesaki.lg.jp/soshiki/kensui/kokumin/huka/2111.html"
+  },
+  "isesaki_secondary_crosscheck_2026-12-02": {
+   "cases": [
+    {
+     "desc": "単身・40歳未満・給与収入300万円",
+     "expected": {
+      "total": 221800
+     },
+     "result": "一致（参考）。二次情報のため照合には数えない"
+    },
+    {
+     "desc": "単身・40歳未満・給与収入500万円",
+     "expected": {
+      "total": 372600
+     },
+     "result": "一致（参考）。二次情報のため照合には数えない"
+    }
+   ],
+   "method": "二次情報（taishokushiori.com『任意継続と国民健康保険どっちが安い？』の主な市の保険料表）の伊勢崎市行との再現確認。区分ごと100円未満切捨てでのみ一致し、10円・1円単位では一致しないため、端数処理の傍証にもなる",
+   "source": "https://taishokushiori.com/kenkou-hoken/"
+  }
+ }
+}
