@@ -140,7 +140,10 @@ var CITIES = [
 { file: 'chigasaki', label: '茅ヶ崎市（神奈川県）', roundingUnit: 100},
 { file: 'atsugi', label: '厚木市（神奈川県）', roundingUnit: 100},
 { file: 'isesaki', label: '伊勢崎市（群馬県）', roundingUnit: 100},
-{ file: 'odawara', label: '小田原市（神奈川県）', roundingUnit: 100}
+{ file: 'odawara', label: '小田原市（神奈川県）', roundingUnit: 100},
+{ file: 'yamato', label: '大和市（神奈川県）', roundingUnit: 100},
+{ file: 'hadano', label: '秦野市（神奈川県）', roundingUnit: 100},
+{ file: 'kasukabe', label: '春日部市（埼玉県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
