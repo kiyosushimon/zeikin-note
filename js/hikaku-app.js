@@ -143,7 +143,12 @@ var CITIES = [
 { file: 'odawara', label: '小田原市（神奈川県）', roundingUnit: 100},
 { file: 'yamato', label: '大和市（神奈川県）', roundingUnit: 100},
 { file: 'hadano', label: '秦野市（神奈川県）', roundingUnit: 100},
-{ file: 'kasukabe', label: '春日部市（埼玉県）', roundingUnit: 100}
+{ file: 'kasukabe', label: '春日部市（埼玉県）', roundingUnit: 100},
+{ file: 'ota', label: '太田市（群馬県）', roundingUnit: 100},
+{ file: 'fuchu', label: '府中市（東京都）', roundingUnit: 100},
+{ file: 'ageo', label: '上尾市（埼玉県）', roundingUnit: 100},
+{ file: 'narashino', label: '習志野市（千葉県）', roundingUnit: 100},
+{ file: 'yachiyo', label: '八千代市（千葉県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
