@@ -156,7 +156,10 @@ var CITIES = [
 { file: 'nishitokyo', label: '西東京市（東京都）', roundingUnit: 100},
 { file: 'kure', label: '呉市（広島県）', roundingUnit: 10},
 { file: 'suzuka', label: '鈴鹿市（三重県）', roundingUnit: 100},
-{ file: 'higashihiroshima', label: '東広島市（広島県）', roundingUnit: 100}
+{ file: 'higashihiroshima', label: '東広島市（広島県）', roundingUnit: 100},
+{ file: 'hitachi', label: '日立市（茨城県）', roundingUnit: 100},
+{ file: 'tomakomai', label: '苫小牧市（北海道）', roundingUnit: 100},
+{ file: 'obihiro', label: '帯広市（北海道）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
