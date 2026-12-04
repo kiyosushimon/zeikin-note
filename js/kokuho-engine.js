@@ -142,7 +142,7 @@
           bases[maxIdx] = Math.max(0, bases[maxIdx] - extraDeductionTotal);
         }
         var baseSum = bases.reduce(function (s, b) { return s + b; }, 0);
-        incomeLevy = Math.floor(baseSum * c.income_rate);
+        incomeLevy = floorTo(baseSum * c.income_rate, 1);
       } else {
         elig.forEach(function (m, mi) {
           var levyUnit = (rr.levy_floor_unit_by_component && rr.levy_floor_unit_by_component[key]) || rr.levy_floor_unit || 1;
@@ -157,7 +157,7 @@
             if (cond.self_disabled_or_widow_or_single_parent && m.selfCredit) creditBase += e.amount_per_person;
           });
           if (creditBase > 0) {
-            var cred = Math.floor(creditBase * c.income_rate);
+            var cred = floorTo(creditBase * c.income_rate, 1);
             creditTotal += Math.min(levyP, cred);
           }
         });
@@ -264,7 +264,7 @@
         (tr.components || []).forEach(function (ck) {
           var comp = clone.rate_record.components[ck];
           if (!comp) return;
-          var amt = Math.floor((tr.under19_base || 330000) * comp.income_rate) * under19;
+          var amt = floorTo((tr.under19_base || 330000) * comp.income_rate, 1) * under19;
           if (amt > 0) clone.exceptions.push({ type: 'levy_flat_deduction', applies_to: [ck], amount: amt });
         });
         var specialMembers = members.map(function (m) {
