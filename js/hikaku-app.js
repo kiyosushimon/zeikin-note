@@ -148,7 +148,12 @@ var CITIES = [
 { file: 'fuchu', label: '府中市（東京都）', roundingUnit: 100},
 { file: 'ageo', label: '上尾市（埼玉県）', roundingUnit: 100},
 { file: 'narashino', label: '習志野市（千葉県）', roundingUnit: 100},
-{ file: 'yachiyo', label: '八千代市（千葉県）', roundingUnit: 100}
+{ file: 'yachiyo', label: '八千代市（千葉県）', roundingUnit: 100},
+{ file: 'kasugai', label: '春日井市（愛知県）', roundingUnit: 100},
+{ file: 'ichihara', label: '市原市（千葉県）', roundingUnit: 100},
+{ file: 'hachinohe', label: '八戸市（青森県）', roundingUnit: 100},
+{ file: 'chofu', label: '調布市（東京都）', roundingUnit: 100},
+{ file: 'nishitokyo', label: '西東京市（東京都）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
