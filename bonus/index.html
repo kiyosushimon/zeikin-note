@@ -211,6 +211,37 @@
 <li>厚生労働省「雇用保険被保険者からの雇用保険料の控除方法」: 雇用保険料の計算方法と控除時の端数処理<br><a href="https://www.mhlw.go.jp/new-info/kobetu/roudou/gyousei/hoken/kakikata/dl/keizoku-21.pdf" target="_blank" rel="noopener">https://www.mhlw.go.jp/new-info/kobetu/roudou/gyousei/hoken/kakikata/dl/keizoku-21.pdf</a></li>
 </ul>
 </details>
+<!-- 解説コンテンツ -->
+<section class="card">
+<h2><span class="in-flex"><span class="h2-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M12 6c-1.8-1.5-4-2-7.5-2v14c3.5 0 5.7.5 7.5 2 1.8-1.5 4-2 7.5-2V4c-3.5 0-5.7.5-7.5 2z"/><path d="M12 6v14"/></svg></span>計算方法の解説</span></h2>
+<p>賞与の手取りは「賞与総額−社会保険料−所得税」で計算します。住民税は賞与からは引かれません（住民税は月々の給与から分割して徴収されています）。</p>
+<p><strong>社会保険料</strong></p>
+<p>賞与額から1,000円未満を切り捨てた「標準賞与額」に、健康保険・介護保険・子ども子育て支援金・厚生年金・雇用保険の料率を掛けます。健康保険には年度累計573万円の上限、厚生年金には1回あたり150万円の上限があります。</p>
+<p><strong>所得税</strong></p>
+<p>賞与の所得税は、原則として国税庁の「賞与に対する源泉徴収税額の算出率の表」を使います。前月の給与の社会保険料等を差し引いた後の金額と、扶養親族等の数から税率（算出率）を求め、賞与の社会保険料控除後の金額にその税率を掛けて計算します。</p>
+<p>前月の給与が賞与の金額の10倍を超える場合など、一定のケースでは算出率の表ではなく月額表を使う方式に切り替わります。このツールは令和8年分の表を使って、実務どおりに両方式を判定します。</p>
+</section>
+
+<section class="card">
+<h2><span class="in-flex"><span class="h2-icon"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="9" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="9" cy="15.5" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="15.5" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="15.5" r="1" fill="currentColor" stroke="none"/></svg></span>計算例</span></h2>
+<p><strong>例1：賞与60万円・東京都・40歳未満・扶養1人・前月の社会保険料控除後の給与30万円</strong></p>
+<p>社会保険料は、健康保険29,550円＋子ども・子育て支援金690円＋厚生年金54,900円＋雇用保険3,000円＝88,140円です。賞与の社会保険料控除後は511,860円で、前月の金額と扶養1人から求めた算出率は6.126％、所得税は31,356円です。手取りは480,504円です。</p>
+<p><strong>例2：賞与80万円・大阪府・40〜64歳（介護保険料あり）・扶養1人・前月の控除後の給与28万円</strong></p>
+<p>社会保険料は125,120円（介護保険料6,480円を含みます）、所得税は27,562円（算出率4.084％）、手取りは647,318円です。前月の給与額によって算出率が変わるため、同じ賞与額でも所得税が変わります。</p>
+</section>
+
+<section class="card">
+<h2><span class="in-flex"><span class="h2-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></span>よくある質問</span></h2>
+<p><strong>Q. 年4回以上賞与が支給される場合は計算できますか？</strong></p>
+<p>A. できません。年4回以上の賞与は税制上「給与」として扱われるため、このツールの対象外です。</p>
+<p><strong>Q. 75歳以上の場合はどうなりますか？</strong></p>
+<p>A. 後期高齢者医療制度に移行しているため、健康保険料の計算が異なります。このツールでは対象外として表示します。</p>
+<p><strong>Q. 賞与から住民税が引かれないのはなぜですか？</strong></p>
+<p>A. 住民税は前年の所得をもとに年額が決まり、給与から12回に分けて徴収される仕組みだからです。賞与はその対象になっていません。</p>
+<p><strong>Q. 前月の給与がない場合はどう計算しますか？</strong></p>
+<p>A. 入社の直後などで前月の給与がない場合は、当月の給与をもとにするなど実務上の取扱いがあります。このツールでは前月の金額を入力する前提で計算します。個別の取扱いは勤務先の給与担当に確認してください。</p>
+<p class="small">※ 本解説は一般的な仕組みに基づく説明であり、個別の税務相談ではありません。実際の支給額は勤務先の賞与明細で確認してください。</p>
+</section>
 </main>
 <a class="x-banner x-banner-machi" href="https://machikurabe.net/">
   <span class="xb-label">まちくらべ</span>
@@ -237,6 +268,7 @@
     <li><a href="../jikyu/">実質時給チェッカー</a></li>
     <li><a href="../fukugyo/">副業の税金・申告要否チェッカー</a></li>
     <li><a href="../composite/">来年の負担まるごと</a></li>
+    <li><a href="../about/">運営者情報</a></li>
     <li><a href="../privacy/">プライバシーポリシー</a></li>
   </ul>
 </nav>
