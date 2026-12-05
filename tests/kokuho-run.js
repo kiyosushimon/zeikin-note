@@ -84,3 +84,43 @@ for (const [rev, exp] of convR8) {
 const pc = KokuhoEngine.pensionIncome(2600000, 70);
 console.log((pc === 1500000 ? 'PASS' : 'FAIL') + ' pensionIncome(2600000,70) = ' + pc);
 if (pc !== 1500000) process.exitCode = 1;
+
+/*
+ * 合計額の切捨て (totalRoundingUnit): 磐田市
+ * 区分は1円単位のまま、年間保険税額だけ4区分の合計額の100円未満切捨て。
+ * 公式出典: 磐田市公式「国民健康保険税の計算」計算例1・代表ケース。
+ */
+const iwata = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'kokuho', 'iwata.json'), 'utf8'));
+function checkTotal(name, got, want) {
+  const ok = got === want;
+  console.log((ok ? 'PASS' : 'FAIL') + ' ' + name + ' = ' + got + (ok ? '' : ' expected ' + want));
+  if (!ok) process.exitCode = 1;
+}
+// 計算例1: 4人家族（世帯主40歳・営業所得300万円、妻40歳・給与収入113万円、子15歳・13歳）
+// 区分は1円単位のまま、合計だけ 493,984円→493,900円。
+const iwataEx1 = Engine.compute(iwata, { roundingUnit: 1, totalRoundingUnit: 100 }, {
+  members: [
+    M(40, 3000000, { earner: false }),
+    M(40, Engine.salaryIncome(1130000), { earner: true }),
+    M(15, 0), M(13, 0),
+  ],
+  householdType: 'normal',
+});
+checkTotal('磐田市 計算例1 医療分', iwataEx1.components.medical, 287750);
+checkTotal('磐田市 計算例1 支援分', iwataEx1.components.support, 111880);
+checkTotal('磐田市 計算例1 介護分', iwataEx1.components.care, 83600);
+checkTotal('磐田市 計算例1 子ども分', iwataEx1.components.child, 10754);
+checkTotal('磐田市 計算例1 合計（100円未満切捨て）', iwataEx1.total, 493900);
+// 代表ケース: 単身45歳・給与収入300万円。区分合計 254,268円→254,200円。
+const iwataRep = Engine.compute(iwata, { roundingUnit: 1, totalRoundingUnit: 100 }, {
+  members: [M(45, Engine.salaryIncome(3000000), { earner: true })],
+  householdType: 'normal',
+});
+checkTotal('磐田市 代表ケース 医療分', iwataRep.components.medical, 144775);
+checkTotal('磐田市 代表ケース 合計（100円未満切捨て）', iwataRep.total, 254200);
+// totalRoundingUnit 未指定なら合計は区分合計のまま（後方互換）。
+const iwataNoTotal = Engine.compute(iwata, { roundingUnit: 1 }, {
+  members: [M(45, Engine.salaryIncome(3000000), { earner: true })],
+  householdType: 'normal',
+});
+checkTotal('磐田市 代表ケース 合計（切捨てなし）', iwataNoTotal.total, 254268);
