@@ -29,6 +29,11 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://zeikin-note.com/about/</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://zeikin-note.com/furusato/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
