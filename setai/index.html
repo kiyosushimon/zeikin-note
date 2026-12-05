@@ -269,6 +269,46 @@
 <li>厚生労働省「令和8（2026）年度 雇用保険料率のご案内」: 雇用保険の労働者負担率（一般の事業 5/1,000 ほか）<br><a href="https://jsite.mhlw.go.jp/gunma-roudoukyoku/content/contents/002597764.pdf" target="_blank" rel="noopener">https://jsite.mhlw.go.jp/gunma-roudoukyoku/content/contents/002597764.pdf</a></li>
 </ul>
 </details>
+<!-- 解説コンテンツ -->
+<section class="card">
+<h2><span class="in-flex"><span class="h2-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M12 6c-1.8-1.5-4-2-7.5-2v14c3.5 0 5.7.5 7.5 2 1.8-1.5 4-2 7.5-2V4c-3.5 0-5.7.5-7.5 2z"/><path d="M12 6v14"/></svg></span>計算方法の解説</span></h2>
+<p>このツールは、給与所得のみの夫婦2人について、それぞれの社会保険料・所得税・住民税を計算し、世帯で合算します。そのうえで、世帯年収が同じでも配分が違うケース（例：1,000万円＋0円と500万円＋500万円）を比較します。</p>
+<p>配分で手取りが変わる理由は主に3つです。</p>
+<ol>
+<li><strong>所得税の累進課税</strong>：所得が高いほど税率が上がるため、1人に寄せるほど世帯の所得税は増えます。逆に、2人に分けると基礎控除などの控除を2人分使えます。</li>
+<li><strong>社会保険料の上限と扶養</strong>：厚生年金などには標準報酬月額の上限があるため、高所得側の保険料は頭打ちになります。一方、配偶者の年収が130万円未満であれば被扶養者となり、社会保険料の自己負担は0円です。</li>
+<li><strong>住民税</strong>：標準税率で計算した目安で、所得割は2人それぞれに課税されます。</li>
+</ol>
+<p>反映する控除は、社会保険料控除・配偶者控除（特別控除を含む）・扶養控除・基礎控除の4系統のみです。被扶養者の判定は年収130万円の線だけを使う簡易判定です。</p>
+</section>
+
+<section class="card">
+<h2><span class="in-flex"><span class="h2-icon"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="9" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="9" cy="15.5" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="15.5" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="15.5" r="1" fill="currentColor" stroke="none"/></svg></span>計算例</span></h2>
+<p>条件：東京都・夫婦とも40歳未満・子どもなし・世帯年収1,000万円で配分を変えた場合（いずれもこのツールの計算結果）。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>配分</th><th>世帯の社会保険料</th><th>所得税</th><th>住民税</th><th>手取り</th></tr></thead>
+<tbody>
+<tr><td>1,000万円＋0円</td><td>1,265,676円</td><td>744,600円</td><td>604,900円</td><td>7,384,824円</td></tr>
+<tr><td>700万円＋300万円</td><td>1,497,372円</td><td>302,700円</td><td>491,200円</td><td>7,708,728円</td></tr>
+<tr><td>500万円＋500万円</td><td>1,446,264円</td><td>183,200円</td><td>486,200円</td><td>7,884,336円</td></tr>
+</tbody>
+</table></div>
+<p>500万円＋500万円は、1,000万円＋0円より社会保険料が約18万円多いのに、所得税が約56万円下がるため、手取りでは約50万円多くなります。</p>
+<p>別の例として、800万円＋200万円の配分では、世帯の社会保険料1,464,420円、所得税422,100円、住民税511,500円で、手取りは7,601,980円です。</p>
+</section>
+
+<section class="card">
+<h2><span class="in-flex"><span class="h2-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></span>よくある質問</span></h2>
+<p><strong>Q. 子どもがいる場合は計算できますか？</strong></p>
+<p>A. できます。16歳未満、一般扶養、特定扶養の人数を入力でき、扶養控除は控除を受ける側を選べます。ただし、児童手当などの給付は計算に含まれません。</p>
+<p><strong>Q. 配偶者が自営業やフリーランスの場合は計算できますか？</strong></p>
+<p>A. できません。対象は給与所得のみの夫婦です。自営業の場合は国民健康保険と国民年金の計算になるため、別のツール（来年の負担まるごとシミュレーター）を使ってください。</p>
+<p><strong>Q. 被扶養者の判定は正確ですか？</strong></p>
+<p>A. 年収130万円の線だけの簡易判定です。勤務先の社会保険の加入要件（いわゆる106万円の壁の4要件）までは判定しません。詳しくは年収の壁チェッカーで確認してください。</p>
+<p><strong>Q. 賞与が多い場合はどう入力しますか？</strong></p>
+<p>A. 賞与は1回あたりの金額と回数を入力できます。社会保険料は賞与分も含めて計算します。</p>
+<p class="small">※ 本解説は一般的な仕組みに基づく説明であり、個別の税務相談ではありません。実際の手取りは勤務先の給与明細と源泉徴収票で確認してください。</p>
+</section>
 </main>
 <a class="x-banner x-banner-machi" href="https://machikurabe.net/">
   <span class="xb-label">まちくらべ</span>
@@ -295,6 +335,7 @@
     <li><a href="../jikyu/">実質時給チェッカー</a></li>
     <li><a href="../fukugyo/">副業の税金・申告要否チェッカー</a></li>
     <li><a href="../composite/">来年の負担まるごと</a></li>
+    <li><a href="../about/">運営者情報</a></li>
     <li><a href="../privacy/">プライバシーポリシー</a></li>
   </ul>
 </nav>
