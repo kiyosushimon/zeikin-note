@@ -232,6 +232,42 @@
 <li>国税庁タックスアンサー No.2523「賞与に対する源泉徴収」: 「社会保険料等」の定義（所得税法第74条第2項の社会保険料と第75条第2項の小規模企業共済等掛金）<br><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2523.htm" target="_blank" rel="noopener">https://www.nta.go.jp/taxes/shiraberu/taxanswer/gensen/2523.htm</a></li>
 </ul>
 </details>
+<!-- 解説コンテンツ -->
+<section class="card">
+<h2><span class="in-flex"><span class="h2-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M12 6c-1.8-1.5-4-2-7.5-2v14c3.5 0 5.7.5 7.5 2 1.8-1.5 4-2 7.5-2V4c-3.5 0-5.7.5-7.5 2z"/><path d="M12 6v14"/></svg></span>計算方法の解説</span></h2>
+<p>毎月の給与から引かれる所得税は、国税庁が定める「源泉徴収税額表（月額表）」によって決まります。このツールは令和8年分の月額表そのものを使って計算します。</p>
+<p>手順は次のとおりです。</p>
+<ol>
+<li>給与の総支給額から、非課税の通勤手当などを差し引く</li>
+<li>さらに社会保険料を差し引いて「社会保険料等控除後の給与等の金額」を求める</li>
+<li>甲欄（扶養控除等（異動）申告書を提出している場合）または乙欄（提出していない場合）と、扶養親族等の数に応じて税額表を引く</li>
+</ol>
+<p>扶養親族等の数が7人を超える場合は、7人の場合の税額から、超える1人につき1,610円を差し引いて計算します。</p>
+<p>給与明細に記載された税額を入力すると、税額表どおりの金額との差額も表示します。差額がある場合、扶養親族等の数の申告内容や、社会保険料の金額の違いが原因になっていることがあります。</p>
+</section>
+
+<section class="card">
+<h2><span class="in-flex"><span class="h2-icon"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="9" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="9" cy="15.5" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="15.5" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="15.5" r="1" fill="currentColor" stroke="none"/></svg></span>計算例</span></h2>
+<p>条件：総支給額35万円・非課税の通勤手当1万円・社会保険料52,000円。</p>
+<p>課税対象となる給与は340,000円、社会保険料等控除後の金額は288,000円です。</p>
+<ul>
+<li><strong>甲欄・扶養親族等1人の場合</strong>：税額は5,880円です。給与明細の税額が5,500円であれば、380円の徴収不足ということになります（年末調整で精算されます）。</li>
+<li><strong>乙欄の場合</strong>：税額は48,900円です。扶養控除等申告書を提出しているかどうかで、これだけ大きな差が出ます。</li>
+</ul>
+</section>
+
+<section class="card">
+<h2><span class="in-flex"><span class="h2-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></span>よくある質問</span></h2>
+<p><strong>Q. 日額表や丙欄には対応していますか？</strong></p>
+<p>A. 対応していません。対象は月額表（甲欄・乙欄）のみです。日雇い賃金などの日額表・丙欄は、国税庁の公式の税額表で確認してください。</p>
+<p><strong>Q. 給与計算ソフトの結果と数百円違うのはなぜですか？</strong></p>
+<p>A. 給与計算ソフトが「電算機計算の特例」を使っている場合があります。このツールは税額表そのものを使うため、特例計算とは差が出る場合があります。どちらが誤りというわけではありません。</p>
+<p><strong>Q. 扶養親族等の数の数え方に注意点はありますか？</strong></p>
+<p>A. 扶養親族等の所得要件は、令和8年12月の支払分から62万円以下に拡大されます。また、年の途中で扶養の異動があった場合、月々の税額との差は年末調整で精算されます。</p>
+<p><strong>Q. 通勤手当は全額が非課税ですか？</strong></p>
+<p>A. 非課税になるのは限度額の範囲内です。限度額を超える部分は課税対象の給与に含まれます。このツールでは、非課税分として入力された金額を差し引いて計算します。</p>
+<p class="small">※ 本解説は一般的な仕組みに基づく説明であり、個別の税務相談ではありません。実際の徴収額は勤務先の給与明細で確認してください。</p>
+</section>
 </main>
 <a class="x-banner x-banner-machi" href="https://machikurabe.net/">
   <span class="xb-label">まちくらべ</span>
@@ -258,6 +294,7 @@
     <li><a href="../jikyu/">実質時給チェッカー</a></li>
     <li><a href="../fukugyo/">副業の税金・申告要否チェッカー</a></li>
     <li><a href="../composite/">来年の負担まるごと</a></li>
+    <li><a href="../about/">運営者情報</a></li>
     <li><a href="../privacy/">プライバシーポリシー</a></li>
   </ul>
 </nav>
