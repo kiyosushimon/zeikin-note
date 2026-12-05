@@ -219,6 +219,43 @@
 <li>協会けんぽ「令和8年度の都道府県単位保険料率」: 都道府県別の健康保険料率、介護保険料率、子ども・子育て支援金率、等級表<br><a href="https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r08/index.html" target="_blank" rel="noopener">https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r08/index.html</a></li>
 </ul>
 </details>
+<!-- 解説コンテンツ -->
+<section class="card">
+<h2><span class="in-flex"><span class="h2-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M12 6c-1.8-1.5-4-2-7.5-2v14c3.5 0 5.7.5 7.5 2 1.8-1.5 4-2 7.5-2V4c-3.5 0-5.7.5-7.5 2z"/><path d="M12 6v14"/></svg></span>計算方法の解説</span></h2>
+<p>「年収の壁」は1つではなく、税金と社会保険で別々の線が存在します。このツールは配偶者モードと本人（扶養される側）モードで、主要な壁をまとめて判定します。</p>
+<p>主な壁は次のとおりです。</p>
+<ul>
+<li><strong>住民税の壁（110万円）</strong>：給与所得45万円にあたる給与収入。1級地・単身の場合の非課税ラインです（2級地は106.5万円、3級地は103万円）。</li>
+<li><strong>106万円の壁（社会保険の加入）</strong>：年収額ではなく、「月額賃金8.8万円以上」「週の所定労働時間20時間以上」などの4要件で判定する点が他の壁と異なります。</li>
+<li><strong>130万円の壁（被扶養者）</strong>：健康保険の被扶養者と国民年金の第3号被保険者のラインです。超えると自分で社会保険料を負担します。</li>
+<li><strong>配偶者控除の壁（136万円）</strong>：配偶者の合計所得58万円にあたる給与収入です。超えると配偶者控除から配偶者特別控除に切り替わります。</li>
+<li><strong>配偶者特別控除の満額上限（169万円）・消滅（207万円）</strong></li>
+<li><strong>所得税の壁（178万円）</strong>：令和8年分の基礎控除と給与所得控除の改正を反映したラインです。</li>
+</ul>
+<p>壁を超えた場合の影響は、本人の税・社会保険料だけでなく、扶養する側の配偶者控除の減少も含めて、世帯の手取りで計算します。19歳〜22歳の場合は特定親族特別控除（満額の上限150万円、消滅は197万円）、学生の場合は勤労学生控除の壁（163万円）も関係します。</p>
+</section>
+
+<section class="card">
+<h2><span class="in-flex"><span class="h2-icon"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="9" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="9" cy="15.5" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="15.5" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="15.5" r="1" fill="currentColor" stroke="none"/></svg></span>計算例</span></h2>
+<p>条件：扶養する配偶者の年収600万円・東京都・本人は週20時間未満勤務・従業員50人以下の事業所（106万円の壁の要件には該当しない）。</p>
+<p><strong>例1：本人の年収125万円</strong></p>
+<p>130万円の壁の内側のため、被扶養者のままで社会保険料の自己負担は0円です。本人の所得税は0円、住民税は19,500円です（住民税の壁110万円は超えているため課税されます）。世帯の手取りは5,964,300円です。</p>
+<p><strong>例2：本人の年収145万円</strong></p>
+<p>130万円の壁を超えるため被扶養者を外れ、国民健康保険と国民年金を自分で負担する前提の参考計算になります。本人の住民税は39,500円で、世帯の手取りは6,144,300円（参考値）です。130万円を少し超えたあたりでは、収入の増加分より保険料の負担増が大きく、手取りが伸びにくい「谷」が生じます。</p>
+</section>
+
+<section class="card">
+<h2><span class="in-flex"><span class="h2-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.1-5.3A8.5 8.5 0 1 1 21 11.5z"/></svg></span>よくある質問</span></h2>
+<p><strong>Q. 106万円の壁は2026年10月に変わると聞きました。どう扱われますか？</strong></p>
+<p>A. 賃金要件（月額賃金8.8万円）の撤廃が予定されています。このツールは現行の4要件で判定し、変更予定は注記として示しています。最新の取扱いは公式資料で確認が必要です。</p>
+<p><strong>Q. 壁は「年収」で判定されるのですか？</strong></p>
+<p>A. 壁によって異なります。130万円の壁は収入の見込み額、税金の壁は所得（収入から控除を差し引いた額）、106万円の壁は月額賃金などの要件で判定します。「年収いくら」という言い方はあくまで給与収入に換算した目安です。</p>
+<p><strong>Q. 副業収入がある場合は使えますか？</strong></p>
+<p>A. このツールは給与収入のみが対象です。副業がある場合は所得の構成が変わるため、判定結果が実際と異なる場合があります。</p>
+<p><strong>Q. 住民税の壁は地域で違うのですか？</strong></p>
+<p>A. はい。非課税限度額は自治体の級地区分で異なります。このツールは1級地・単身の110万円を既定としています。</p>
+<p class="small">※ 本解説は一般的な仕組みに基づく説明であり、個別の相談ではありません。被扶養者の認定は、加入する健康保険の基準で最終的に判断されます。</p>
+</section>
 </main>
 <a class="x-banner x-banner-machi" href="https://machikurabe.net/">
   <span class="xb-label">まちくらべ</span>
@@ -245,6 +282,7 @@
     <li><a href="../jikyu/">実質時給チェッカー</a></li>
     <li><a href="../fukugyo/">副業の税金・申告要否チェッカー</a></li>
     <li><a href="../composite/">来年の負担まるごと</a></li>
+    <li><a href="../about/">運営者情報</a></li>
     <li><a href="../privacy/">プライバシーポリシー</a></li>
   </ul>
 </nav>
