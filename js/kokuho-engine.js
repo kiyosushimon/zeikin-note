@@ -49,6 +49,7 @@
   /*
    * cityData: data/kokuho/<city>.json の内容
    * options: { roundingUnit: 10|100 } 端数の正規化パラメータ（データ側の rounding 記述から呼び出し側が決める）
+   *          { totalRoundingUnit: 100 } 合計額の切捨て単位（磐田市など、区分は1円単位で合計のみ100円未満切捨ての市用。未指定なら合計の切捨てなし）
    * input: {
    *   members: [{ age, income(総所得金額等), judgementIncome(減額判定用所得), earner(bool),
    *               depNd(障害対象でない扶養家族数), depD(障害対象の扶養家族数), selfCredit(bool) }],
@@ -59,6 +60,7 @@
     var rr = cityData.rate_record;
     var comp = rr.components;
     var roundingUnit = (options && options.roundingUnit) || 10;
+    var totalRoundingUnit = (options && options.totalRoundingUnit) || 0;
     var members = input.members;
     var n = members.length;
 
@@ -288,6 +290,10 @@
         }
       }
     }
+
+    /* 合計額の切捨て（磐田市など。区分は1円単位で合計のみ100円未満切捨て）。
+       経過措置の調整後の合計にも適用するため return 直前で一度だけ行う。 */
+    if (totalRoundingUnit) total = floorTo(total, totalRoundingUnit);
 
     return {
       total: total,

@@ -212,7 +212,7 @@ function kokuhoMembers(input, bizIncome) {
 }
 function kokuhoCalc(data, input, bizIncome) {
   var members = kokuhoMembers(input, bizIncome);
-  var r = KokuhoEngine.compute(input.kokuhoData, { roundingUnit: input.kokuhoRoundingUnit }, {
+  var r = KokuhoEngine.compute(input.kokuhoData, { roundingUnit: input.kokuhoRoundingUnit, totalRoundingUnit: input.kokuhoTotalRoundingUnit }, {
     members: members, householdType: 'normal'
   });
   r.members = members;

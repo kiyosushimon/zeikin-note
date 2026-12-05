@@ -165,7 +165,13 @@ var CITIES = [
 { file: 'hino', label: '日野市（東京都）', roundingUnit: 100},
 { file: 'tachikawa', label: '立川市（東京都）', roundingUnit: 100},
 { file: 'izumo', label: '出雲市（島根県）', roundingUnit: 1},
-{ file: 'nishio', label: '西尾市（愛知県）', roundingUnit: 100}
+{ file: 'nishio', label: '西尾市（愛知県）', roundingUnit: 100},
+{ file: 'iwata', label: '磐田市（静岡県）', roundingUnit: 1, totalRoundingUnit: 100},
+{ file: 'kushiro', label: '釧路市（北海道）', roundingUnit: 100},
+{ file: 'miyakonojo', label: '都城市（宮崎県）', roundingUnit: 100},
+{ file: 'kawanishi', label: '川西市（兵庫県）', roundingUnit: 100},
+{ file: 'noda', label: '野田市（千葉県）', roundingUnit: 100},
+{ file: 'kakogawa', label: '加古川市（兵庫県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
@@ -238,8 +244,8 @@ var base = currentBase();
 
 var n1 = KenpoEngine.ninniMonthly(kenpo, base, pref, age >= 40 && age <= 64);
 var n2 = KenpoEngine.ninniMonthly(kenpo, base, pref, (age + 1) >= 40 && (age + 1) <= 64);
-var k1 = KokuhoEngine.compute(data, { roundingUnit: meta.roundingUnit }, { members: readMembers(1), householdType: 'normal' });
-var k2 = KokuhoEngine.compute(data, { roundingUnit: meta.roundingUnit }, { members: readMembers(2), householdType: 'normal' });
+var k1 = KokuhoEngine.compute(data, { roundingUnit: meta.roundingUnit, totalRoundingUnit: meta.totalRoundingUnit }, { members: readMembers(1), householdType: 'normal' });
+var k2 = KokuhoEngine.compute(data, { roundingUnit: meta.roundingUnit, totalRoundingUnit: meta.totalRoundingUnit }, { members: readMembers(2), householdType: 'normal' });
 
 var res = {
 cityLabel: meta.label, prefName: data.prefecture, age: age, baseInput: base,
