@@ -119,7 +119,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 310700,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -247,7 +247,7 @@
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 286150,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -380,7 +380,7 @@
   "prefRank": 2,
   "prefCount": 3,
   "prefMean": 265500,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -517,7 +517,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 289209,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -645,7 +645,7 @@
   "prefRank": 2,
   "prefCount": 7,
   "prefMean": 296699,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -798,7 +798,7 @@
   "prefRank": 1,
   "prefCount": 3,
   "prefMean": 250667,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -935,7 +935,7 @@
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 296036,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -1068,7 +1068,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -1365,7 +1365,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -1662,7 +1662,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -1959,7 +1959,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -2256,7 +2256,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -2553,7 +2553,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -2850,7 +2850,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -3147,7 +3147,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -3444,7 +3444,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -3741,7 +3741,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -4038,7 +4038,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -4335,7 +4335,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -4632,7 +4632,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -4929,7 +4929,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -5226,7 +5226,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -5523,7 +5523,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -5820,7 +5820,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -6117,7 +6117,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -6414,7 +6414,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -6711,7 +6711,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -7008,7 +7008,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -7305,7 +7305,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -7602,7 +7602,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -7899,7 +7899,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -8196,7 +8196,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -8493,7 +8493,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -8790,7 +8790,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -9087,7 +9087,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -9384,7 +9384,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -9681,7 +9681,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -9978,7 +9978,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -10275,7 +10275,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -10572,7 +10572,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -10869,7 +10869,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -11166,7 +11166,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -11463,7 +11463,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -11760,7 +11760,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -12057,7 +12057,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -12354,7 +12354,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -12651,7 +12651,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -12948,7 +12948,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -13245,7 +13245,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -13539,10 +13539,10 @@
     "diff": -39100
    }
   ],
-  "prefRank": 5,
-  "prefCount": 6,
-  "prefMean": 293133,
-  "allMean": 306825,
+  "prefRank": 6,
+  "prefCount": 7,
+  "prefMean": 294129,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -13560,6 +13560,10 @@
    {
     "slug": "ageo",
     "total": 302600
+   },
+   {
+    "slug": "iruma",
+    "total": 300100
    },
    {
     "slug": "kawaguchi",
@@ -13691,7 +13695,7 @@
   "prefRank": 1,
   "prefCount": 43,
   "prefMean": 356953,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -13988,7 +13992,7 @@
   "prefRank": 2,
   "prefCount": 5,
   "prefMean": 300786,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14131,9 +14135,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14231,6 +14235,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -14364,9 +14372,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14464,6 +14472,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -14597,9 +14609,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14697,6 +14709,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -14830,9 +14846,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -14930,6 +14946,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -15063,9 +15083,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -15163,6 +15183,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -15296,9 +15320,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -15396,6 +15420,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -15529,9 +15557,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -15629,6 +15657,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -15762,9 +15794,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -15862,6 +15894,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -15995,9 +16031,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -16095,6 +16131,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -16228,9 +16268,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -16328,6 +16368,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -16461,9 +16505,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -16561,6 +16605,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -16694,9 +16742,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -16794,6 +16842,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -16927,9 +16979,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17027,6 +17079,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -17160,9 +17216,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17260,6 +17316,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -17393,9 +17453,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17493,6 +17553,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -17626,9 +17690,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17726,6 +17790,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -17859,9 +17927,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -17959,6 +18027,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -18092,9 +18164,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18192,6 +18264,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -18325,9 +18401,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18425,6 +18501,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -18558,9 +18638,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18658,6 +18738,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -18793,7 +18877,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 255800,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -18921,7 +19005,7 @@
   "prefRank": 7,
   "prefCount": 7,
   "prefMean": 296699,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19074,7 +19158,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 312000,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19202,7 +19286,7 @@
   "prefRank": 3,
   "prefCount": 6,
   "prefMean": 300596,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19351,7 +19435,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 298100,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19479,7 +19563,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 321100,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19607,7 +19691,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 325260,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19735,7 +19819,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 319900,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19863,7 +19947,7 @@
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 323100,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -19996,7 +20080,7 @@
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 315700,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20129,7 +20213,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 312600,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20257,7 +20341,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 316000,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20385,7 +20469,7 @@
   "prefRank": 1,
   "prefCount": 6,
   "prefMean": 300596,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20534,7 +20618,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 319347,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20662,7 +20746,7 @@
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 296036,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20795,7 +20879,7 @@
   "prefRank": 2,
   "prefCount": 6,
   "prefMean": 300596,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20941,10 +21025,10 @@
     "diff": -58800
    }
   ],
-  "prefRank": 6,
-  "prefCount": 6,
-  "prefMean": 293133,
-  "allMean": 306825,
+  "prefRank": 7,
+  "prefCount": 7,
+  "prefMean": 294129,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -20962,6 +21046,10 @@
    {
     "slug": "ageo",
     "total": 302600
+   },
+   {
+    "slug": "iruma",
+    "total": 300100
    },
    {
     "slug": "kawaguchi",
@@ -21093,7 +21181,7 @@
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 286150,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21226,7 +21314,7 @@
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 292865,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21359,7 +21447,7 @@
   "prefRank": 4,
   "prefCount": 8,
   "prefMean": 271075,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21514,9 +21602,9 @@
    }
   ],
   "prefRank": 22,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21614,6 +21702,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -21749,7 +21841,7 @@
   "prefRank": 3,
   "prefCount": 7,
   "prefMean": 296699,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -21902,7 +21994,7 @@
   "prefRank": 4,
   "prefCount": 5,
   "prefMean": 300786,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22047,7 +22139,7 @@
   "prefRank": 1,
   "prefCount": 3,
   "prefMean": 267233,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22184,7 +22276,7 @@
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 275050,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22317,7 +22409,7 @@
   "prefRank": 6,
   "prefCount": 8,
   "prefMean": 271075,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22474,7 +22566,7 @@
   "prefRank": 1,
   "prefCount": 3,
   "prefMean": 314049,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22611,7 +22703,7 @@
   "prefRank": 4,
   "prefCount": 4,
   "prefMean": 278200,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22752,7 +22844,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 322100,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -22880,7 +22972,7 @@
   "prefRank": 6,
   "prefCount": 8,
   "prefMean": 296093,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23037,7 +23129,7 @@
   "prefRank": 1,
   "prefCount": 7,
   "prefMean": 296699,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23187,10 +23279,10 @@
     "diff": -44300
    }
   ],
-  "prefRank": 4,
-  "prefCount": 6,
-  "prefMean": 293133,
-  "allMean": 306825,
+  "prefRank": 5,
+  "prefCount": 7,
+  "prefMean": 294129,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23208,6 +23300,10 @@
    {
     "slug": "ageo",
     "total": 302600
+   },
+   {
+    "slug": "iruma",
+    "total": 300100
    },
    {
     "slug": "saitama",
@@ -23339,7 +23435,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 281513,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23467,7 +23563,7 @@
   "prefRank": 2,
   "prefCount": 3,
   "prefMean": 267233,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23604,7 +23700,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 278670,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23730,9 +23826,9 @@
    }
   ],
   "prefRank": 21,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -23830,6 +23926,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -23965,7 +24065,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 277700,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -24093,7 +24193,7 @@
   "prefRank": 1,
   "prefCount": 3,
   "prefMean": 321270,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -24230,7 +24330,7 @@
   "prefRank": 1,
   "prefCount": 4,
   "prefMean": 278200,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -24371,7 +24471,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 275300,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -24499,7 +24599,7 @@
   "prefRank": 6,
   "prefCount": 7,
   "prefMean": 296699,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -24652,7 +24752,7 @@
   "prefRank": 2,
   "prefCount": 8,
   "prefMean": 296093,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -24809,7 +24909,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 265700,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -24937,7 +25037,7 @@
   "prefRank": 3,
   "prefCount": 3,
   "prefMean": 321270,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -25074,7 +25174,7 @@
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 292865,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -25207,7 +25307,7 @@
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 315700,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -25340,7 +25440,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 316400,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -25468,7 +25568,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 272300,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -25596,7 +25696,7 @@
   "prefRank": 8,
   "prefCount": 8,
   "prefMean": 271075,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -25753,7 +25853,7 @@
   "prefRank": 3,
   "prefCount": 8,
   "prefMean": 271075,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -25910,7 +26010,7 @@
   "prefRank": 3,
   "prefCount": 3,
   "prefMean": 250667,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -26047,7 +26147,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 293900,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -26175,7 +26275,7 @@
   "prefRank": 7,
   "prefCount": 8,
   "prefMean": 296093,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -26332,7 +26432,7 @@
   "prefRank": 8,
   "prefCount": 8,
   "prefMean": 296093,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -26489,7 +26589,7 @@
   "prefRank": 3,
   "prefCount": 4,
   "prefMean": 278200,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -26630,7 +26730,7 @@
   "prefRank": 5,
   "prefCount": 8,
   "prefMean": 296093,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -26787,7 +26887,7 @@
   "prefRank": 1,
   "prefCount": 8,
   "prefMean": 296093,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -26942,9 +27042,9 @@
    }
   ],
   "prefRank": 1,
-  "prefCount": 6,
-  "prefMean": 293133,
-  "allMean": 306825,
+  "prefCount": 7,
+  "prefMean": 294129,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -26958,6 +27058,10 @@
    {
     "slug": "ageo",
     "total": 302600
+   },
+   {
+    "slug": "iruma",
+    "total": 300100
    },
    {
     "slug": "kawaguchi",
@@ -27093,7 +27197,7 @@
   "prefRank": 3,
   "prefCount": 8,
   "prefMean": 296093,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -27248,9 +27352,9 @@
    }
   ],
   "prefRank": 3,
-  "prefCount": 6,
-  "prefMean": 293133,
-  "allMean": 306825,
+  "prefCount": 7,
+  "prefMean": 294129,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -27264,6 +27368,10 @@
    {
     "slug": "koshigaya",
     "total": 303000
+   },
+   {
+    "slug": "iruma",
+    "total": 300100
    },
    {
     "slug": "kawaguchi",
@@ -27396,10 +27504,10 @@
     "diff": -253000
    }
   ],
-  "prefRank": 27,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefRank": 28,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -27501,6 +27609,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -27632,7 +27744,7 @@
   "prefRank": 1,
   "prefCount": 8,
   "prefMean": 271075,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -27789,7 +27901,7 @@
   "prefRank": 2,
   "prefCount": 4,
   "prefMean": 278200,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -27930,7 +28042,7 @@
   "prefRank": 7,
   "prefCount": 8,
   "prefMean": 271075,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -28084,10 +28196,10 @@
     "diff": -227900
    }
   ],
-  "prefRank": 25,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefRank": 26,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -28189,6 +28301,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "nishitokyo",
@@ -28320,7 +28436,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 281700,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -28448,7 +28564,7 @@
   "prefRank": 2,
   "prefCount": 8,
   "prefMean": 271075,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -28605,7 +28721,7 @@
   "prefRank": 5,
   "prefCount": 7,
   "prefMean": 296699,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -28755,10 +28871,10 @@
     "diff": -258400
    }
   ],
-  "prefRank": 26,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefRank": 27,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -28860,6 +28976,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -28991,7 +29111,7 @@
   "prefRank": 3,
   "prefCount": 3,
   "prefMean": 314049,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -29128,7 +29248,7 @@
   "prefRank": 2,
   "prefCount": 3,
   "prefMean": 314049,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -29265,7 +29385,7 @@
   "prefRank": 2,
   "prefCount": 3,
   "prefMean": 321270,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -29402,7 +29522,7 @@
   "prefRank": 2,
   "prefCount": 2,
   "prefMean": 275050,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -29535,7 +29655,7 @@
   "prefRank": 5,
   "prefCount": 5,
   "prefMean": 300786,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -29680,7 +29800,7 @@
   "prefRank": 1,
   "prefCount": 5,
   "prefMean": 300786,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -29823,9 +29943,9 @@
    }
   ],
   "prefRank": 24,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -29923,6 +30043,10 @@
    {
     "slug": "tachikawa",
     "total": 240900
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -30058,7 +30182,7 @@
   "prefRank": 1,
   "prefCount": 1,
   "prefMean": 320720,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -30186,7 +30310,7 @@
   "prefRank": 2,
   "prefCount": 3,
   "prefMean": 250667,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -30323,7 +30447,7 @@
   "prefRank": 4,
   "prefCount": 7,
   "prefMean": 296699,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -30476,7 +30600,7 @@
   "prefRank": 1,
   "prefCount": 3,
   "prefMean": 265500,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -30611,9 +30735,9 @@
    }
   ],
   "prefRank": 23,
-  "prefCount": 27,
-  "prefMean": 276672,
-  "allMean": 306825,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -30711,6 +30835,10 @@
    {
     "slug": "hino",
     "total": 227000
+   },
+   {
+    "slug": "musashino",
+    "total": 221500
    },
    {
     "slug": "chofu",
@@ -30846,7 +30974,7 @@
   "prefRank": 3,
   "prefCount": 3,
   "prefMean": 265500,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -30983,7 +31111,7 @@
   "prefRank": 4,
   "prefCount": 6,
   "prefMean": 300596,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -31132,7 +31260,7 @@
   "prefRank": 6,
   "prefCount": 6,
   "prefMean": 300596,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -31281,7 +31409,7 @@
   "prefRank": 3,
   "prefCount": 5,
   "prefMean": 300786,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -31426,7 +31554,7 @@
   "prefRank": 1,
   "prefCount": 2,
   "prefMean": 323100,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -31559,7 +31687,7 @@
   "prefRank": 5,
   "prefCount": 8,
   "prefMean": 271075,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -31716,7 +31844,7 @@
   "prefRank": 5,
   "prefCount": 6,
   "prefMean": 300596,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -31865,7 +31993,7 @@
   "prefRank": 4,
   "prefCount": 8,
   "prefMean": 296093,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -32020,9 +32148,9 @@
    }
   ],
   "prefRank": 2,
-  "prefCount": 6,
-  "prefMean": 293133,
-  "allMean": 306825,
+  "prefCount": 7,
+  "prefMean": 294129,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -32036,6 +32164,10 @@
    {
     "slug": "ageo",
     "total": 302600
+   },
+   {
+    "slug": "iruma",
+    "total": 300100
    },
    {
     "slug": "kawaguchi",
@@ -32171,7 +32303,7 @@
   "prefRank": 3,
   "prefCount": 3,
   "prefMean": 267233,
-  "allMean": 306825,
+  "allMean": 306267,
   "thresholds": {
    "0.7": 1080000,
    "0.5": 1390000,
@@ -32185,6 +32317,396 @@
    {
     "slug": "fukushima",
     "total": 260900
+   }
+  ]
+ },
+ "iruma": {
+  "slug": "iruma",
+  "name": "入間市",
+  "repTotal": 300100,
+  "repComponents": {
+   "medical": 175100,
+   "support": 62500,
+   "care": 56700,
+   "child": 5800
+  },
+  "hayami": [
+   {
+    "rev": 150,
+    "young": 100300,
+    "mid": 124600,
+    "couple": 141400
+   },
+   {
+    "rev": 200,
+    "young": 165800,
+    "mid": 205300,
+    "couple": 256200
+   },
+   {
+    "rev": 250,
+    "young": 204600,
+    "mid": 252700,
+    "couple": 337500
+   },
+   {
+    "rev": 300,
+    "young": 243400,
+    "mid": 300100,
+    "couple": 385000
+   },
+   {
+    "rev": 400,
+    "young": 325400,
+    "mid": 400400,
+    "couple": 485200
+   },
+   {
+    "rev": 500,
+    "young": 414000,
+    "mid": 508800,
+    "couple": 593700
+   },
+   {
+    "rev": 600,
+    "young": 502700,
+    "mid": 617200,
+    "couple": 702100
+   },
+   {
+    "rev": 800,
+    "young": 695400,
+    "mid": 852900,
+    "couple": 932700
+   }
+  ],
+  "example": {
+   "revenue": 3000000,
+   "income": 2020000,
+   "deduction": 980000,
+   "baseDeduction": 430000,
+   "base": 1590000
+  },
+  "qa": [
+   {
+    "rev": 200,
+    "single": 205300,
+    "singleMonthly": 17108,
+    "couple": 256200,
+    "median": 205000,
+    "diff": 300
+   },
+   {
+    "rev": 300,
+    "single": 300100,
+    "singleMonthly": 25008,
+    "couple": 385000,
+    "median": 299700,
+    "diff": 400
+   },
+   {
+    "rev": 400,
+    "single": 400400,
+    "singleMonthly": 33366,
+    "couple": 485200,
+    "median": 399630,
+    "diff": 770
+   },
+   {
+    "rev": 500,
+    "single": 508800,
+    "singleMonthly": 42400,
+    "couple": 593700,
+    "median": 505700,
+    "diff": 3100
+   },
+   {
+    "rev": 600,
+    "single": 617200,
+    "singleMonthly": 51433,
+    "couple": 702100,
+    "median": 615990,
+    "diff": 1210
+   },
+   {
+    "rev": 800,
+    "single": 852900,
+    "singleMonthly": 71075,
+    "couple": 932700,
+    "median": 851900,
+    "diff": 1000
+   }
+  ],
+  "prefRank": 4,
+  "prefCount": 7,
+  "prefMean": 294129,
+  "allMean": 306267,
+  "thresholds": {
+   "0.7": 1080000,
+   "0.5": 1390000,
+   "0.2": 1650000
+  },
+  "neighbors": [
+   {
+    "slug": "kasukabe",
+    "total": 308500
+   },
+   {
+    "slug": "koshigaya",
+    "total": 303000
+   },
+   {
+    "slug": "ageo",
+    "total": 302600
+   },
+   {
+    "slug": "kawaguchi",
+    "total": 282800
+   },
+   {
+    "slug": "saitama",
+    "total": 282500
+   },
+   {
+    "slug": "kawagoe",
+    "total": 279400
+   }
+  ]
+ },
+ "musashino": {
+  "slug": "musashino",
+  "name": "武蔵野市",
+  "repTotal": 221500,
+  "repComponents": {
+   "medical": 125000,
+   "support": 45700,
+   "care": 44200,
+   "child": 6600
+  },
+  "hayami": [
+   {
+    "rev": 150,
+    "young": 72100,
+    "mid": 91800,
+    "couple": 104300
+   },
+   {
+    "rev": 200,
+    "young": 120100,
+    "mid": 151400,
+    "couple": 188900
+   },
+   {
+    "rev": 250,
+    "young": 148700,
+    "mid": 186500,
+    "couple": 248900
+   },
+   {
+    "rev": 300,
+    "young": 177300,
+    "mid": 221500,
+    "couple": 283900
+   },
+   {
+    "rev": 400,
+    "young": 237800,
+    "mid": 295600,
+    "couple": 358000
+   },
+   {
+    "rev": 500,
+    "young": 303300,
+    "mid": 375800,
+    "couple": 438200
+   },
+   {
+    "rev": 600,
+    "young": 368700,
+    "mid": 456000,
+    "couple": 518400
+   },
+   {
+    "rev": 800,
+    "young": 511100,
+    "mid": 630400,
+    "couple": 692800
+   }
+  ],
+  "example": {
+   "revenue": 3000000,
+   "income": 2020000,
+   "deduction": 980000,
+   "baseDeduction": 430000,
+   "base": 1590000
+  },
+  "qa": [
+   {
+    "rev": 200,
+    "single": 151400,
+    "singleMonthly": 12616,
+    "couple": 188900,
+    "median": 205000,
+    "diff": -53600
+   },
+   {
+    "rev": 300,
+    "single": 221500,
+    "singleMonthly": 18458,
+    "couple": 283900,
+    "median": 299700,
+    "diff": -78200
+   },
+   {
+    "rev": 400,
+    "single": 295600,
+    "singleMonthly": 24633,
+    "couple": 358000,
+    "median": 399630,
+    "diff": -104030
+   },
+   {
+    "rev": 500,
+    "single": 375800,
+    "singleMonthly": 31316,
+    "couple": 438200,
+    "median": 505700,
+    "diff": -129900
+   },
+   {
+    "rev": 600,
+    "single": 456000,
+    "singleMonthly": 38000,
+    "couple": 518400,
+    "median": 615990,
+    "diff": -159990
+   },
+   {
+    "rev": 800,
+    "single": 630400,
+    "singleMonthly": 52533,
+    "couple": 692800,
+    "median": 851900,
+    "diff": -221500
+   }
+  ],
+  "prefRank": 25,
+  "prefCount": 28,
+  "prefMean": 274701,
+  "allMean": 306267,
+  "thresholds": {
+   "0.7": 1080000,
+   "0.5": 1390000,
+   "0.2": 1650000
+  },
+  "neighbors": [
+   {
+    "slug": "tokyo-adachi",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-arakawa",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-bunkyo",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-chiyoda",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-chuo",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-itabashi",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-katsushika",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-kita",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-koto",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-minato",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-nerima",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-ota",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-setagaya",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-shibuya",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-shinagawa",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-shinjuku",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-suginami",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-sumida",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-taito",
+    "total": 291732
+   },
+   {
+    "slug": "tokyo-toshima",
+    "total": 291732
+   },
+   {
+    "slug": "hachioji",
+    "total": 286400
+   },
+   {
+    "slug": "machida",
+    "total": 253700
+   },
+   {
+    "slug": "tachikawa",
+    "total": 240900
+   },
+   {
+    "slug": "hino",
+    "total": 227000
+   },
+   {
+    "slug": "chofu",
+    "total": 215100
+   },
+   {
+    "slug": "nishitokyo",
+    "total": 207400
+   },
+   {
+    "slug": "fuchu",
+    "total": 205000
    }
   ]
  }
