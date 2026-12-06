@@ -174,7 +174,8 @@ var CITIES = [
 { file: 'kakogawa', label: '加古川市（兵庫県）', roundingUnit: 100},
 { file: 'koshigaya', label: '越谷市（埼玉県）', roundingUnit: 100},
 { file: 'akashi', label: '明石市（兵庫県）', roundingUnit: 100},
-{ file: 'kamakura', label: '鎌倉市（神奈川県）', roundingUnit: 1}
+{ file: 'kamakura', label: '鎌倉市（神奈川県）', roundingUnit: 1},
+{ file: 'koriyama', label: '郡山市（福島県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
