@@ -22,7 +22,7 @@ var t = $('toast'); t.textContent = msg; t.classList.add('show');
 setTimeout(function () { t.classList.remove('show');}, 5000);
 }
 
-/* 国保対応174自治体（js/kokuho-app.js の CITIES と同じ対応表を共用） */
+/* 国保対応176自治体（js/kokuho-app.js の CITIES と同じ対応表を共用） */
 var CITIES = {
 nagoya: { label: '名古屋市', roundingUnit: 10},
 osaka: { label: '大阪市', roundingUnit: 1},
@@ -197,7 +197,9 @@ kakogawa: { label: '加古川市', roundingUnit: 100},
 koshigaya: { label: '越谷市', roundingUnit: 100},
 akashi: { label: '明石市', roundingUnit: 100},
 kamakura: { label: '鎌倉市', roundingUnit: 1},
-koriyama: { label: '郡山市', roundingUnit: 100}
+koriyama: { label: '郡山市', roundingUnit: 100},
+musashino: { label: '武蔵野市', roundingUnit: 100},
+iruma: { label: '入間市', roundingUnit: 100}
 };
 /* 住民税の精密計算ができる6市（data/juminzei/cities.json の実レコードを使う） */
 var JUMINZEI_PRECISE = {
@@ -215,7 +217,7 @@ nagano: '長野県', kurume: '福岡県', kawagoe: '埼玉県',
 machida: '東京都', kashiwa: '千葉県', okazaki: '愛知県',
 asahikawa: '北海道', iwaki: '福島県', mito: '茨城県', hiroshima: '広島県', funabashi: '千葉県', takasaki: '群馬県',
 otsu: '滋賀県', fujisawa: '神奈川県', ichinomiya: '愛知県', akita: '秋田県', kawaguchi: '埼玉県',
-utsunomiya: '栃木県', yokkaichi: '三重県', fukushima: '福島県', gifu: '岐阜県', hachioji: '東京都', maebashi: '群馬県', yokosuka: '神奈川県', toyohashi: '愛知県', naha: '沖縄県', fukui: '福井県', tsu: '三重県', tokushima: '徳島県', sasebo: '長崎県', matsumoto: '長野県', tottori: '鳥取県', matsudo: '千葉県', ichikawa: '千葉県', nagaoka: '新潟県', shimonoseki: '山口県', chigasaki: '神奈川県', atsugi: '神奈川県', isesaki: '群馬県', odawara: '神奈川県', yamato: '神奈川県', hadano: '神奈川県', kasukabe: '埼玉県', ota: '群馬県', fuchu: '東京都', ageo: '埼玉県', narashino: '千葉県', yachiyo: '千葉県', kasugai: '愛知県', ichihara: '千葉県', hachinohe: '青森県', chofu: '東京都', nishitokyo: '東京都', kure: '広島県', suzuka: '三重県', higashihiroshima: '広島県', hitachi: '茨城県', tomakomai: '北海道', obihiro: '北海道', numazu: '静岡県', joetsu: '新潟県', hino: '東京都', tachikawa: '東京都', izumo: '島根県', nishio: '愛知県', iwata: '静岡県', kushiro: '北海道', miyakonojo: '宮崎県', kawanishi: '兵庫県', noda: '千葉県', kakogawa: '兵庫県', koshigaya: '埼玉県', akashi: '兵庫県', kamakura: '神奈川県', koriyama: '福島県'
+utsunomiya: '栃木県', yokkaichi: '三重県', fukushima: '福島県', gifu: '岐阜県', hachioji: '東京都', maebashi: '群馬県', yokosuka: '神奈川県', toyohashi: '愛知県', naha: '沖縄県', fukui: '福井県', tsu: '三重県', tokushima: '徳島県', sasebo: '長崎県', matsumoto: '長野県', tottori: '鳥取県', matsudo: '千葉県', ichikawa: '千葉県', nagaoka: '新潟県', shimonoseki: '山口県', chigasaki: '神奈川県', atsugi: '神奈川県', isesaki: '群馬県', odawara: '神奈川県', yamato: '神奈川県', hadano: '神奈川県', kasukabe: '埼玉県', ota: '群馬県', fuchu: '東京都', ageo: '埼玉県', narashino: '千葉県', yachiyo: '千葉県', kasugai: '愛知県', ichihara: '千葉県', hachinohe: '青森県', chofu: '東京都', nishitokyo: '東京都', kure: '広島県', suzuka: '三重県', higashihiroshima: '広島県', hitachi: '茨城県', tomakomai: '北海道', obihiro: '北海道', numazu: '静岡県', joetsu: '新潟県', hino: '東京都', tachikawa: '東京都', izumo: '島根県', nishio: '愛知県', iwata: '静岡県', kushiro: '北海道', miyakonojo: '宮崎県', kawanishi: '兵庫県', noda: '千葉県', kakogawa: '兵庫県', koshigaya: '埼玉県', akashi: '兵庫県', kamakura: '神奈川県', koriyama: '福島県', musashino: '東京都', iruma: '埼玉県'
 };
 function cityPrefecture(key) {
 if (CITY_PREFECTURE[key]) return CITY_PREFECTURE[key];
@@ -368,7 +370,7 @@ function kindBadge(kind) { return ' <span class="badge">' + kind + '</span>';}
 function render(input, r) {
 if (r.errors.indexOf('age-reselect-required') >= 0) { renderAgeReselect(); return;}
 if (r.errors.indexOf('kokuho-unavailable') >= 0) {
-$('formError').innerHTML = '<div class="error">自営業コースは、国民健康保険料のデータがある自治体（対応174自治体）でのみ計算できます。お住まいの自治体が「その他」の場合は、会社員コースか、<a href="../kokuho/">国民健康保険料シミュレーター</a>の対応状況をご確認ください。</div>';
+$('formError').innerHTML = '<div class="error">自営業コースは、国民健康保険料のデータがある自治体（対応176自治体）でのみ計算できます。お住まいの自治体が「その他」の場合は、会社員コースか、<a href="../kokuho/">国民健康保険料シミュレーター</a>の対応状況をご確認ください。</div>';
 $('totalBig').textContent = '— 円';
 $('resultRows').innerHTML = '';
 $('selfIncomeTaxNote').textContent = '';
@@ -778,7 +780,7 @@ fetch('../data/kenpo/rates-2026.json').then(function (r) { return r.json();}),
 fetch('../data/shaho/params-2026.json').then(function (r) { return r.json();})
 ]).then(function (ds) {
 DATA = { tables: ds[0], juminzeiRules: ds[1], juminzeiCities: ds[2], kenpo: ds[3], shahoParams: ds[4]};
-/* 自治体セレクト（国保対応174自治体＋その他） */
+/* 自治体セレクト（国保対応176自治体＋その他） */
 var citySel = $('cityKey');
 Object.keys(CITIES).forEach(function (key) {
 var o = document.createElement('option');

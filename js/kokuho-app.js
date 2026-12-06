@@ -181,7 +181,9 @@ kakogawa: { label: '加古川市', roundingUnit: 100},
 koshigaya: { label: '越谷市', roundingUnit: 100},
 akashi: { label: '明石市', roundingUnit: 100},
 kamakura: { label: '鎌倉市', roundingUnit: 1},
-koriyama: { label: '郡山市', roundingUnit: 100}
+koriyama: { label: '郡山市', roundingUnit: 100},
+musashino: { label: '武蔵野市', roundingUnit: 100},
+iruma: { label: '入間市', roundingUnit: 100}
 };
 var COMP_LABEL = { medical: '医療分', support: '後期高齢者支援金分', care: '介護分', child: '子ども・子育て支援金分'};
 
