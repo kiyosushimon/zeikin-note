@@ -181,7 +181,12 @@ var CITIES = [
 { file: 'toyokawa', label: '豊川市（愛知県）', roundingUnit: 100},
 { file: 'tochigi', label: '栃木市（栃木県）', roundingUnit: 100},
 { file: 'yaizu', label: '焼津市（静岡県）', roundingUnit: 100},
-{ file: 'isahaya', label: '諫早市（長崎県）', roundingUnit: 1}
+{ file: 'isahaya', label: '諫早市（長崎県）', roundingUnit: 1},
+{ file: 'tsuchiura', label: '土浦市（茨城県）', roundingUnit: 100},
+{ file: 'misato', label: '三郷市（埼玉県）', roundingUnit: 100},
+{ file: 'toda', label: '戸田市（埼玉県）', roundingUnit: 100},
+{ file: 'kisarazu', label: '木更津市（千葉県）', roundingUnit: 100},
+{ file: 'ashikaga', label: '足利市（栃木県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
