@@ -184,7 +184,10 @@ kamakura: { label: '鎌倉市', roundingUnit: 1},
 koriyama: { label: '郡山市', roundingUnit: 100},
 musashino: { label: '武蔵野市', roundingUnit: 100},
 iruma: { label: '入間市', roundingUnit: 100},
-toyokawa: { label: '豊川市', roundingUnit: 100}
+toyokawa: { label: '豊川市', roundingUnit: 100},
+tochigi: { label: '栃木市', roundingUnit: 100},
+yaizu: { label: '焼津市', roundingUnit: 100},
+isahaya: { label: '諫早市', roundingUnit: 1}
 };
 var COMP_LABEL = { medical: '医療分', support: '後期高齢者支援金分', care: '介護分', child: '子ども・子育て支援金分'};
 
@@ -231,7 +234,7 @@ var show = (extras[i].classList.contains('nagoya-extra') && cityKey === 'nagoya'
 extras[i].style.display = show? '': 'none';
 }
 var sendai = document.querySelectorAll('.sendai-only');
-for (var j = 0; j < sendai.length; j++) sendai[j].style.display = (cityKey === 'sendai' || cityKey === 'osaka' || cityKey === 'sakai' || cityKey === 'kyoto' || cityKey === 'chiba' || cityKey === 'shizuoka' || cityKey === 'hamamatsu' || cityKey === 'okayama' || cityKey === 'toyama' || cityKey === 'kagoshima' || cityKey === 'oita' || cityKey === 'nagasaki' || cityKey === 'nara' || cityKey === 'kurashiki' || cityKey === 'nishinomiya' || cityKey === 'kanazawa' || cityKey === 'nagano' || cityKey === 'kurume' || cityKey === 'kashiwa' || cityKey === 'asahikawa' || cityKey === 'hiroshima' || cityKey === 'fujisawa' || cityKey === 'ichinomiya' || cityKey === 'akita' || cityKey === 'utsunomiya' || cityKey === 'maebashi' || cityKey === 'yokosuka' || cityKey === 'naha' || cityKey === 'fukui' || cityKey === 'tsu' || cityKey === 'tokushima' || cityKey === 'sasebo' || cityKey === 'matsumoto' || cityKey === 'tottori' || cityKey === 'matsudo' || cityKey === 'ichikawa' || cityKey === 'nagaoka' || cityKey === 'shimonoseki' || cityKey === 'atsugi' || cityKey === 'isesaki' || cityKey === 'odawara' || cityKey === 'yamato' || cityKey === 'ota' || cityKey === 'narashino' || cityKey === 'yachiyo' || cityKey === 'kasugai' || cityKey === 'ichihara' || cityKey === 'kure' || cityKey === 'suzuka' || cityKey === 'higashihiroshima' || cityKey === 'tomakomai' || cityKey === 'obihiro' || cityKey === 'joetsu' || cityKey === 'nishio' || cityKey === 'iwata' || cityKey === 'kushiro' || cityKey === 'noda' || cityKey === 'akashi' || cityKey === 'kamakura' || cityKey === 'toyokawa' || cityKey.indexOf('osaka-') === 0)? '': 'none';
+for (var j = 0; j < sendai.length; j++) sendai[j].style.display = (cityKey === 'sendai' || cityKey === 'osaka' || cityKey === 'sakai' || cityKey === 'kyoto' || cityKey === 'chiba' || cityKey === 'shizuoka' || cityKey === 'hamamatsu' || cityKey === 'okayama' || cityKey === 'toyama' || cityKey === 'kagoshima' || cityKey === 'oita' || cityKey === 'nagasaki' || cityKey === 'nara' || cityKey === 'kurashiki' || cityKey === 'nishinomiya' || cityKey === 'kanazawa' || cityKey === 'nagano' || cityKey === 'kurume' || cityKey === 'kashiwa' || cityKey === 'asahikawa' || cityKey === 'hiroshima' || cityKey === 'fujisawa' || cityKey === 'ichinomiya' || cityKey === 'akita' || cityKey === 'utsunomiya' || cityKey === 'maebashi' || cityKey === 'yokosuka' || cityKey === 'naha' || cityKey === 'fukui' || cityKey === 'tsu' || cityKey === 'tokushima' || cityKey === 'sasebo' || cityKey === 'matsumoto' || cityKey === 'tottori' || cityKey === 'matsudo' || cityKey === 'ichikawa' || cityKey === 'nagaoka' || cityKey === 'shimonoseki' || cityKey === 'atsugi' || cityKey === 'isesaki' || cityKey === 'odawara' || cityKey === 'yamato' || cityKey === 'ota' || cityKey === 'narashino' || cityKey === 'yachiyo' || cityKey === 'kasugai' || cityKey === 'ichihara' || cityKey === 'kure' || cityKey === 'suzuka' || cityKey === 'higashihiroshima' || cityKey === 'tomakomai' || cityKey === 'obihiro' || cityKey === 'joetsu' || cityKey === 'nishio' || cityKey === 'iwata' || cityKey === 'kushiro' || cityKey === 'noda' || cityKey === 'akashi' || cityKey === 'kamakura' || cityKey === 'toyokawa' || cityKey === 'tochigi' || cityKey.indexOf('osaka-') === 0)? '': 'none';
 }
 
 /* ---------- 入力の収集 ---------- */

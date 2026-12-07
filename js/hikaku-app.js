@@ -178,7 +178,10 @@ var CITIES = [
 { file: 'koriyama', label: '郡山市（福島県）', roundingUnit: 100},
 { file: 'musashino', label: '武蔵野市（東京都）', roundingUnit: 100},
 { file: 'iruma', label: '入間市（埼玉県）', roundingUnit: 100},
-{ file: 'toyokawa', label: '豊川市（愛知県）', roundingUnit: 100}
+{ file: 'toyokawa', label: '豊川市（愛知県）', roundingUnit: 100},
+{ file: 'tochigi', label: '栃木市（栃木県）', roundingUnit: 100},
+{ file: 'yaizu', label: '焼津市（静岡県）', roundingUnit: 100},
+{ file: 'isahaya', label: '諫早市（長崎県）', roundingUnit: 1}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
