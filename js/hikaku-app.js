@@ -186,7 +186,12 @@ var CITIES = [
 { file: 'misato', label: '三郷市（埼玉県）', roundingUnit: 100},
 { file: 'toda', label: '戸田市（埼玉県）', roundingUnit: 100},
 { file: 'kisarazu', label: '木更津市（千葉県）', roundingUnit: 100},
-{ file: 'ashikaga', label: '足利市（栃木県）', roundingUnit: 100}
+{ file: 'ashikaga', label: '足利市（栃木県）', roundingUnit: 100},
+{ file: 'abiko', label: '我孫子市（千葉県）', roundingUnit: 100},
+{ file: 'ome', label: '青梅市（東京都）', roundingUnit: 100},
+{ file: 'koganei', label: '小金井市（東京都）', roundingUnit: 100},
+{ file: 'uruma', label: 'うるま市（沖縄県）', roundingUnit: 100},
+{ file: 'kokubunji', label: '国分寺市（東京都）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
