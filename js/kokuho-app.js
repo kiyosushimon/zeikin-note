@@ -203,7 +203,8 @@ nagahama: { label: '長浜市', roundingUnit: 1},
 mishima: { label: '三島市', roundingUnit: 100},
 kirishima: { label: '霧島市', roundingUnit: 100},
 ebetsu: { label: '江別市', roundingUnit: 100},
-iizuka: { label: '飯塚市', roundingUnit: 100}
+iizuka: { label: '飯塚市', roundingUnit: 100},
+omuta: { label: '大牟田市', roundingUnit: 100}
 };
 var COMP_LABEL = { medical: '医療分', support: '後期高齢者支援金分', care: '介護分', child: '子ども・子育て支援金分'};
 

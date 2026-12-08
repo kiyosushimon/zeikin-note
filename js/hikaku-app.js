@@ -197,7 +197,8 @@ var CITIES = [
 { file: 'mishima', label: '三島市（静岡県）', roundingUnit: 100},
 { file: 'kirishima', label: '霧島市（鹿児島県）', roundingUnit: 100},
 { file: 'ebetsu', label: '江別市（北海道）', roundingUnit: 100},
-{ file: 'iizuka', label: '飯塚市（福岡県）', roundingUnit: 100}
+{ file: 'iizuka', label: '飯塚市（福岡県）', roundingUnit: 100},
+{ file: 'omuta', label: '大牟田市（福岡県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
