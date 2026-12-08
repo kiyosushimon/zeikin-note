@@ -191,7 +191,10 @@ var CITIES = [
 { file: 'ome', label: '青梅市（東京都）', roundingUnit: 100},
 { file: 'koganei', label: '小金井市（東京都）', roundingUnit: 100},
 { file: 'uruma', label: 'うるま市（沖縄県）', roundingUnit: 100},
-{ file: 'kokubunji', label: '国分寺市（東京都）', roundingUnit: 100}
+{ file: 'kokubunji', label: '国分寺市（東京都）', roundingUnit: 100},
+{ file: 'handa', label: '半田市（愛知県）', roundingUnit: 100},
+{ file: 'nagahama', label: '長浜市（滋賀県）', roundingUnit: 1},
+{ file: 'mishima', label: '三島市（静岡県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
