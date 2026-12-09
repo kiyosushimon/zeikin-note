@@ -205,7 +205,10 @@ var CITIES = [
 { file: 'aizuwakamatsu', label: '会津若松市（福島県）', roundingUnit: 100},
 { file: 'fujimino', label: 'ふじみ野市（埼玉県）', roundingUnit: 100},
 { file: 'niihama', label: '新居浜市（愛媛県）', roundingUnit: 10},
-{ file: 'nasushiobara', label: '那須塩原市（栃木県）', roundingUnit: 1, totalRoundingUnit: 100}
+{ file: 'nasushiobara', label: '那須塩原市（栃木県）', roundingUnit: 1, totalRoundingUnit: 100},
+{ file: 'hakusan', label: '白山市（石川県）', roundingUnit: 100},
+{ file: 'akishima', label: '昭島市（東京都）', roundingUnit: 100},
+{ file: 'fujimi', label: '富士見市（埼玉県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
