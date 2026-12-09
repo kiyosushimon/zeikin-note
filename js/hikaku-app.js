@@ -198,7 +198,14 @@ var CITIES = [
 { file: 'kirishima', label: '霧島市（鹿児島県）', roundingUnit: 100},
 { file: 'ebetsu', label: '江別市（北海道）', roundingUnit: 100},
 { file: 'iizuka', label: '飯塚市（福岡県）', roundingUnit: 100},
-{ file: 'omuta', label: '大牟田市（福岡県）', roundingUnit: 100}
+{ file: 'omuta', label: '大牟田市（福岡県）', roundingUnit: 100},
+{ file: 'tsuruoka', label: '鶴岡市（山形県）', roundingUnit: 1, totalRoundingUnit: 100},
+{ file: 'higashikurume', label: '東久留米市（東京都）', roundingUnit: 100},
+{ file: 'konosu', label: '鴻巣市（埼玉県）', roundingUnit: 100},
+{ file: 'aizuwakamatsu', label: '会津若松市（福島県）', roundingUnit: 100},
+{ file: 'fujimino', label: 'ふじみ野市（埼玉県）', roundingUnit: 100},
+{ file: 'niihama', label: '新居浜市（愛媛県）', roundingUnit: 10},
+{ file: 'nasushiobara', label: '那須塩原市（栃木県）', roundingUnit: 1, totalRoundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
