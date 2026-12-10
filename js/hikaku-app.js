@@ -215,7 +215,10 @@ var CITIES = [
 { file: 'sakata', label: '酒田市（山形県）', roundingUnit: 100},
 { file: 'chitose', label: '千歳市（北海道）', roundingUnit: 100},
 { file: 'eniwa', label: '恵庭市（北海道）', roundingUnit: 100},
-{ file: 'urasoe', label: '浦添市（沖縄県）', roundingUnit: 100}
+{ file: 'urasoe', label: '浦添市（沖縄県）', roundingUnit: 100},
+{ file: 'ikoma', label: '生駒市（奈良県）', roundingUnit: 100},
+{ file: 'kamagaya', label: '鎌ケ谷市（千葉県）', roundingUnit: 100},
+{ file: 'sanda', label: '三田市（兵庫県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
