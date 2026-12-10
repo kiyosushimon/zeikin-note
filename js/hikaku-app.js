@@ -218,7 +218,10 @@ var CITIES = [
 { file: 'urasoe', label: '浦添市（沖縄県）', roundingUnit: 100},
 { file: 'ikoma', label: '生駒市（奈良県）', roundingUnit: 100},
 { file: 'kamagaya', label: '鎌ケ谷市（千葉県）', roundingUnit: 100},
-{ file: 'sanda', label: '三田市（兵庫県）', roundingUnit: 100}
+{ file: 'sanda', label: '三田市（兵庫県）', roundingUnit: 100},
+{ file: 'konan', label: '江南市（愛知県）', roundingUnit: 100},
+{ file: 'inagi', label: '稲城市（東京都）', roundingUnit: 100},
+{ file: 'yotsukaido', label: '四街道市（千葉県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
