@@ -22,7 +22,7 @@ var t = $('toast'); t.textContent = msg; t.classList.add('show');
 setTimeout(function () { t.classList.remove('show');}, 5000);
 }
 
-/* 国保対応217自治体（js/kokuho-app.js の CITIES と同じ対応表を共用） */
+/* 国保対応220自治体（js/kokuho-app.js の CITIES と同じ対応表を共用） */
 var CITIES = {
 nagoya: { label: '名古屋市', roundingUnit: 10},
 osaka: { label: '大阪市', roundingUnit: 1},
@@ -240,7 +240,10 @@ eniwa: { label: '恵庭市', roundingUnit: 100},
 urasoe: { label: '浦添市', roundingUnit: 100},
 ikoma: { label: '生駒市', roundingUnit: 100},
 kamagaya: { label: '鎌ケ谷市', roundingUnit: 100},
-sanda: { label: '三田市', roundingUnit: 100}
+sanda: { label: '三田市', roundingUnit: 100},
+konan: { label: '江南市', roundingUnit: 100},
+inagi: { label: '稲城市', roundingUnit: 100},
+yotsukaido: { label: '四街道市', roundingUnit: 100}
 };
 /* 住民税の精密計算ができる6市（data/juminzei/cities.json の実レコードを使う） */
 var JUMINZEI_PRECISE = {
@@ -258,7 +261,7 @@ nagano: '長野県', kurume: '福岡県', kawagoe: '埼玉県',
 machida: '東京都', kashiwa: '千葉県', okazaki: '愛知県',
 asahikawa: '北海道', iwaki: '福島県', mito: '茨城県', hiroshima: '広島県', funabashi: '千葉県', takasaki: '群馬県',
 otsu: '滋賀県', fujisawa: '神奈川県', ichinomiya: '愛知県', akita: '秋田県', kawaguchi: '埼玉県',
-utsunomiya: '栃木県', yokkaichi: '三重県', fukushima: '福島県', gifu: '岐阜県', hachioji: '東京都', maebashi: '群馬県', yokosuka: '神奈川県', toyohashi: '愛知県', naha: '沖縄県', fukui: '福井県', tsu: '三重県', tokushima: '徳島県', sasebo: '長崎県', matsumoto: '長野県', tottori: '鳥取県', matsudo: '千葉県', ichikawa: '千葉県', nagaoka: '新潟県', shimonoseki: '山口県', chigasaki: '神奈川県', atsugi: '神奈川県', isesaki: '群馬県', odawara: '神奈川県', yamato: '神奈川県', hadano: '神奈川県', kasukabe: '埼玉県', ota: '群馬県', fuchu: '東京都', ageo: '埼玉県', narashino: '千葉県', yachiyo: '千葉県', kasugai: '愛知県', ichihara: '千葉県', hachinohe: '青森県', chofu: '東京都', nishitokyo: '東京都', kure: '広島県', suzuka: '三重県', higashihiroshima: '広島県', hitachi: '茨城県', tomakomai: '北海道', obihiro: '北海道', numazu: '静岡県', joetsu: '新潟県', hino: '東京都', tachikawa: '東京都', izumo: '島根県', nishio: '愛知県', iwata: '静岡県', kushiro: '北海道', miyakonojo: '宮崎県', kawanishi: '兵庫県', noda: '千葉県', kakogawa: '兵庫県', koshigaya: '埼玉県', akashi: '兵庫県', kamakura: '神奈川県', koriyama: '福島県', musashino: '東京都', iruma: '埼玉県', toyokawa: '愛知県', tochigi: '栃木県', yaizu: '静岡県', isahaya: '長崎県', tsuchiura: '茨城県', misato: '埼玉県', toda: '埼玉県', kisarazu: '千葉県', ashikaga: '栃木県', abiko: '千葉県', ome: '東京都', koganei: '東京都', uruma: '沖縄県', kokubunji: '東京都', handa: '愛知県', nagahama: '滋賀県', mishima: '静岡県', kirishima: '鹿児島県', ebetsu: '北海道', iizuka: '福岡県', omuta: '福岡県', tsuruoka: '山形県', higashikurume: '東京都', konosu: '埼玉県', aizuwakamatsu: '福島県', fujimino: '埼玉県', niihama: '愛媛県', nasushiobara: '栃木県', hakusan: '石川県', akishima: '東京都', fujimi: '埼玉県', onojo: '福岡県', sakado: '埼玉県', saijo: '愛媛県', sakata: '山形県', chitose: '北海道', eniwa: '北海道', urasoe: '沖縄県', ikoma: '奈良県', kamagaya: '千葉県', sanda: '兵庫県'
+utsunomiya: '栃木県', yokkaichi: '三重県', fukushima: '福島県', gifu: '岐阜県', hachioji: '東京都', maebashi: '群馬県', yokosuka: '神奈川県', toyohashi: '愛知県', naha: '沖縄県', fukui: '福井県', tsu: '三重県', tokushima: '徳島県', sasebo: '長崎県', matsumoto: '長野県', tottori: '鳥取県', matsudo: '千葉県', ichikawa: '千葉県', nagaoka: '新潟県', shimonoseki: '山口県', chigasaki: '神奈川県', atsugi: '神奈川県', isesaki: '群馬県', odawara: '神奈川県', yamato: '神奈川県', hadano: '神奈川県', kasukabe: '埼玉県', ota: '群馬県', fuchu: '東京都', ageo: '埼玉県', narashino: '千葉県', yachiyo: '千葉県', kasugai: '愛知県', ichihara: '千葉県', hachinohe: '青森県', chofu: '東京都', nishitokyo: '東京都', kure: '広島県', suzuka: '三重県', higashihiroshima: '広島県', hitachi: '茨城県', tomakomai: '北海道', obihiro: '北海道', numazu: '静岡県', joetsu: '新潟県', hino: '東京都', tachikawa: '東京都', izumo: '島根県', nishio: '愛知県', iwata: '静岡県', kushiro: '北海道', miyakonojo: '宮崎県', kawanishi: '兵庫県', noda: '千葉県', kakogawa: '兵庫県', koshigaya: '埼玉県', akashi: '兵庫県', kamakura: '神奈川県', koriyama: '福島県', musashino: '東京都', iruma: '埼玉県', toyokawa: '愛知県', tochigi: '栃木県', yaizu: '静岡県', isahaya: '長崎県', tsuchiura: '茨城県', misato: '埼玉県', toda: '埼玉県', kisarazu: '千葉県', ashikaga: '栃木県', abiko: '千葉県', ome: '東京都', koganei: '東京都', uruma: '沖縄県', kokubunji: '東京都', handa: '愛知県', nagahama: '滋賀県', mishima: '静岡県', kirishima: '鹿児島県', ebetsu: '北海道', iizuka: '福岡県', omuta: '福岡県', tsuruoka: '山形県', higashikurume: '東京都', konosu: '埼玉県', aizuwakamatsu: '福島県', fujimino: '埼玉県', niihama: '愛媛県', nasushiobara: '栃木県', hakusan: '石川県', akishima: '東京都', fujimi: '埼玉県', onojo: '福岡県', sakado: '埼玉県', saijo: '愛媛県', sakata: '山形県', chitose: '北海道', eniwa: '北海道', urasoe: '沖縄県', ikoma: '奈良県', kamagaya: '千葉県', sanda: '兵庫県', konan: '愛知県', inagi: '東京都', yotsukaido: '千葉県'
 };
 function cityPrefecture(key) {
 if (CITY_PREFECTURE[key]) return CITY_PREFECTURE[key];
@@ -411,7 +414,7 @@ function kindBadge(kind) { return ' <span class="badge">' + kind + '</span>';}
 function render(input, r) {
 if (r.errors.indexOf('age-reselect-required') >= 0) { renderAgeReselect(); return;}
 if (r.errors.indexOf('kokuho-unavailable') >= 0) {
-$('formError').innerHTML = '<div class="error">自営業コースは、国民健康保険料のデータがある自治体（対応217自治体）でのみ計算できます。お住まいの自治体が「その他」の場合は、会社員コースか、<a href="../kokuho/">国民健康保険料シミュレーター</a>の対応状況をご確認ください。</div>';
+$('formError').innerHTML = '<div class="error">自営業コースは、国民健康保険料のデータがある自治体（対応220自治体）でのみ計算できます。お住まいの自治体が「その他」の場合は、会社員コースか、<a href="../kokuho/">国民健康保険料シミュレーター</a>の対応状況をご確認ください。</div>';
 $('totalBig').textContent = '— 円';
 $('resultRows').innerHTML = '';
 $('selfIncomeTaxNote').textContent = '';
@@ -821,7 +824,7 @@ fetch('../data/kenpo/rates-2026.json').then(function (r) { return r.json();}),
 fetch('../data/shaho/params-2026.json').then(function (r) { return r.json();})
 ]).then(function (ds) {
 DATA = { tables: ds[0], juminzeiRules: ds[1], juminzeiCities: ds[2], kenpo: ds[3], shahoParams: ds[4]};
-/* 自治体セレクト（国保対応217自治体＋その他） */
+/* 自治体セレクト（国保対応220自治体＋その他） */
 var citySel = $('cityKey');
 Object.keys(CITIES).forEach(function (key) {
 var o = document.createElement('option');
