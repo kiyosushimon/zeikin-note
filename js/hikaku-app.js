@@ -222,7 +222,8 @@ var CITIES = [
 { file: 'konan', label: '江南市（愛知県）', roundingUnit: 100},
 { file: 'inagi', label: '稲城市（東京都）', roundingUnit: 100},
 { file: 'yotsukaido', label: '四街道市（千葉県）', roundingUnit: 100},
-{ file: 'fukuroi', label: '袋井市（静岡県）', roundingUnit: 100}
+{ file: 'fukuroi', label: '袋井市（静岡県）', roundingUnit: 100},
+{ file: 'yawata', label: '八幡市（京都府）', roundingUnit: 10}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
