@@ -225,7 +225,8 @@ var CITIES = [
 { file: 'fukuroi', label: '袋井市（静岡県）', roundingUnit: 100},
 { file: 'yawata', label: '八幡市（京都府）', roundingUnit: 10},
 { file: 'shiojiri', label: '塩尻市（長野県）', roundingUnit: 100},
-{ file: 'yachimata', label: '八街市（千葉県）', roundingUnit: 100}
+{ file: 'yachimata', label: '八街市（千葉県）', roundingUnit: 100},
+{ file: 'chino', label: '茅野市（長野県）', roundingUnit: 100}
 ];
 var cityData = {}, kenpo = null, state = { result: null};
 
