@@ -274,6 +274,34 @@ ${unconfirmed.map(u => `<li>${esc(u)}</li>`).join('\n')}
     ]
   }, null, 2);
 
+  /* 市ごとの特徴文（データから機械的に導ける事実のみ。文型はslugで変える） */
+  const featurePara = (() => {
+    const pcSum = ['medical','support','care','child'].reduce((t,k)=>t+(comp[k].per_capita||0),0);
+    const irSum = ['medical','support','care','child'].reduce((t,k)=>t+(comp[k].income_rate||0),0);
+    const phSum = ['medical','support','care','child'].reduce((t,k)=>t+(comp[k].per_household||0),0);
+    const natRank = ctx.nationalSorted.filter(c=>c.repTotal>repTotal).length+1;
+    const natCount = ctx.nationalSorted.length;
+    const pcDiff = pcSum - ctx.featureMedians.perCapita;
+    const irDiffPt = Math.round((irSum - ctx.featureMedians.incomeRate)*10000)/100;
+    const fixedShare = Math.round((pcSum+phSum)/repTotal*100);
+    const level = repTotal >= allMean*1.1 ? '高い水準' : repTotal <= allMean*0.9 ? '低い水準' : '平均に近い水準';
+    const struct = pcDiff >= 5000 ? '均等割（人数で決まる部分）が重く、家族が増えるほど効いてくる形' : pcDiff <= -5000 ? '均等割（人数で決まる部分）が軽く、所得割の比重が大きい形' : '均等割と所得割のバランスは標準的な形';
+    const hash = [...slug].reduce((t,ch)=>t+ch.charCodeAt(0),0)%3;
+    const s1 = [
+      `${name}の国保料は、照合済み${natCount}自治体の中で高い方から${natRank}位、全国平均${yen(allMean)}円に対して${level}です。`,
+      `代表ケースで比べると、${name}は照合済み${natCount}自治体中${natRank}位（高い順）で、全国平均${yen(allMean)}円と比べて${level}の位置にあります。`,
+      `${name}は照合済み${natCount}自治体のうち高い方から${natRank}位で、全国平均${yen(allMean)}円に対しては${level}です。`
+    ][hash];
+    const s2 = `${name}の均等割の合計は1人あたり${yen(pcSum)}円（照合済み自治体の中央値${yen(ctx.featureMedians.perCapita)}円と比べて${pcDiff>=0?yen(pcDiff)+'円高い':yen(-pcDiff)+'円安い'}）、所得割率の合計は${pct(irSum)}（中央値との差${irDiffPt>=0?'+':''}${irDiffPt}ポイント）で、${struct}です。`;
+    const s3 = phSum > 0
+      ? `平等割（世帯で決まる部分）は合計${yen(phSum)}円あり、代表ケースでは固定部分（均等割＋平等割）が年額の約${fixedShare}%を占めます。所得が下がってもこの部分は軽減判定に入らない限り残ります。`
+      : `平等割（世帯で決まる部分）はなく、代表ケースでは均等割が年額の約${fixedShare}%を占めます。所得が下がってもこの部分は軽減判定に入らない限り残ります。`;
+    const s4 = prefTotals.length > 1
+      ? `${pref}内では${prefTotals.length}自治体中${rank}位（高い順）で、県平均${yen(prefMean)}円との差は${repTotal>=prefMean?'+':''}${yen(repTotal-prefMean)}円です。`
+      : `${pref}内で照合済みの自治体は現時点で${name}だけのため、県内比較はまだ出せません。`;
+    return `<h2>${esc(name)}の国保料の特徴</h2>\n<p>${esc(s1)}${esc(s2)}</p>\n<p>${esc(s3)}${esc(s4)}</p>`;
+  })();
+
   const html = `<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -321,6 +349,8 @@ ${header}
   <div class="disclaimer">
     本ページは一般的な仕組みに基づく試算であり、実際の保険料はお住まいの自治体の賦課決定（納入通知書）によります。個別の事情がある場合は、${esc(name)}の窓口にご確認ください。
   </div>
+
+${featurePara}
 
 <h2>料率表（令和8年度）</h2>
 <div class="table-wrap"><table>
@@ -416,6 +446,7 @@ ${unconfirmedSection}
 <p class="crosslink"><a href="../../kokuho/">国民健康保険料シミュレーターで自分の条件で計算する</a></p>
 <p class="crosslink"><a href="../../taishoku-hoken/">退職後の健康保険（国保と任意継続）を比べる</a></p>
 <p class="crosslink"><a href="../../juminzei/">住民税を計算する</a></p>
+<p class="crosslink"><a href="../../notes/kokuho-verification-log/">料率の照合の記録を見る</a></p>
 
   <details>
     <summary>料率の出典と照合</summary>
@@ -483,8 +514,16 @@ function main() {
     medianByRevenue[rev] = n % 2 ? totals[(n - 1) / 2] : Math.round((totals[n / 2 - 1] + totals[n / 2]) / 2);
   }
   const thresholds = reductionRevenueThresholds();
+  const medianOf = arr => { const a=[...arr].sort((x,y)=>x-y); const n=a.length; return n%2?a[(n-1)/2]:(a[n/2-1]+a[n/2])/2; };
+  const compSum = (city, key) => ['medical','support','care','child'].reduce((t,k)=>t+((city.rate_record.components[k]||{})[key]||0),0);
+  const featureMedians = {
+    perCapita: medianOf(verifiedWithRep.map(c=>compSum(c.data,'per_capita'))),
+    incomeRate: medianOf(verifiedWithRep.map(c=>compSum(c.data,'income_rate'))),
+    perHousehold: medianOf(verifiedWithRep.map(c=>compSum(c.data,'per_household')))
+  };
+  const nationalSorted = [...verifiedWithRep].sort((a,b)=>b.repTotal-a.repTotal);
   const ctx = {
-    roundingUnits, totalRoundingUnits, verifiedList: verifiedWithRep, medianByRevenue, thresholds,
+    roundingUnits, totalRoundingUnits, verifiedList: verifiedWithRep, medianByRevenue, thresholds, featureMedians, nationalSorted,
     ...headerFooter()
   };
   const manifestAll = JSON.parse(fs.existsSync(path.join(__dirname, 'gen-manifest.json'))
