@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>検証の取り組み — 計算が合っていることをどう確かめるか｜ぜいきんノート</title>
+<meta name="description" content="公式の計算例との照合、入力経路のテスト、既知の1円差分の開示。ぜいきんノートの検証方法の開示です。">
+<link rel="canonical" href="https://zeikin-note.com/notes/verification-method/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ぜいきんノート">
+<meta property="og:title" content="検証の取り組み — 計算が合っていることをどう確かめるか｜ぜいきんノート">
+<meta property="og:description" content="公式の計算例との照合、入力経路のテスト、既知の1円差分の開示。ぜいきんノートの検証方法の開示です。">
+<meta property="og:url" content="https://zeikin-note.com/notes/verification-method/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "name": "検証の取り組み — 計算が合っていることをどう確かめるか｜ぜいきんノート",
+      "description": "公式の計算例との照合、入力経路のテスト、既知の1円差分の開示。ぜいきんノートの検証方法の開示です。",
+      "url": "https://zeikin-note.com/notes/verification-method/",
+      "inLanguage": "ja",
+      "headline": "検証の取り組み — 計算が合っていることをどう確かめるか",
+      "datePublished": "2026-12-15",
+      "dateModified": "2026-12-15",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "ぜいきんノート",
+        "url": "https://zeikin-note.com/"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "清須史門"
+      }
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3785696031006214" crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NYC15XQ95K"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NYC15XQ95K');
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="../../"><span class="logo-mark"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><line x1="8.5" y1="7.5" x2="15.5" y2="7.5"/><circle cx="9" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="9" cy="15.5" r="1" fill="currentColor" stroke="none"/><circle cx="12" cy="15.5" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="15.5" r="1" fill="currentColor" stroke="none"/></svg></span><span class="logo-name">ぜいきんノート<span class="logo-tagline">その場で分かる。情報登録完全不要</span></span></a>
+  <nav class="site-nav"><a href="../../#tools">ツール一覧</a><a href="../../#about">このサイトについて</a></nav>
+  <details class="menu"><summary class="menu-btn" aria-label="メニュー"><span class="burger"></span></summary><nav class="menu-panel"><a href="../../taishoku-dc/">退職金 × iDeCo/DC 受け取り順序<span class="menu-kind">シミュレーター</span><span class="menu-desc">退職金とiDeCo・DC、受け取る順番で税金がどう変わるかを比べます</span></a><a href="../../kokuho/">国民健康保険料<span class="menu-kind">シミュレーター</span><span class="menu-desc">年収と家族構成から、お住まいの自治体の保険料を計算します</span></a><a href="../../taishoku-hoken/">退職後の健康保険 比較<span class="menu-kind">シミュレーター</span><span class="menu-desc">国保と任意継続、退職後はどっちが安いかを比べます</span></a><a href="../../juminzei/">住民税<span class="menu-kind">シミュレーター</span><span class="menu-desc">前年の所得から住民税を計算し、非課税ラインも判定します</span></a><a href="../../furusato/">ふるさと納税 上限<span class="menu-kind">シミュレーター</span><span class="menu-desc">自己負担2,000円で収まる寄付額の上限を計算します</span></a><a href="../../bonus/">賞与の手取り計算<span class="menu-kind">シミュレーター</span><span class="menu-desc">ボーナスから引かれる保険料と所得税、手取りを計算します</span></a><a href="../../nencho/">年末調整・還付<span class="menu-kind">シミュレーター</span><span class="menu-desc">年末調整でいくら戻るか、足りないかも計算します</span></a><a href="../../shaho/">社会保険料計算<span class="menu-kind">シミュレーター</span><span class="menu-desc">月給と賞与の保険料を、本人負担と会社負担で計算します</span></a><a href="../../setai/">世帯年収の手取り<span class="menu-kind">シミュレーター</span><span class="menu-desc">夫婦の年収配分で、世帯の手取りがどう変わるか比べます</span></a><a href="../../kabe/">年収の壁<span class="menu-kind">チェッカー</span><span class="menu-desc">106万・130万・178万円の壁と手取りへの影響を判定します</span></a><a href="../../zangyo/">残業代計算<span class="menu-kind">・未払いチェック</span><span class="menu-desc">法定どおりの残業代を計算し、未払いがないか確認します</span></a><a href="../../gensen/">源泉徴収税額<span class="menu-kind">チェッカー</span><span class="menu-desc">毎月の給与から引かれる所得税を税額表で確認します</span></a><a href="../../jikyu/">実質時給<span class="menu-kind">チェッカー</span><span class="menu-desc">残業や賞与まで入れて、自分の本当の時給を計算します</span></a><a href="../../fukugyo/">副業の税金・申告要否<span class="menu-kind">チェッカー</span><span class="menu-desc">副業収入にかかる税金と、確定申告が要るかを判定します</span></a><a href="../../composite/">来年の負担まるごと<span class="menu-kind">シミュレーター</span><span class="menu-desc">来年払う税金と保険料の合計と、月の手取りを出します</span></a></nav></details>
+</header>
+<main>
+  <p class="crumb"><a href="../../">トップ</a> ＞ <a href="../../notes/">読みもの</a> ＞ 検証の取り組み — 計算が合っていることをどう確かめるか</p>
+
+  <h1>検証の取り組み — 計算が合っていることをどう確かめるか</h1>
+  <p class="small">公開日: 2026-12-15／更新日: 2026-12-15／運営者: 清須史門</p>
+  <p class="lead">税金や保険料の計算ツールは、答えが合っていなければ意味がありません。ぜいきんノートでは、数値を出す前に「公式の数値と一致するか」を機械的に確かめる仕組みを回しています。その中身を開示します。</p>
+  <h2>公式の計算例・目安表との照合</h2>
+  <div class="card">
+    <p>国保の料率は自治体ごとに違います。料率表を写すだけでは、端数処理や軽減の判定順序のような細部でずれが出ます。そこで自治体ごとに、その自治体が公表している計算例・目安表・試算システムの数値を、計算エンジンに同じ条件で入れて再現できるかを確かめています。</p>
+    <p>現在、照合済みは214自治体、突き合わせたケースは合計5,439件です。一覧と出典は<a href="../kokuho-verification-log/">照合の記録</a>にあります。照合の材料を公表していない自治体は、料率が分かっていても公開しません。調査済みで公開を見送っている自治体は311件あります。</p>
+  </div>
+  <h2>入力経路の端から端までのテスト</h2>
+  <div class="card">
+    <p>利用者は「年収」を入れますが、保険料の計算は「所得」が基礎です。年収から所得への換算表に誤りがあると、計算本体が合っていても答えがずれます。実際に開発の初期、換算式の符号ミスで答えが過大に出る不具合がありました。</p>
+    <p>その反省から、検証は利用者が通る入力経路（収入→所得換算→計算）の端から端までで行い、換算表そのものも法定の値と突き合わせるテストを常設しています。15本のツールのテストは、公開のたびに全件実行して全て通ることを確認しています。</p>
+  </div>
+  <h2>既知の差異の開示</h2>
+  <div class="card">
+    <p>照合の過程で、公式資料とエンジン出力に1円の差が出る自治体が2件見つかりました。どちらも料率データの誤りではなく、端数処理の方式差です。</p>
+    <ul class="compact">
+      <li>西宮市: 7割軽減時の子ども・子育て支援金分で、公式のモデルケースより1円安く出ます。公式は軽減後の残額を要素ごとに切り上げるのに対し、エンジンは減額額を要素ごとに切り上げるためです。5割・2割軽減では両方式は一致します。</li>
+      <li>金沢市: 公式の目安表の年金表の一部セルで、表の金額が条例の計算より1円多くなっています。条例は1円未満切捨てのため、ぜいきんノートでは条例の計算を正としています。</li>
+    </ul>
+    <p>差異が分かっているものは、隠さずにここへ書きます。自治体ページの数値は、エンジンの出力そのままです。ページ側で手計算や転記で数値を作ることはありません。</p>
+  </div>
+  <h2>載せない判断</h2>
+  <div class="card">
+    <p>一次ソースで白黒がつかない論点は、推測で埋めずに「このツールで計算できないケース」として各ページに明記します。例えば国保では、年度途中の加入・脱退による月割は計算していません。正確に計算できないものを、できるように見せないことが、このサイトの品質の基準です。</p>
+  </div>
+  <h2>次にやること</h2>
+  <p class="crosslink"><a href="../../kokuho/">国民健康保険料シミュレーターを使う</a></p>
+  <p class="crosslink"><a href="../../about/">運営者情報とデータの出典の方針</a></p>
+</main>
+<a class="x-banner x-banner-machi" href="https://machikurabe.net/">
+  <span class="xb-label">まちくらべ</span>
+  <span class="xb-title">住む街で、国民健康保険料は年23万円違う</span>
+  <span class="xb-desc">113自治体の保険料を、同じ条件で比べたランキング。あなたの街は何位？</span>
+  <span class="xb-go">まちくらべでランキングを見る →</span>
+</a>
+<footer>
+    <div class="disclaimer">
+      本サイトのツールは一般的な税制の仕組みに基づく試算であり、個別の税務相談ではありません。実際の税額は、支払者による源泉徴収や確定申告の内容により確定します。個別の事情がある場合は、税理士等の専門家または所轄の税務署にご確認ください。
+    </div>
+    <nav class="footer-nav">
+      <ul class="footer-list">
+        <li><a href="../../taishoku-dc/">退職金×iDeCo/DC</a></li>
+        <li><a href="../../kokuho/">国民健康保険料</a></li>
+        <li><a href="../../taishoku-hoken/">退職後の健康保険 比較</a></li>
+        <li><a href="../../juminzei/">住民税</a></li>
+        <li><a href="../../furusato/">ふるさと納税</a></li>
+        <li><a href="../../bonus/">賞与の手取り計算</a></li>
+        <li><a href="../../nencho/">年末調整・還付</a></li>
+        <li><a href="../../shaho/">社会保険料計算</a></li>
+        <li><a href="../../setai/">世帯年収の手取り</a></li>
+        <li><a href="../../kabe/">年収の壁チェッカー</a></li>
+        <li><a href="../../zangyo/">残業代計算・未払いチェック</a></li>
+        <li><a href="../../gensen/">源泉徴収税額チェッカー</a></li>
+        <li><a href="../../jikyu/">実質時給チェッカー</a></li>
+        <li><a href="../../fukugyo/">副業の税金・申告要否チェッカー</a></li>
+        <li><a href="../../composite/">来年の負担まるごと</a></li>
+        <li><a href="../../notes/">読みもの（照合の記録・ケース集）</a></li>
+        <li><a href="../../about/">運営者情報</a></li>
+        <li><a href="../../privacy/">プライバシーポリシー</a></li>
+      </ul>
+    </nav>
+    <p class="small">© 2026 ぜいきんノート（zeikin-note.com）</p>
+  </footer>
+</body>
+</html>
