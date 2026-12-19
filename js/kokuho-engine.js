@@ -350,7 +350,18 @@
     return Math.max(0, Math.floor(revenue - d));
   }
 
+  /* 令和8年度の法定軽減における給与所得者等の人数判定。
+   * 施行令29条の7および附則5条（65歳以上の年金は125万円超）。
+   * https://www.mhlw.go.jp/web/t_doc?dataId=84081000&dataType=0
+   * 給与所得控除の最低保障額とは別の判定。 */
+  function isReductionEarner(kind, revenue, age) {
+    if (kind === 'salary') return revenue > 550000;
+    if (kind === 'pension') return revenue > (age >= 65 ? 1250000 : 600000);
+    return false;
+  }
+
   var api = {
+    isReductionEarner: isReductionEarner,
     compute: compute,
     statutoryReductionRate: statutoryReductionRate,
     salaryIncome: salaryIncome,

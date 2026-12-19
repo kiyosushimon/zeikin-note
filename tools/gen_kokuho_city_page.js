@@ -142,8 +142,8 @@ function rateRow(label, c) {
 /* 相互リンクバナー（まちくらべ）。tools/add_xbanner.js の挿入分と同じ文面 */
 const XBANNER = `<a class="x-banner x-banner-machi" href="https://machikurabe.net/">
   <span class="xb-label">まちくらべ</span>
-  <span class="xb-title">住む街で、国民健康保険料は年23万円違う</span>
-  <span class="xb-desc">113自治体の保険料を、同じ条件で比べたランキング。あなたの街は何位？</span>
+  <span class="xb-title">住む街によって国民健康保険料は変わる</span>
+  <span class="xb-desc">同じ条件で自治体を比較した、まちくらべのランキング。</span>
   <span class="xb-go">まちくらべでランキングを見る →</span>
 </a>`;
 
@@ -288,9 +288,9 @@ ${unconfirmed.map(u => `<li>${esc(u)}</li>`).join('\n')}
     const struct = pcDiff >= 5000 ? '均等割（人数で決まる部分）が重く、家族が増えるほど効いてくる形' : pcDiff <= -5000 ? '均等割（人数で決まる部分）が軽く、所得割の比重が大きい形' : '均等割と所得割のバランスは標準的な形';
     const hash = [...slug].reduce((t,ch)=>t+ch.charCodeAt(0),0)%3;
     const s1 = [
-      `${name}の国保料は、照合済み${natCount}自治体の中で高い方から${natRank}位、全国平均${yen(allMean)}円に対して${level}です。`,
-      `代表ケースで比べると、${name}は照合済み${natCount}自治体中${natRank}位（高い順）で、全国平均${yen(allMean)}円と比べて${level}の位置にあります。`,
-      `${name}は照合済み${natCount}自治体のうち高い方から${natRank}位で、全国平均${yen(allMean)}円に対しては${level}です。`
+      `${name}の国保料は、照合済み${natCount}自治体の中で高い方から${natRank}位、掲載自治体の平均${yen(allMean)}円に対して${level}です。`,
+      `代表ケースで比べると、${name}は照合済み${natCount}自治体中${natRank}位（高い順）で、掲載自治体の平均${yen(allMean)}円と比べて${level}の位置にあります。`,
+      `${name}は照合済み${natCount}自治体のうち高い方から${natRank}位で、掲載自治体の平均${yen(allMean)}円に対しては${level}です。`
     ][hash];
     const s2 = `${name}の均等割の合計は1人あたり${yen(pcSum)}円（照合済み自治体の中央値${yen(ctx.featureMedians.perCapita)}円と比べて${pcDiff>=0?yen(pcDiff)+'円高い':yen(-pcDiff)+'円安い'}）、所得割率の合計は${pct(irSum)}（中央値との差${irDiffPt>=0?'+':''}${irDiffPt}ポイント）で、${struct}です。`;
     const s3 = phSum > 0
@@ -336,7 +336,7 @@ ${seoJsonLd}
 <body>
 ${header}
 <main>
-  <p class="crumb"><a href="../../">トップ</a> ＞ <a href="../../kokuho/">国民健康保険料シミュレーター</a> ＞ ${esc(name)}</p>
+  <p class="crumb"><a href="../../">トップ</a> ＞ <a href="../../kokuho/?city=${slug}">国民健康保険料シミュレーター</a> ＞ ${esc(name)}</p>
   <h1>${esc(name)}の<br>国民健康保険料</h1>
   <p class="lead">令和8年度（2026年度）の料率で、${esc(name)}の国民健康保険料を試算しました。料率は市の公式情報で確認し、公式の計算例・目安表と照合した内容だけを載せています。</p>
 
@@ -372,7 +372,7 @@ ${rounding.map(l => `<li>端数処理 — ${esc(l)}</li>`).join('\n')}
 <ul class="compact">
 ${prefTotals.length > 1 ? `<li>${esc(pref)}内で高い方から${rank}位／${prefTotals.length}自治体中です。${prefTotals.filter(t => t.total === repTotal).length > 1 ? `（同額の自治体が${prefTotals.filter(t => t.total === repTotal).length}自治体あります）` : ''}</li>` : `<li>${esc(pref)}内で照合済みの自治体は、いまのところ${esc(name)}だけです。</li>`}
 ${prefTotals.length > 1 ? `<li>${esc(pref)}の平均（${prefTotals.length}自治体・単純平均）は年額${yen(prefMean)}円で、${esc(name)}は平均より${repTotal >= prefMean ? '年' + yen(repTotal - prefMean) + '円高い' : '年' + yen(prefMean - repTotal) + '円安い'}です。</li>` : ''}
-<li>照合済み${ctx.verifiedList.length}自治体の全国平均は年額${yen(allMean)}円で、${esc(name)}は平均より${repTotal >= allMean ? '年' + yen(repTotal - allMean) + '円高い' : '年' + yen(allMean - repTotal) + '円安い'}です。</li>
+<li>当サイトで照合済みの${ctx.verifiedList.length}自治体の平均は年額${yen(allMean)}円で、${esc(name)}は平均より${repTotal >= allMean ? '年' + yen(repTotal - allMean) + '円高い' : '年' + yen(allMean - repTotal) + '円安い'}です。</li>
 <li>軽減になる年収の目安（単身・給与収入のみ）: 7割軽減は年収${yen(thr[0.7])}円以下、5割軽減は年収${yen(thr[0.5])}円以下、2割軽減は年収${yen(thr[0.2])}円以下が目安です。</li>
 </ul>
 <p class="small">集計は${esc(genDate)}時点で照合済みの自治体のみが対象です（単純平均）。未照合の自治体は順位・平均に入れていません。</p>
@@ -443,7 +443,7 @@ ${unconfirmedSection}
 </details>
 
 <h2>次にやること</h2>
-<p class="crosslink"><a href="../../kokuho/">国民健康保険料シミュレーターで自分の条件で計算する</a></p>
+<p class="crosslink"><a href="../../kokuho/?city=${slug}">国民健康保険料シミュレーターで自分の条件で計算する</a></p>
 <p class="crosslink"><a href="../../taishoku-hoken/">退職後の健康保険（国保と任意継続）を比べる</a></p>
 <p class="crosslink"><a href="../../juminzei/">住民税を計算する</a></p>
 <p class="crosslink"><a href="../../notes/kokuho-verification-log/">料率の照合の記録を見る</a></p>
