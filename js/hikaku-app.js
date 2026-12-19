@@ -254,10 +254,24 @@ row.innerHTML =
 '<div class="field"><label>退職前の所得金額（年）</label><div class="yen-wrap"><input type="number" class="m-before" min="0" step="10000" value="' + before + '"><span class="unit">円</span></div></div>' +
 '<div class="field"><label>退職後の所得金額（年・見込み）</label><div class="yen-wrap"><input type="number" class="m-after" min="0" step="10000" value="' + after + '"><span class="unit">円</span></div></div>' +
 '</div>' +
+'<label class="check"><input type="checkbox" class="m-before-earner"> 退職前：給与所得0円で給与収入が55万円超</label>' +
+'<label class="check"><input type="checkbox" class="m-after-earner"> 退職後：給与所得0円で給与収入が55万円超（令和8年度基準で試算）</label>' +
 '<label class="check"><input type="checkbox" class="m-preschool"> 未就学児（6歳未満）</label>';
 row.querySelector('.btn-del').addEventListener('click', function () { row.remove(); calc();});
+function syncEarnerOptions() {
+var salary = row.querySelector('.m-kind').value === 'salary';
+['.m-before', '.m-after'].forEach(function (selector) {
+var amount = row.querySelector(selector).value;
+var option = row.querySelector(selector + '-earner');
+var visible = salary && amount !== '' && Number(amount) === 0;
+option.parentElement.style.display = visible ? '' : 'none';
+if (!visible) option.checked = false;
+});
+}
+function updateMember() { syncEarnerOptions(); calc(); }
+syncEarnerOptions();
 row.querySelectorAll('input, select').forEach(function (el) {
-el.addEventListener('input', calc); el.addEventListener('change', calc);
+el.addEventListener('input', updateMember); el.addEventListener('change', updateMember);
 });
 $('members').appendChild(row);
 }
@@ -272,7 +286,7 @@ if (kind === 'none') income = 0;
 list.push({
 age: age, income: income,
 judgementIncome: (kind === 'pension' && age >= 65)? Math.max(0, income - 150000): income,
-earner: (kind === 'salary' || kind === 'pension') && income > 0,
+earner: kind === 'salary' ? (income > 0 || (income === 0 && row.querySelector(which === 1 ? '.m-before-earner' : '.m-after-earner').checked)) : (kind === 'pension' && income > (age >= 65 ? 150000 : 0)),
 preschool: row.querySelector('.m-preschool').checked
 });
 });

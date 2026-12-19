@@ -70,8 +70,8 @@ function headerFooter(depth) {
 
 const XBANNER = depth => `<a class="x-banner x-banner-machi" href="https://machikurabe.net/">
   <span class="xb-label">まちくらべ</span>
-  <span class="xb-title">住む街で、国民健康保険料は年23万円違う</span>
-  <span class="xb-desc">113自治体の保険料を、同じ条件で比べたランキング。あなたの街は何位？</span>
+  <span class="xb-title">住む街によって国民健康保険料は変わる</span>
+  <span class="xb-desc">同じ条件で自治体を比較した、まちくらべのランキング。</span>
   <span class="xb-go">まちくらべでランキングを見る →</span>
 </a>`;
 
@@ -157,7 +157,7 @@ function verificationLogBody() {
   <p class="lead">ぜいきんノートの国保シミュレーターに載せている自治体は、料率を自治体の公式情報で確認し、公式の計算例・目安表・試算システムと計算エンジンの出力が一致した自治体だけです。このページは、その照合の記録の一覧です。</p>
   <div class="summary">
     <p class="big">照合済み${verified.length}自治体（${prefCount}都道府県）、照合したケースは合計${yen(totalCases)}件です。</p>
-    <p class="small">${GEN_DATE}時点。代表ケース（単身・45歳・給与収入300万円）の全国平均は年額${yen(allMean)}円です。</p>
+    <p class="small">${GEN_DATE}時点。代表ケース（単身・45歳・給与収入300万円）の掲載自治体の平均は年額${yen(allMean)}円です。</p>
   </div>
   <h2>照合のやり方</h2>
   <div class="card">
@@ -191,7 +191,7 @@ function changesBody() {
   <div class="card">
     <p>これまでの国保料は、医療分・後期高齢者支援金分・介護分（40〜64歳）の3区分でした。令和8年度からは、ここに子ども・子育て支援金分が加わり、4区分の合計が年額になります。照合済み${verified.length}自治体のすべてで、この区分が料率表に入っていることを確認しています。</p>
     <p>子ども・子育て支援金分の所得割率は自治体ごとに違い、照合済み自治体では${pct(Math.min(...childRates))}から${pct(Math.max(...childRates))}の範囲でした。賦課限度額は${childCaps.map(c => yen(c) + '円').join('／')}です。18歳未満の被保険者は均等割が全額減額されます。</p>
-    <p>金額の目安として、代表ケース（単身・45歳・給与収入300万円）で子ども・子育て支援金分は中央値で年${yen(childMedian)}円でした。年額全体（全国平均${yen(allMean)}円）と比べると小さい区分ですが、すべての加入者に上乗せされる分です。</p>
+    <p>金額の目安として、代表ケース（単身・45歳・給与収入300万円）で子ども・子育て支援金分は中央値で年${yen(childMedian)}円でした。年額全体（掲載自治体の平均${yen(allMean)}円）と比べると小さい区分ですが、すべての加入者に上乗せされる分です。</p>
   </div>
   <h2>賦課限度額は自治体で差がある</h2>
   <div class="card">
@@ -280,11 +280,11 @@ function caseCityGapBody() {
   <p class="lead">国民健康保険料の料率は自治体ごとに決まります。同じ条件（単身・45歳・給与収入300万円）で、照合済み${verified.length}自治体の年額を比べると、最も高い自治体と最も安い自治体で年${yen(gap)}円の差がありました。</p>
   <h2>高い自治体・安い自治体</h2>
   <div class="table-wrap"><table>
-  <tr><th>自治体</th><th>年額</th><th>全国平均との差</th></tr>
+  <tr><th>自治体</th><th>年額</th><th>掲載自治体の平均との差</th></tr>
 ${top.map(row).join('\n')}
 ${bottom.map(row).join('\n')}
   </table></div>
-  <p class="small">全国平均は照合済み${verified.length}自治体の単純平均で年額${yen(allMean)}円です。集計は${GEN_DATE}時点。</p>
+  <p class="small">掲載自治体の平均は照合済み${verified.length}自治体の単純平均で年額${yen(allMean)}円です。集計は${GEN_DATE}時点。</p>
   <div class="card">
     <p>差が生まれる理由は、所得割率と均等割・平等割の組み合わせが自治体ごとに違うからです。均等割が重い自治体は家族が多い世帯ほど高くなり、所得割率が高い自治体は所得が高い人ほど高くなります。同じ自治体でも、世帯構成によって「高い・安い」の順位は入れ替わります。</p>
     <p>引っ越しを考えるときは、家賃だけでなく国保料の差も年額で効いてきます。自分の条件での金額は、シミュレーターで自治体を切り替えて比べられます。</p>
@@ -354,7 +354,7 @@ function caseChildbirthBody() {
   const withBaby = compute(slug, [M(38, income, { earner: true }), M(35, 0), M(0, 0, { preschool: true })]).total;
   return `
   <h1>ケース集: 出産で国保料はどう変わるか</h1>
-  <p class="lead">国民健康保険に入っている人が出産すると、産前産後期間の保険料が免除され、子どもが増えた分は均等割がかかります。名古屋市・夫婦・世帯主の給与収入400万円のケースで、増減の両方を計算しました。</p>
+  <p class="lead">国民健康保険に入っている人が出産すると、産前産後期間の保険料が免除され、子どもが増えた分は均等割がかかります。名古屋市・夫婦・世帯主の給与収入400万円のケースで、産前産後の減額制度を説明し、子の加入による年額の増加を試算しました。</p>
   <h2>産前産後期間の免除</h2>
   <div class="card">
     <p>令和6年1月から、出産する被保険者の産前産後期間の国保料が免除されます。単胎の場合は出産予定月（または出産月）の前月から翌々月までの4か月分、多胎の場合は3か月前から翌々月までの6か月分で、所得割と均等割が対象です。妊娠85日以上の出産が対象で、届出が必要です。出産予定日の6か月前から届出できます。</p>
@@ -367,7 +367,7 @@ function caseChildbirthBody() {
   <tr><th>夫婦＋0歳の子1人</th><td>${yen(withBaby)}円（+${yen(withBaby - couple)}円）</td></tr>
   </table></div>
   <div class="card">
-    <p>子どもは生まれた月から被保険者になり、均等割がかかります。ただし未就学児は均等割が5割減額され、子ども・子育て支援金分の均等割は18歳未満が全額減額されます。上の差額は、その減額を適用した後の金額です。</p>
+    <p>子どもは生まれた月から被保険者になり、均等割がかかります。ただし未就学児は均等割が5割減額され、子ども・子育て支援金分の均等割は18歳未満が全額減額されます。上の差額は子どもの均等割軽減を適用した通年の比較です。出生月による月割や出産した被保険者の産前産後の減額は含めていません。</p>
     <p>会社の健康保険では扶養家族の保険料はかかりませんが、国保では人数分かかります。自営業やフリーランスで出産を迎える場合は、産前産後の免除と、子ども分の均等割の両方を見込んでおく必要があります。</p>
   </div>
   <h2>次にやること</h2>
@@ -382,7 +382,7 @@ function caseMovingBody() {
   <p class="lead">国民健康保険料の料率は自治体ごとに決まるため、引越しで金額が変わります。同じ条件（単身・45歳・給与収入300万円）でも、照合済み${verified.length}自治体では最も高い${esc(from.data.name)}の年額${yen(from.rep)}円と、最も安い${esc(to.data.name)}の年額${yen(to.rep)}円で、年${yen(from.rep - to.rep)}円の差があります。</p>
   <h2>引越しの年の保険料</h2>
   <div class="card">
-    <p>年度の途中で引っ越した場合、保険料は住んでいた期間に応じて月割りで計算されます。転出先の自治体で新たに賦課され、転出元の分は転出月までの分に精算されます。料率の高い自治体へ移るか安い自治体へ移るかで、その年度の合計も変わります。</p>
+    <p>年度の途中で引っ越した場合、保険料は資格の取得・喪失月に応じて月割りで計算されます。転出先の自治体で新たに賦課され、転出元の分は原則として資格喪失月の前月分までで精算されます（自治体に確認してください）。料率の高い自治体へ移るか安い自治体へ移るかで、その年度の合計も変わります。</p>
     <p>手続きは、転出先の市区町村で国保の加入手続きを行います。転出元での脱退手続きも必要です。届出が遅れると、さかのぼって保険料がかかる場合があります。</p>
   </div>
   <h2>料率の差はどこから来るか</h2>
@@ -444,6 +444,17 @@ ${rows.map(r => `<tr><th>${r.rev}万円</th><td>${yen(r.inc)}円</td><td>${yen(r
   <p class="crosslink"><a href="../case-income-drop/">ケース集: 収入が下がったとき、国保料はどうなるか</a></p>`;
 }
 
+const CASE_SOURCES = {
+  "case-retirement": "<h2>計算・制度の出典</h2>\n  <ul><li><a href=\"https://www.city.nagoya.jp/kurashi/hoken/1011736/1011793/1011794/1011799.html\">名古屋市・令和8年度国民健康保険料</a></li><li><a href=\"https://www.kyoukaikenpo.or.jp/~/media/Files/shared/hokenryouritu/r8/ninkei/23aichi.pdf\">協会けんぽ・令和8年度愛知支部の任意継続保険料額表</a></li></ul>\n  ",
+  "case-city-gap": "<h2>計算・制度の出典</h2>\n  <ul><li><a href=\"../kokuho-verification-log/\">自治体別の料率と公式資料一覧</a></li><li><a href=\"https://www.city.sendai.jp/kenko-hoken/kurashi/tetsuzuki/kokumin/kenkohoken/genmen.html\">仙台市・国保料の軽減基準</a></li></ul>\n  ",
+  "case-family": "<h2>計算・制度の出典</h2>\n  <ul><li><a href=\"https://www.city.nagoya.jp/kurashi/hoken/1011736/1011793/1011794/1011799.html\">名古屋市・令和8年度国民健康保険料</a></li><li><a href=\"https://www.city.nagoya.jp/kurashi/hoken/1011736/1011793/1011807/1011810.html\">名古屋市・国保料を軽減する制度</a></li></ul>\n  ",
+  "case-job-change": "<h2>計算・制度の出典</h2>\n  <ul><li><a href=\"https://www.city.nagoya.jp/kurashi/hoken/1011736/1011793/1011794/1011799.html\">名古屋市・令和8年度国民健康保険料</a></li><li><a href=\"https://www.city.nagoya.jp/kurashi/hoken/1011736/1011812/1011813.html\">名古屋市・加入・脱退・保険料のFAQ</a></li></ul>\n  ",
+  "case-childbirth": "<h2>計算・制度の出典</h2>\n  <ul><li><a href=\"https://www.city.nagoya.jp/kurashi/hoken/1011736/1011793/1011794/1011799.html\">名古屋市・令和8年度国民健康保険料</a></li><li><a href=\"https://www.city.nagoya.jp/kurashi/hoken/1011736/1011793/1011807/1011811.html\">名古屋市・産前産後期間の減額制度</a></li></ul>\n  ",
+  "case-moving": "<h2>計算・制度の出典</h2>\n  <ul><li><a href=\"../kokuho-verification-log/\">自治体別の料率と公式資料一覧</a></li><li><a href=\"https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/049/804/gaitoukasho.pdf\">名古屋市・被保険者資格と保険料について</a></li></ul>\n  ",
+  "case-income-drop": "<h2>計算・制度の出典</h2>\n  <ul><li><a href=\"https://www.city.nagoya.jp/kurashi/hoken/1011736/1011793/1011794/1011799.html\">名古屋市・令和8年度国民健康保険料</a></li><li><a href=\"https://www.city.nagoya.jp/kurashi/hoken/1011736/1011793/1011807/1011808.html\">名古屋市・会社都合等で退職した人の軽減制度</a></li><li><a href=\"https://www.city.nagoya.jp/kurashi/hoken/1011736/1011793/1011807/1011810.html\">名古屋市・国保料を軽減する制度</a></li></ul>\n  ",
+  "case-pension": "<h2>計算・制度の出典</h2>\n  <ul><li><a href=\"https://www.city.nagoya.jp/kurashi/hoken/1011736/1011793/1011794/1011799.html\">名古屋市・令和8年度国民健康保険料</a></li><li><a href=\"https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1600.htm\">国税庁・公的年金等の課税関係</a></li><li><a href=\"https://www.mhlw.go.jp/web/t_doc?dataId=84081000&amp;dataType=0&amp;pageNo=8\">厚生労働省・国民健康保険法施行令（附則第5条）</a></li></ul>\n  "
+};
+
 const ARTICLES = [
   { slug: 'kokuho-verification-log', title: '国民健康保険料の照合の記録', desc: `照合済み${verified.length}自治体の一覧。どの自治体を、どの公式資料で、いつ照合したかの記録です。`, body: verificationLogBody },
   { slug: 'kokuho-2026-changes', title: '令和8年度の国民健康保険料、何が変わったか', desc: '子ども・子育て支援金分の新設など、令和8年度の国保料の変更を照合済み自治体の実データからまとめました。', body: changesBody },
@@ -482,7 +493,7 @@ function main() {
     const dir = path.join(outDir, a.slug);
     fs.mkdirSync(dir, { recursive: true });
     fs.writeFileSync(path.join(dir, 'index.html'),
-      page({ slug: a.slug, title: a.title, desc: a.desc, body: a.body(), depth: 2 }));
+      page({ slug: a.slug, title: a.title, desc: a.desc, body: CASE_SOURCES[a.slug] ? a.body().replace('<h2>次にやること</h2>', CASE_SOURCES[a.slug] + '<h2>次にやること</h2>') : a.body(), depth: 2 }));
     console.log('generated: notes/' + a.slug + '/index.html');
   }
   /* sitemap */

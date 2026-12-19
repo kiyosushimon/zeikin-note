@@ -304,7 +304,7 @@ members.push({
 age: age,
 income: income,
 judgementIncome: judgement,
-earner: (kind === 'salary' || kind === 'pension') && income > 0,
+earner: window.KokuhoEngine.isReductionEarner(kind, amount, age),
 preschool: r.querySelector('.m-preschool').value === '1',
 depNd: parseInt(r.querySelector('.m-dep-nd').value, 10) || 0,
 depD: parseInt(r.querySelector('.m-dep-d').value, 10) || 0,
@@ -466,19 +466,25 @@ var result = window.KokuhoEngine.compute(cityData, { roundingUnit: CITIES[cityKe
 render(result, input);
 }
 
+var cityRequest = 0;
 function loadCity(key) {
+var request = ++cityRequest;
 cityKey = key;
+el('result').innerHTML = '';
+el('form-error').innerHTML = '';
 cityData = null;
 refreshCityExtras();
 renderSources();
 fetch('../data/kokuho/' + key + '.json')
-.then(function (r) { return r.json();})
+.then(function (r) { if (!r.ok) throw new Error('rate data unavailable'); return r.json();})
 .then(function (json) {
+if (request !== cityRequest) return;
 cityData = json;
 renderSources();
 calculate();
 })
 .catch(function () {
+if (request !== cityRequest) return;
 el('form-error').innerHTML = '<div class="error">料率データ（data/kokuho/' + key + '.json）を読み込めませんでした。</div>';
 });
 }
@@ -491,5 +497,8 @@ addMemberRow({ age: 10, kind: 'other', amount: 0});
 el('add-member').addEventListener('click', function () { addMemberRow({ kind: 'other', amount: 0});});
 el('calc').addEventListener('click', calculate);
 el('city').addEventListener('change', function () { loadCity(this.value);});
-loadCity('nagoya');
+var requestedCity = new URLSearchParams(window.location.search).get('city');
+var initialCity = requestedCity && Object.prototype.hasOwnProperty.call(CITIES, requestedCity) && Array.from(el('city').options).some(function (o) { return o.value === requestedCity; }) ? requestedCity : 'nagoya';
+el('city').value = initialCity;
+loadCity(initialCity);
 })();
